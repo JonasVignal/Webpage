@@ -1,0 +1,132 @@
+_title | Escape Room in Copenhagen | Book escape rooms from 240 kr. | Escape CPH
+_desc | Denmark's top-rated escape room | Located by Nørreport St. | Seven themes – companies, friends, family | Book online
+t1 | CENTRAL COPENHAGEN &bull; NEAR NØRREPORT ST.
+t2 | Copenhagen's Best Escape Rooms
+t3 | Our central escape rooms are located between Nørreport and City Hall Square. Book escape rooms with your colleagues, friends, for birthdays or bachelor parties.
+t4 | SEE OUR ROOMS
+t5 | BOOK ONLINE
+t6 | <span class="price-from">From <span class="min-price">240</span> DKK</span> <a href="#rooms" class="banner-priser-link">SEE ALL OUR PRICES &rarr;</a>
+t7 | <span class="stat-number">1100m²</span> <span class="stat-label">Escape rooms in Copenhagen</span>
+t8 | <span class="stat-number">Since 2014</span> <span class="stat-label">Our first room on Refshaleøen</span>
+t9 | <span class="stat-number">10 Rooms</span> <span class="stat-label">Up to 80 participants at once</span>
+t10 | <span class="stat-number">+175,000</span> <span class="stat-label">Happy customers and events</span>
+t11 | Welcome to mission control. You have <strong>60 minutes</strong> to solve a series of puzzles together. Can you keep the overview and complete the tasks before it's too late? Take on the challenge in one of our many escape rooms. <span class="pulse-text">The clock is ticking...</span>
+t12 | FEATURED EXPERIENCES
+t13 | Escape Rooms
+t14 | Choose your mission. All rooms are built with polished sets, mechanical puzzles and atmospheric sound.
+t15 | All Rooms
+t16 | Classic Escape Room
+t17 | Large Groups (Up to 16)
+t18 | Virtual Reality
+t19 | Popular
+t20 | The Rogue General
+t21 | Find the secret military documents and stop the general's plans before time runs out.
+t22 | Read more
+t23 | Book Room
+t24 | Dr. Evil's Plan
+t25 | Dr. Evil wants to destroy world peace. Infiltrate the laboratory and stop the doomsday weapon.
+t26 | Read more
+t27 | Book Room
+t28 | Multiple rooms (up to 16)
+t29 | The Terrorist Cell
+t30 | You have been captured by a terrorist cell. Can you break out of the cells and stop the bomb?
+t31 | Read more
+t32 | Book Room
+t33 | Multiple rooms (up to 16)
+t34 | The Psychotic Janitor
+t35 | A creepy basement caretaker lurks in the shadows. Your nerves will be on edge!
+t36 | Read more
+t37 | Book Room
+t38 | Multiple rooms (up to 16)
+t39 | Vikings
+t40 | Time travellers stranded in the Viking Age! Find energy crystals for the time machine before the Vikings return home.
+t41 | Read more
+t42 | Book Room
+t43 | Multiple rooms (up to 12)
+t44 | Hacked!
+t45 | A sophisticated cyber attack threatens the infrastructure. Crack the encryption and save the system.
+t46 | Read more
+t47 | Book Room
+t48 | Planning a larger company event or bachelor party for up to 80 participants?
+t49 | BOOK THE WHOLE HOUSE OR MULTIPLE ROOMS &rarr;
+t50 | What is an escape room?
+t51 | An escape room is a team building activity for companies, friends and families looking for a challenging experience.
+t52 | In a <a href="#rooms" class="inline-link">classic escape room</a> you are locked in a room and have <strong>60 minutes</strong> to solve a series of codes and puzzles to complete the mission. You only escape through teamwork, communication and logical thinking.
+t53 | WATCH A VIDEO ABOUT THE EXPERIENCE
+t54 | Who can take part?
+t55 | <span>Companies & Team Building</span> <span class="acc-icon">&minus;</span>
+t56 | Escape rooms have become incredibly popular for corporate events and team building, because the game challenges habitual thinking and requires good communication. Escape Copenhagen is one of Denmark's largest providers, with capacity for <strong>80 participants at once</strong>, located right by Nørreport St. with plenty of restaurants nearby.
+t57 | <span>Friends & Bachelor Parties</span> <span class="acc-icon">+</span>
+t58 | Tired of passive entertainment? Here you take an active part, work together and communicate under time pressure. Perfect for bachelor parties, birthdays or groups of friends who want an adrenaline rush and plenty to talk about afterwards over a drink.
+t59 | <span>Family & Children</span> <span class="acc-icon">+</span>
+t60 | Parents are very welcome together with their children. All rooms are designed for adults, but children from the age of 12 can take an active part with their family. Children under 12 are free when accompanied by adults. A wonderful experience that brings generations together!
+t61 | GET MORE ANSWERS IN OUR FAQ &rarr;
+t62 | UBISOFT VR ESCAPE ADVENTURES
+t63 | Virtual Reality
+t64 | Dive into stunning virtual worlds with wireless VR headsets, 360-degree immersion and shared problem solving.
+t65 | Escape The Lost Pyramid
+t66 | 60 min &bull; 2 players (Assassin's Creed)
+t67 | Step into ancient Egypt and find your way out of the lost pyramid.
+t68 | Read more
+t69 | Book VR
+t70 | Beyond Medusa's Gate
+t71 | 60 min &bull; 2 players (Ancient Greece)
+t72 | Experience magnificent Greece and solve puzzles in a secret coastal grotto.
+t73 | Read more
+t74 | Book VR
+t75 | The Dagger Of Time
+t76 | 60 min &bull; 2 players (Prince of Persia)
+t77 | Use the Dagger of Time to rewind and fast-forward time and get past traps.
+t78 | Read more
+t79 | Book VR
+t80 | Save Notre-Dame on fire
+t81 | 45 min &bull; 2 players (Notre-Dame On Fire)
+t82 | Save the cathedral and the Crown of Thorns as a firefighter in the historic Paris fire.
+t83 | Read more
+t84 | Book VR
+t85 | Star Force
+t86 | 45 min &bull; 2 players (Science fiction)
+t87 | Harvest exo-crystals on planet Sicaro-9 and defend your vehicle against The Hive's space insects.
+t88 | Read more
+t89 | Book VR
+t90 | CITY PUZZLES & SPECIAL EVENTS
+t91 | Team Building & Activities
+t92 | Explore Copenhagen's historic streets or head out to the Open-Air Museum in our award-winning puzzle games.
+t93 | Outdoor City Puzzle
+t94 | The Storm on Copenhagen 1659
+t95 | 120 min &bull; 3-6 players &bull; Central Copenhagen
+t96 | A dramatic historical puzzle game through Copenhagen's oldest streets and alleys. Solve the codes to defend the city against the Swedish siege.
+t97 | Read more
+t98 | Open-Air Museum
+t99 | The Bailiff's Murder Hunt
+t100 | 120 min &bull; 3-6 players &bull; Lyngby
+t101 | Solve a mysterious murder at the idyllic Open-Air Museum. A perfect family or corporate event surrounded by historic farmsteads.
+t102 | Read more
+t103 | Large Groups
+t104 | Stop The Bomb VR
+t105 | 60 min &bull; 12-60 players &bull; Corporate event
+t106 | An intense team building game where one person wears the headset and sees the bomb, while colleagues hold the manual and must guide with precision.
+t107 | Read more & Book
+t108 | What our customers say
+t109 | "An absolutely fantastic experience at Escape Copenhagen. So polished all the way through. We will definitely visit again!"
+t110 | &mdash; Mette S., Copenhagen &bull; 5/5 stars
+t111 | "Really good and varied game! We are very satisfied and will definitely come back. This is our second time here, and this room was just as good. Just challenging enough so everyone is involved!"
+t112 | &mdash; Christian P., Corporate event &bull; 5/5 stars
+t113 | "Exciting and suitably demanding. We tried the Terrorist Cell on Nørre Farimagsgade and the room, the place and the staff are highly recommended."
+t114 | &mdash; Kasper T. & Friends &bull; 5/5 stars
+t115 | "Went to play virtual reality with some colleagues, and it was definitely a great experience! The staff were so nice and the game was of sky-high quality!"
+t116 | &mdash; Sarah B. & Team &bull; 5/5 stars
+t117 | Rated <strong>5 / 5</strong> on TripAdvisor & Facebook (over 1,500+ reviews)
+t118 | Escape Rooms in Copenhagen
+t119 | <strong>– Escape through communication and creativity</strong>
+t120 | An escape room is an exciting and challenging live escape game where you and your group must complete a mission. Using communication, creativity and teamwork you solve puzzles and crack codes so you can complete your mission before the 60 minutes are up. At Escape Copenhagen you will find many different escape rooms, and the challenges – and the consequences – vary from game to game. What all the games have in common is that you only succeed if you put habitual thinking aside and work together as a team.
+t121 | We have many unique themes at Escape Copenhagen
+t122 | Each room has its own theme and is designed with unique challenges. Some games are adrenaline-pumping escapes from terrorists, Viking chieftains and slightly psychotic caretakers, while others are more mystery-solving and puzzle-oriented.
+t123 | In <em>Terrorist Cell</em> you must try to escape a group of terrorists who have taken you captive. In <em>Vikings</em> you are time travellers stranded in the Viking Age, and together you must find energy crystals for the time machine. Nerves are also on edge in <em>The Psychotic Janitor</em>, where a dubious caretaker lurks in the shadows.
+t124 | Sign up for our newsletter
+t125 | Receive secret discount codes, early access to new rooms and the season's best offers.
+t126 | Subscribe
+t127 | Call
+t128 | Book
+t129 | Menu
+t130 | Done!

@@ -1,0 +1,83 @@
+_title | FAQ | Find answers to your questions about escape rooms
+_desc | Frequently asked questions about escape rooms: booking and prices, payment and cancellation, children and accessibility, corporate events and more.
+t1 | FAQ
+t2 | Here you will find answers to the most frequently asked questions about our escape rooms – sorted by topic.
+t3 | About escape rooms
+t4 | What is an escape room?
+t5 | <a href="index.html#rooms">Escape rooms</a> are a kind of breakout game. You and your team have 60 minutes to complete your mission. Escape rooms are inspired by adventure computer games, where participants complete the game through teamwork and puzzle solving.
+t6 | How long does an escape room take?
+t7 | With welcome, intro, game and wrap-up, you should expect the experience to take about 1½ hours from arrival to departure.
+t8 | How do we choose difficulty and theme?
+t9 | Escape rooms are primarily a teamwork exercise. Teams that are used to collaborating on complex problem solving under time pressure (for example a 16-year-old scout patrol) are typically quick and skilled at the tasks.
+t10 | The puzzles you normally meet in escape rooms are varied logic tasks and often require several elements to be combined. The more escape rooms you have played, the better you get, as puzzles and game flow are often comparable.
+t11 | We normally say: only choose a difficult game if you have played escape rooms before. As for theme: choose the theme you think sounds the most fun. And otherwise call us – we'll help :-)
+t12 | English or other languages?
+t13 | In escape rooms at least one participant must be able to understand messages in English or Danish. Our VR games are in English.
+t14 | Booking and prices
+t15 | What does it cost?
+t16 | See the prices under BOOK ONLINE at the top right of the page – the price per participant is shown when you choose a day and time.
+t17 | Book online
+t18 | How do you book several games at the same time?
+t19 | In our online booking you can choose several rooms at the same time – then we split your group across the rooms. If you need help, call <a href="tel:+4542909191">42 90 91 91</a> or write to <a href="mailto:info@escape-cph.dk">info@escape-cph.dk</a>.
+t20 | Can we book at short notice?
+t21 | If you want to book for today or tomorrow, you must call us directly on <a href="tel:+4542909191">42 90 91 91</a>. We need to make sure we have available games and game masters present.
+t22 | How many people can you accommodate?
+t23 | Most escape rooms are for between 4 and 8 players. We have four themes that are duplicated as battle rooms, so there are two identical games for 8 people (16 in total).
+t24 | Our smallest game is VR for two people. Otherwise it is the escape rooms "The Rogue General" and "HACKED!", which can be booked for teams of as few as 3 people.
+t25 | When we are at full capacity in all our many escape rooms, we can host almost 78 people at the same time near Nørreport st.
+t26 | With our VR team building, Stop the Bomb, we have capacity for about 60 participants – at your premises. If you are between 8 and 24 people, Stop the Bomb can also be experienced with us at Nørre Voldgade 18.
+t27 | Our mobile cyber awareness training container for businesses, "HACKED!", takes up to 48 people per day or around 225 per week.
+t28 | Can we play with just 2-3 players?
+t29 | The escape room "The Rogue General" and the game "HACKED!" can be booked for as few as three people. Virtual Reality (VR) can only be booked for two people.
+t30 | Several of our other escape rooms can be completed by just two or three players – but according to our price model you pay for typically four players.
+t31 | What do rooms A and B mean?
+t32 | We have chosen to duplicate four of our themes. Games A and B are identical and are located in two different rooms at the same address. This way both rooms can be played and booked at the same time.
+t33 | Payment and cancellation
+t34 | How do private groups pay?
+t35 | Private groups pay on arrival. You pay for the number of participants you arrive with (but remember the minimum number of participants per booked game). You can pay with all kinds of cards, cash or MobilePay.
+t36 | What is the no-show fee?
+t37 | When booking you must attach your card details (this costs DKK 1), as we have a no-show fee of DKK 500 (DKK 700 for Virtual Reality).
+t38 | The fee is only charged if you do not show up, or if you cancel within <strong>7 days before your event</strong>. If you are a private group, you can change the number of participants free of charge, as long as you stay within the minimum and maximum number of participants for the room(s) you have booked.
+t39 | Can I change or cancel my booking?
+t40 | <strong>Private groups:</strong> If you cancel a game with less than 7 days' notice, you pay a no-show fee of DKK 500 (VR DKK 700). You can cancel booked games yourself via the link in the booking email (from escape-cph.dk) or call/write to us. If you end up with slightly fewer participants than agreed, it is no problem, as long as you meet the minimum and maximum participant requirements of the booked game(s).
+t41 | <strong>Companies paying by invoice:</strong> The booking is binding, and we do not refund or change amounts already invoiced in case of cancellation or a change in the number of participants.
+t42 | On the day
+t43 | What are your opening hours?
+t44 | Our venues are always staffed at least 15 minutes before your booking. We answer emails and phone at least during normal office hours (9-17) every weekday.
+t45 | Escape rooms can normally be booked between 10 am and 9 pm every day of the week. The last game is at 7:30 pm. On Sundays "Janitor", "Terror" and "Hacked!" are closed. We are closed on public holidays around Christmas.
+t46 | Where and when do we show up?
+t47 | Just show up at the agreed time. Our three addresses are less than 10 minutes' walk from each other and from Nørreport station. See the game overview, addresses and map at the bottom of the page.
+t48 | What is the best way to get to you by train or car?
+t49 | As it is often difficult and expensive to park in Copenhagen K, we recommend arriving by train or metro. Our venues are a 7-minute walk from Nørreport or Vesterport st. In addition, all metro lines stop at Nørreport or City Hall Square, from where it is also a 5-7 minute walk.
+t50 | Cars are easiest to park in the car park under Israels Plads, from where it is also a 5-minute walk to our venues.
+t51 | Do you have to be sober?
+t52 | You must be sober when you take part in escape rooms, as your ability to think creatively and solve puzzles is your most important resource. Visibly intoxicated participants will be turned away.
+t53 | Can we buy beer or water from you?
+t54 | Yes, we have a variety of things in the fridge. If you pay by invoice, a coffee, beer or water per participant is included.
+t55 | It can be enjoyed before or after the game :-)
+t56 | Is it safe, and what about claustrophobia?
+t57 | Escape rooms are completely harmless, and everyone can take part. Being "locked in" can feel a little daunting, but once the clock starts, 99.9% of participants put any claustrophobia aside and the team works intensely together to solve the tasks.
+t58 | <strong>Fire safety:</strong> We have plenty of space and good escape routes. We have a maximum of 24 participants spread over 200+ m². Our game master, who is on site, monitors all guests with audio and video through two independent systems. We have smoke alarms installed in all games as well as fire-fighting equipment on site and marked escape routes. We have no open flames or other particularly flammable elements in our games. All our rooms are unlocked or can easily be escaped via EXIT buttons for magnetic locks.
+t59 | If you have questions, feel free to write to us at <a href="mailto:info@escape-cph.dk">info@escape-cph.dk</a>.
+t60 | Children, young people and accessibility
+t61 | Can children take part?
+t62 | Children under 15 are very welcome together with their families or adult participants. Children under 12 are free (and therefore do not count as paying participants). Remember that a minimum number of participants must still always be paid for in our games.
+t63 | Can schools and youth groups play?
+t64 | All our games are designed for adults. Our regular escape rooms can be played by groups of mature 15-year-olds (except HACKED!, where the average age of the group must be at least 18).
+t65 | Experience shows that children and young people are good at many things, but they cooperate significantly less well than adults. Children keep their focus for shorter periods, communicate more sparsely than adults and share their ideas and thoughts about puzzle solving less with each other. That is why we have set the age limit at 15, so that we make sure everyone has a good experience with us :-)
+t66 | Can you take part with a disability?
+t67 | Our escape rooms are built in more or less spooky basements with poor access for wheelchair users. There are stairs on the way to all games and relatively narrow doors in the old buildings. Vikings A is our least impossible game to take part in: here there are only 4 steps down + 4 steps up to the game.
+t68 | Companion cards are accepted, but you must always pay for the minimum number in the game. Call for more info. Alternatively you can visit our sister company <a href="https://countdown-escaperooms.dk/" target="_blank" rel="noopener">Countdown</a> near Lyngby St., which has better access.
+t69 | Companies and corporate events
+t70 | Can we use escape rooms as a corporate event?
+t71 | Escape rooms are extremely well suited to team days and corporate events. In our rooms you work together in smaller groups of typically 4-8 people and go through a series of cooperation and communication exercises where both logical and creative thinking come into play. Everyone can take part, as our rooms are not physically demanding.
+t72 | The experience typically takes 80 minutes in total. Many departments book our 4.30 pm game and then go out to eat in Copenhagen with a table reservation for 6.30 or 7.00 pm.
+t73 | How do invoice and EAN work for companies?
+t74 | All corporate groups are by default invoiced at booking and no later than 14 days before the event, with eight days' payment terms.
+t75 | According to <a href="https://info.skat.dk/data.aspx?oid=2068787&amp;chk=220619" target="_blank" rel="noopener">SKAT</a> (the Danish tax authority) we have a full invoicing obligation as of 2026, i.e. an obligation to send an invoice to businesses for purchases over DKK 3,000 incl. VAT. Below this threshold a receipt/simplified invoice can also work.
+t76 | For invoicing we need the company's CVR number. For EAN payment we need your EAN number as well as CVR number, address and contact person, mobile number and, if applicable, user ID (note: at the City of Copenhagen it is 4 characters, typically email digits).
+t77 | Your booking is binding, and we do not change the invoice after it has been sent (or refund amounts already invoiced). This is because we hire staff for your event and keep rooms ready for you, which prevents other guests from booking. If you are more than agreed, the difference is paid on arrival and you get a receipt on the spot.
+t78 | Corporate groups are offered tea, coffee, beer or water at no extra charge. In addition, corporate groups get invoicing service at no extra charge.
+t79 | Didn't find the answer?
+t80 | Call us on <a href="tel:+4542909191">+45 4290 9191</a> or write to <a href="mailto:info@escape-cph.dk">info@escape-cph.dk</a>.
+t81 | Book online

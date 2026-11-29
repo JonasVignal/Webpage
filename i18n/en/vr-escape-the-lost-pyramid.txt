@@ -1,0 +1,12 @@
+_title | Escape the Lost Pyramid | Virtual reality in Copenhagen | Book now
+_desc | Help find the missing expedition team on the Sinai Peninsula in our virtual reality escape room. The game is for 2 players. Book right here
+t1 | Escape The Lost Pyramid
+t6 | <strong>In 1928, Sir Beldon Frye's expedition team disappears on the Sinai Peninsula</strong>
+t7 | A team of four archaeologists and 12 local porters vanish under mysterious circumstances in February 1928. According to rumour, the team was searching for the pyramid of Nebka. The 16 men were never seen again.
+t8 | Through a simulation reconstructed from the DNA of the missing, your team will step into the explorers' shoes. Find out what happened to the expedition. And more importantly: find what they were searching for!
+t9 | FAQ Virtual Reality – Escape The Lost Pyramid
+t10 | Is Escape The Lost Pyramid an escape room?
+t11 | All the basic principles in Escape The Lost Pyramid are the same as in our physical escape rooms: you are locked in a situation and must get out through curiosity, teamwork and creative, logical thinking. It all takes place in VR, though. You can see each other and must cooperate as if it were a physical escape room.
+t17 | We recommend that VR players are at least 13 years old. <a href="http://static.oculus.com/documents/health-and-safety-warnings.pdf" target="_blank" rel="noopener">See Oculus Rift's recommendations</a>
+t21 | In Escape the Lost Pyramid you stand up throughout the game.
+t25 | In Escape The Lost Pyramid we use the HTC Vive Pro.

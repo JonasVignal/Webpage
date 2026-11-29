@@ -1,0 +1,7 @@
+_title | Star Force | VR in Copenhagen | Escape Copenhagen
+_desc | Star Force – a VR escape game from Ubisoft: harvest exo-crystals on planet Sicaro-9 and fight The Hive's space insects. 2 players, 45 min. Nørre Voldgade 18.
+t1 | Star Force
+t6 | About the game
+t7 | As part of Star Force you help secure the future of humanity.
+t8 | On the distant planet Sicaro-9, you and your Star Force Team must harvest the valuable exo-crystals with your custom-built vehicle. But beware! The Hive senses your presence on their home planet – and nothing can stop them from protecting it!
+t9 | Players must fight the relentless army of space insects to protect the vehicle and keep mining exo-crystals. Armed with courage and powerful weapons, Star Force is ready to fight with everything they have.

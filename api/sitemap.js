@@ -15,6 +15,8 @@ module.exports = async function handler(req, res) {
       if (!f.endsWith('.html') || SKIP.has(f)) continue;
       urls.push({ loc: f === 'index.html' ? ORIGIN + '/' : ORIGIN + '/' + f });
     }
+    const enDir = path.join(root, 'en');
+    if (fs.existsSync(enDir)) for (const f of fs.readdirSync(enDir)) if (f.endsWith('.html')) urls.push({ loc: f === 'index.html' ? ORIGIN + '/en/' : ORIGIN + '/en/' + f });
   } catch (e) { urls.push({ loc: ORIGIN + '/' }); }
   try {
     const { state } = await readState();

@@ -1,0 +1,10 @@
+_title | Jobs | Become a Game Master at Escape Copenhagen
+_desc | Become a Game Master at Escape Copenhagen: the perfect student job. Send an unsolicited application to job@escape-cph.dk.
+t1 | Jobs
+t2 | Game Master
+t3 | You are always welcome to send an unsolicited application for the job as Game Master at Escape Copenhagen
+t4 | The job is the perfect student job, working weekdays from 4.15 pm and on weekends. Your main task is to make sure our customers have a great escape room experience with us.
+t5 | We are a small company with about 20 students on staff. Most are studying at a higher education institution. Our employees are typically outgoing, service-minded and love puzzles, games and codes. As we have many Danish and international customers, it is important that both your Danish and English are good.
+t6 | The job is especially relevant for students in the experience industry, retail, communication, theatre, shop work or others who are interested in experience with sales and customer service. Most of our Game Masters work around 15 hours a week.
+t7 | Apply
+t8 | Send a short application and your CV, preferably with a photo, to <a href="mailto:job@escape-cph.dk">job@escape-cph.dk</a> as soon as possible. We onboard candidates on an ongoing basis.

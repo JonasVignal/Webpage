@@ -1,0 +1,14 @@
+_title | The Psychotic Janitor | Escape room in Copenhagen | Play from 240 kr.
+_desc | The Psychotic Janitor Escape Room in Copenhagen: Escape the basement the caretaker has designed as a trap. 4-16 players, 60 min. Nørre Farimagsgade 7.
+t1 | The Psychotic Janitor Escape Room
+t2 | Bang! The door slammed behind you – and you are now alone in the slightly psychotic caretaker's office...
+t3 | 4-16 players
+t8 | <strong>Bang! The door slammed behind you, and you are now alone in the office of the slightly psychotic caretaker.</strong>
+t9 | It is 1985, during the Cold War. You are a team of ESC agents sent in to retrieve a hard drive containing extremely sensitive NATO documents. The drive should be hidden somewhere in the basement – find it and bring it back to Mission Control.
+t10 | Hurry, because you don't know whether the caretaker will return or what plans he has made for you...
+t11 | Please note: this was Escape Copenhagen's first game (from 2015), so it is an old-school escape room with plenty of padlocks and old 80s technology. The game takes you back in time and has an exciting basement atmosphere with good puzzles.
+t12 | <strong>Battle Room - The Psychotic Janitor</strong>
+t13 | If you are between 8-16 players you can be split into two teams and compete against each other in two separate but identical escape rooms. Competition between two teams always adds an extra layer of time pressure.
+t14 | Which team solves the puzzles first?!
+t15 | When booking, check that both rooms (A &amp; B) are available.
+t16 | The Psychotic Janitor is closed every Sunday.

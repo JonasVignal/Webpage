@@ -1,0 +1,46 @@
+_title | The Bailiff at the Open-Air Museum | Outdoor murder mystery north of Copenhagen
+_desc | The Bailiff at the Open-Air Museum is an outdoor activity for the whole family. Solve mysteries and uncover the murder of a young girl.
+t1 | The Bailiff at the Open-Air Museum
+t2 | A classic murder mystery that can be experienced in the fantastic surroundings of the Open-Air Museum just north of Copenhagen. Try your hand at the mystery and see if your team can solve the murder of a young girl who has recently been found dead by the mill.
+t3 | The game is sold out – back in stock during winter 26/27
+t4 | 3-6 players per game
+t5 | 120 min.
+t6 | The Open-Air Museum, Kongevejen 100, Lyngby
+t7 | DKK 399 per game
+t8 | <strong>The Bailiff of Sokkelund has been summoned to Kongens Lyngby because of the murder of a young girl in the village.</strong>
+t9 | The townspeople find the murder mysterious, and your team must lead the investigation and identify the murderer.
+t10 | In historic surroundings you set out on a journey where the goal is to solve the murder, find the culprit and determine a suitable punishment.
+t11 | <strong>The Bailiff at the Open-Air Museum north of Copenhagen</strong>
+t12 | The Bailiff at the Open-Air Museum is an outdoor activity. In cooperation with the Open-Air Museum we have created a completely unique experience. As you move through the different parts of the Open-Air Museum, the atmosphere is set. It is an obvious choice to experience the game with your family or friends. Please note: the game's storyline is not for children and the faint-hearted...
+t13 | The game can be bought at the Open-Air Museum, in our gift card shop or from us at Nørre Voldgade 18. If you have questions about the game, call or write to <a href="mailto:info@escape-cph.dk">info@escape-cph.dk</a>.
+t14 | FAQ The Bailiff
+t15 | How does it work
+t16 | The game is self-guided. You get a folder with envelopes containing the story and the puzzle elements. You follow the game's instructions and solve the puzzles along the way. You must find a murderer in the village. There are no actors or shock effects along the way.
+t17 | How long does it take
+t18 | The game takes about 2 hours. Check the Open-Air Museum's opening hours at: <a href="https://natmus.dk/museer-og-slotte/frilandsmuseet-det-gamle-danmark/praktisk-information/" target="_blank" rel="noopener">https://natmus.dk/museer-og-slotte/frilandsmuseet-det-gamle-danmark/praktisk-information/</a>
+t19 | Price and pick-up
+t20 | The game costs DKK 399 and can be bought in three ways:
+t21 | Buy <a href="https://order.lifepeaks.dk/escape-copenhagen" target="_blank" rel="noopener">here</a> in our gift card shop and bring the gift card to the <a href="https://natmus.dk/museer-og-slotte/frilandsmuseet-det-gamle-danmark/" target="_blank" rel="noopener">Open-Air Museum</a> to get the game handed out.
+t22 | Pay by MobilePay with the code 733742 when you are at the Open-Air Museum and get the game handed out.
+t23 | Buy the game from us at Nørre Voldgade 18 and take it to the Open-Air Museum yourself.
+t24 | Note: remember that you also have to pay admission to the Open-Air Museum.
+t25 | Number of players
+t26 | We recommend 3 to 6 players per game. If you need several games, we recommend starting your groups 5-10 minutes apart, with the strongest teams going first.
+t27 | Age
+t28 | The game is designed for adults, and children from 10 years can take part partially. The game is VERY historically accurate and may therefore seem a little harsh...
+t29 | Admission
+t30 | Admission must be paid when visiting the Open-Air Museum. See more <a href="https://natmus.dk/museer-og-slotte/frilandsmuseet-det-gamle-danmark/praktisk-information/" target="_blank" rel="noopener">here</a>.
+t31 | Booking – purchase
+t32 | You do not need to book. Purchase is made at the Open-Air Museum or in our gift card shop online. Remember that you also have to pay for admission to the Open-Air Museum.
+t33 | Opening hours
+t34 | Remember to check the Open-Air Museum's opening hours <a href="https://natmus.dk/museer-og-slotte/frilandsmuseet-det-gamle-danmark/praktisk-information/" target="_blank" rel="noopener">here.</a>
+t35 | English
+t36 | Unfortunately the game is only available in Danish.
+t37 | Transport
+t38 | The game takes place at the Open-Air Museum in Kongens Lyngby (<a href="https://goo.gl/maps/s5v5vfAC3ZfbmvBTA" target="_blank" rel="noopener">Google Maps</a>).
+t39 | Parking is free. Public transport: S-train to Sorgenfri station or buses 184 and 194.
+t40 | Clothing
+t41 | The game takes place outdoors, so remember to check the <a href="https://www.yr.no/sted/Danmark/Hovedstaden/Kongens_Lyngby/" target="_blank" rel="noopener">weather forecast.</a>
+t42 | Errors
+t43 | The Open-Air Museum is an independent entity where we simply use their museum objects and buildings to fit our game.<br>We therefore cannot guarantee that an object has not been moved or similar on the day you visit the Open-Air Museum.
+t44 | If you cannot get to a place or object described in the material, you are welcome to call us so we can guide you through the problem.

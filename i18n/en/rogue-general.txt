@@ -1,0 +1,7 @@
+_title | The Rogue General | Escape room in Copenhagen | Play from 240 kr.
+_desc | The Rogue General – escape room in Copenhagen: Find the general's bunker, disarm weapons and escape. 3-8 players, 60 min. Nørre Voldgade 18.
+t1 | The Rogue General Escape Room
+t2 | You are deployed in a forest near the general's command bunker. Mission: find and gain access to the bunker, disarm weapons and escape alive. The countdown has begun!
+t3 | 3-8 players
+t8 | <strong>Your group is deployed in a forest near the general's command bunker. Complete your mission quickly and efficiently before Europe is set on fire!</strong>
+t9 | After a long period of disagreements with the Ministry of Defence, the general has now definitively defected. He is now threatening several European capitals with total destruction if his insane demands are not met within the next hour. Your mission: find and gain access to the bunker, disarm any weapons of mass destruction and get out alive. The countdown has begun!

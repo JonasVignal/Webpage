@@ -1,6 +1,7 @@
 // Applies texts edited in the admin ("Sidetekster") on top of the static page.
 (function () {
   if (/[?&]edit=1/.test(location.search)) return; // the admin editor applies them itself
+  var isEn = /^\/en(\/|$)/.test(location.pathname);
   var file = (location.pathname.split('/').pop() || 'index.html');
   if (!/\.html$/.test(file)) file += '.html';
   function apply(changes) {
@@ -15,13 +16,13 @@
     if (!minPrice) return;
     var els = document.querySelectorAll('.min-price');
     for (var i = 0; i < els.length; i++) els[i].textContent = minPrice;
-    document.title = document.title.replace(/(fra )\d+( kr)/i, '$1' + minPrice + '$2');
+    document.title = document.title.replace(/((?:fra|from) )\d+( kr| DKK)/i, '$1' + minPrice + '$2');
     document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[property="og:title"],meta[name="twitter:title"],meta[name="twitter:description"]').forEach(function (t) {
-      var c = t.getAttribute('content') || ''; if (/fra \d+ kr/i.test(c)) t.setAttribute('content', c.replace(/(fra )\d+( kr)/i, '$1' + minPrice + '$2'));
+      var c = t.getAttribute('content') || ''; if (/(fra|from) \d+ (kr|DKK)/i.test(c)) t.setAttribute('content', c.replace(/((?:fra|from) )\d+( kr| DKK)/i, '$1' + minPrice + '$2'));
     });
   }
   function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
-  fetch('/api/content?page=' + encodeURIComponent(file)).then(function (r) { return r.json(); }).then(function (j) {
+  if (!isEn) fetch('/api/content?page=' + encodeURIComponent(file)).then(function (r) { return r.json(); }).then(function (j) {
     ready(function () { apply(j.changes); applyPrice(); });
   }).catch(function () {});
   fetch('/api/prices').then(function (r) { return r.json(); }).then(function (j) {

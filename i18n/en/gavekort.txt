@@ -1,0 +1,25 @@
+_title | Gift Cards for Escape Rooms | Escape Copenhagen
+_desc | Gift cards for escape rooms and other experiences at Escape Copenhagen. Choose a gift card for an experience or an amount of your choice.
+t12 | Gift cards
+t13 | A gift card for a fantastic experience together!
+t14 | Give a gift that gets the group working together and communicating in fun, exciting challenges. A gift card for Escape Copenhagen suits any occasion.
+t15 | Gift card for Escape Room
+t16 | Gift card for an escape room or another experience with us.
+t17 | Gift card for an experience
+t18 | Any amount
+t19 | Choose the amount yourself.
+t20 | Gift card for an amount
+t21 | Escape room experiences
+t22 | We offer a wide range of escape rooms with different themes and difficulty levels.
+t23 | The perfect gift card
+t24 | The recipient chooses the experience they like. You can give a gift card for a specific amount or for a specific experience.
+t25 | Gift cards for every occasion
+t26 | The gift card is perfect for birthdays, anniversaries, Christmas or as a surprise.
+t27 | A unique experience to give
+t28 | An escape room is a unique way to spend time together.
+t29 | Easy and convenient to buy
+t30 | You can buy gift cards online or in our physical shops. You choose the amount or experience. If you buy online, the gift card can be sent to the recipient's postal address or email, or you can print it yourself.
+t31 | Order your gift card online today!
+t32 | Gift card for an experience
+t33 | Gift card for an amount
+t34 | Questions? Write to <a href="mailto:info@escape-cph.dk">info@escape-cph.dk</a> or call <a href="tel:+4542909191">+45 4290 9191</a>.

@@ -1,0 +1,128 @@
+_title | Learning games – games that make the message stick | Escape CPH
+_desc | We develop learning games for organisations: IT security, recruitment, education and outreach. Five formats – with us, at your site or tailor-made.
+t43 | Book a meeting
+t46 | Learning that is remembered
+t47 | We develop games for organisations that have a message that needs to stick. That applies to IT security, recruitment, education or outreach – and each time with the same craftsmanship we have used to build 11 escape rooms since 2014.
+t48 | <a class="btn btn-primary" href="#kontakt">Book a no-obligation meeting</a><a class="btn btn-outline" href="#cases">See cases</a>
+t49 | Why a game?
+t50 | You remember what you solved yourself
+t51 | Participants don't read about a phishing attack – they uncover it themselves, under time pressure and together with their colleagues.
+t52 | It starts conversations
+t53 | A good game is talked about afterwards. That is where the message spreads through the organisation.
+t54 | It can be followed up
+t55 | The game can be the start of a programme of workshops and exercises that anchor the learning.
+t56 | Five ways to play
+t57 | Come to us, have the game brought to you, or have a brand new one developed. Choose the format that fits your goals, number of participants and everyday life.
+t58 | In Copenhagen
+t59 | You come to us and play in our permanent rooms in central Copenhagen. Two teams can compete against each other.
+t60 | Where
+t61 | Tornebuskegade 1
+t62 | Participants
+t63 | 3–6 per team
+t64 | Duration
+t65 | 60 min
+t66 | Product
+t67 | HACKED! I + II
+t68 | At your site
+t69 | We drive a full escape room in a container to your workplace, so everyone can play during the day.
+t70 | Where
+t71 | Your premises
+t72 | Participants
+t73 | 48 employees per day
+t74 | Duration
+t75 | 45 min per team
+t76 | Product
+t77 | HACKED! mobile
+t78 | <strong>Customers: </strong>Novo Nordisk, Lundbeck, LEO Pharma, Banedanmark, Topsoe and Carlsberg
+t79 | In your rooms
+t80 | A team game that we set up in your own rooms. No conversion required, just a table and a screen.
+t81 | Where
+t82 | Your rooms
+t83 | Participants
+t84 | Teams of about 5, typically 20–100 in total
+t85 | Duration
+t86 | 60–90 min
+t87 | Product
+t88 | White Hat Hackers
+t89 | <strong>Customers: </strong>Banedanmark, Dinero, Furesø Municipality and Cloud2
+t90 | Walk and learn
+t91 | Participants walk from post to post in the city or at the workplace. Each post holds a task and a lesson.
+t92 | Where
+t93 | Outdoors in the city or indoors at your site
+t94 | Participants
+t95 | Duration
+t96 | 2–4 hours
+t97 | Product
+t98 | Developed for you
+t99 | <strong>Customers: </strong>e-nettet (city run) and Lundbeck (awareness hunt)
+t100 | Tailor-made
+t101 | A game we develop from scratch for your exact message, place and target group – from canteen games to puzzle cases.
+t102 | Where
+t103 | Wherever it makes sense
+t104 | Participants
+t105 | From a single class to the whole group – we have developed games that scale to 70,000 employees
+t106 | Duration
+t107 | As needed
+t108 | Product
+t109 | Developed from scratch for you
+t110 | <strong>Customers: </strong>Novo Nordisk and business schools in North Jutland
+t111 | What can the games be about?
+t112 | IT security and awareness
+t113 | Phishing, social engineering, AI attacks and NIS2. HACKED! and White Hat Hackers.
+t114 | See Cyber Security &rarr;
+t115 | Recruitment and education
+t116 | Games that give prospective pupils and students a taste of a trade or programme.
+t117 | Outreach at museums
+t118 | The story becomes a game that visitors are part of themselves.
+t119 | Your message
+t120 | Do you have something employees or customers need to understand and remember? Then let's talk about how it can become a game.
+t121 | How we work
+t122 | Need
+t123 | What should participants be able to do, know or do afterwards?
+t124 | Concept
+t125 | Format, story and puzzles that carry the message.
+t126 | Development
+t127 | We test with real players and build the physical parts.
+t128 | Delivery
+t129 | The game runs – at your site, with us or out in the city.
+t130 | Follow-up
+t131 | Workshops and exercises that anchor the learning.
+t132 | Cases
+t133 | <span class="lp-client">e-nettet</span><span class="lp-tag">Walk and learn</span>
+t134 | City run about AI and social engineering
+t135 | A puzzle walk where each post teaches participants to recognise an attack – from AI to clean desk.
+t136 | <span class="lp-client">Lundbeck</span><span class="lp-tag">Walk and learn</span>
+t137 | Awareness hunt without an instructor
+t138 | Interactive posts at the workplace that employees play at their own pace.
+t139 | <span class="lp-client">Novo Nordisk</span><span class="lp-tag">Tailor-made</span>
+t140 | Canteen game for 70,000 employees
+t141 | An AI locks people out of the systems. But who is actually controlling the AI?
+t142 | <span class="lp-client">Banedanmark and Dinero</span><span class="lp-tag">In your rooms</span>
+t143 | Awareness in the rooms
+t144 | The in-room version of the city run, so whole departments could play without leaving the office.
+t145 | <span class="lp-client">Furesø Municipality</span><span class="lp-tag">In your rooms</span>
+t146 | Programme for system administrators
+t147 | White Hat Hackers as the start of a programme with follow-up exercises and risk workshops.
+t148 | <span class="lp-client">Business schools in North Jutland</span><span class="lp-tag">Tailor-made</span>
+t149 | Escape room at the trade fair
+t150 | Portable trade-fair material that gives prospective office trainees a taste of the programme.
+t151 | What our customers say
+t152 | “It’s a great experience for everyone. It completely met my expectations.”
+t153 | <strong>Morten Pedersen</strong><br>CISO, Banedanmark
+t154 | “Super great feedback from the organization and definitely something that has been talked about afterwards.”
+t155 | <strong>Ida Bongosia Brun</strong><br>Head of IT Governance, Uno-X
+t156 | “It’s the obvious way to run cyber training, because it’s as hands-on as anything can get.”
+t157 | <strong>Morten B. Deleuran</strong><br>Head of IT, Peter Justesen
+t158 | Good questions
+t159 | What does a learning game cost?
+t160 | It depends on format and scope. Our existing experiences start from DKK 480 per person. A Walk and learn experience typically costs from DKK 50,000, and a fully custom-designed game typically runs to several hundred thousand kroner. Tell us what you want to achieve and we will give a concrete quote.
+t161 | How long does it take to develop a tailor-made game?
+t162 | Developing a new game is typically measured in months. If you have a specific date, for example a kickoff or an awareness campaign, tell us early and we will plan around it.
+t163 | Can the game be adapted to our organisation?
+t164 | Yes. We adapt the game to your exact organisation and the situation you are in – from the story and examples to the topics employees should learn more about.
+t165 | How many can play in one day?
+t166 | It depends on the format. In Copenhagen 3–6 people play per team, and in the container 48 employees can complete the game in one day. For the other formats we adapt the capacity to you – we have developed games that scale to 70,000 employees.
+t167 | Let's talk about your message
+t168 | Briefly tell us what you want to achieve. Then we will get back to you with an idea for how it can become a game – completely without obligation.
+t169 | <strong>Martin T. Harss</strong><span>Partner, Escape Copenhagen</span><a href="tel:+4540489731">+45 4048 9731</a>
+t170 | <a class="btn btn-primary" href="tel:+4542909191">Call +45 4290 9191</a> <a class="btn btn-outline" href="mailto:info@escape-cph.dk">Write to us</a> <a class="btn btn-outline" href="cyber-sikkerhed.html">See Cyber Security</a>

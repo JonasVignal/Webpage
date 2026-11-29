@@ -1,0 +1,11 @@
+_title | Vikings | Escape room in Copenhagen | Play from 240 kr.
+_desc | Vikings Escape Room in Copenhagen: You are stranded in the year 966 and must steal energy crystals for your time machine. 4-16 players, 60 min. Nørre Voldgade 18.
+t1 | Vikings Escape Room
+t2 | You are time travellers stranded in the year of our Lord 966. To get back to the present you need crystals as fuel for your time machine.
+t3 | 4-16 players
+t8 | <strong>We are constantly experimenting with new technology, and by mistake you are stranded in the year of our Lord 966. Do you have what it takes to get back to the present?</strong>
+t9 | You have heard that the local Viking chieftain hides energy crystals in his fortress. Erik is away raiding, but unfortunately you can already see his square sails on the horizon, so they will soon be ashore. Erik and his men rarely welcome unexpected guests.
+t10 | Can you steal the energy crystals before the Vikings return?
+t11 | <strong>Battle Room - Vikings</strong>
+t12 | If you are between 8 and 16 players, you can be split into two groups and compete against each other in two separate but identical rooms.
+t13 | Competition between two teams adds extra excitement and a little time pressure. When booking, check that both rooms (A &amp; B) are available.

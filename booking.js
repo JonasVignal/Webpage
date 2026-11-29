@@ -172,7 +172,7 @@
      State
      ---------------------------------------------------------------------- */
   var S = {
-    open: false, lang: 'da', step: 1,
+    open: false, lang: (/^\/en(\/|$)/.test(location.pathname) ? 'en' : 'da'), step: 1,
     day: null, stripStart: 0, calOpen: false, calMonth: null,
     sel: [],            // 'YYYY-MM-DD|roomId|HH:MM'
     sess: {},           // 'YYYY-MM-DD|HH:MM' -> players

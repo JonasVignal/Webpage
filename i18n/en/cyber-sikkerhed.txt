@@ -1,0 +1,63 @@
+_title | Cyber Security – cyber awareness that is remembered | Escape CPH
+_desc | Cyber awareness training as an escape room: HACKED! in Copenhagen, HACKED! container at your site and the in-house game White Hat Hackers. Developed with the Danish Centre for Cyber Security.
+t43 | Book a meeting
+t46 | Cyber awareness that is remembered
+t47 | Employees are your first line of defence – spoil them instead of drowning them in more e-learning. Our games teach them to recognise phishing, password protection, tailgating and AI clones by standing in the middle of an attack themselves, together with their colleagues.
+t48 | HACKED! was developed based on recommendations from the Danish Centre for Cyber Security.
+t49 | <a class="btn btn-primary" href="#produkter">See the three formats</a><a class="btn btn-outline" href="#kontakt">Book a meeting</a>
+t50 | Three ways to train
+t51 | <a href="#kbh">HACKED! in Copenhagen</a>
+t52 | <a href="#container">HACKED! container</a>
+t53 | <a href="#moedelokale">In-house game</a>
+t54 | Where
+t55 | Tornebuskegade 1, Copenhagen K
+t56 | At your site
+t57 | In your rooms
+t58 | Participants
+t59 | 3–6 per team, up to 12 at a time
+t60 | 48 per day
+t61 | Teams of about 5, typically 20–100
+t62 | Duration
+t63 | 60 min
+t64 | 45 min per team
+t65 | 60–90 min
+t66 | Best for
+t67 | Departments and teams that want to get out of the office
+t68 | The whole workplace in one week
+t69 | Large groups without leaving the office
+t70 | Content
+t71 | Tailgating, passwords and phishing
+t72 | Tailgating, passwords and phishing
+t73 | IT security training with a focus on AI
+t74 | HACKED! in Copenhagen
+t75 | You go on a playful and challenging trip to the company Defence Robotics, which is under cyber attack. Along the way you meet the attacks your own company could be exposed to – and learn to recognise them.
+t76 | We have two rooms, so you can split into two teams and compete against each other.
+t77 | 3–6 people per team, up to 12 at a time
+t78 | 60 minutes
+t79 | Tornebuskegade 1, 2 minutes' walk from Nørreport. Parking under Israels Plads
+t80 | <a class="btn btn-primary" href="hacked.html">Book HACKED!</a><a class="btn btn-outline" href="https://cyberescaperoom.dk" target="_blank" rel="noopener">Read more ↗</a>
+t81 | HACKED! container
+t82 | The same escape room – built into a 12-metre container that we set up at your workplace. Employees play during the working day, without anyone having to leave the building.
+t83 | 48 employees per day
+t84 | 45 minutes per team
+t85 | Requires space for a 12 m container
+t86 | <strong>Has visited, among others: </strong>Novo Nordisk, Lundbeck, LEO Pharma, Banedanmark, Topsoe and Carlsberg.
+t87 | <a class="btn btn-primary" href="#kontakt">Get the container to your site</a><a class="btn btn-outline" href="https://cyberescaperoom.dk" target="_blank" rel="noopener">Read more ↗</a>
+t88 | In-house game: White Hat Hackers
+t89 | An interactive team game that we set up in your own rooms. The game focuses on one of the fastest-growing threats: fake video and audio recordings created with AI.
+t90 | Teams of about 5 people, typically 20–100 participants in total
+t91 | 60–90 minutes
+t92 | No conversion – just a table and a screen
+t93 | <strong>Played by, among others: </strong>Banedanmark, Dinero, Furesø Municipality and Cloud2.
+t94 | <a class="btn btn-primary" href="#kontakt">Book a meeting</a>
+t95 | What our customers say
+t96 | “It’s a great experience for everyone. It completely met my expectations.”
+t97 | <strong>Morten Pedersen</strong><br>CISO, Banedanmark
+t98 | “Super great feedback from the organization and definitely something that has been talked about afterwards.”
+t99 | <strong>Ida Bongosia Brun</strong><br>Head of IT Governance, Uno-X
+t100 | “It’s the obvious way to run cyber training, because it’s as hands-on as anything can get.”
+t101 | <strong>Morten B. Deleuran</strong><br>Head of IT, Peter Justesen
+t102 | We have trained employees at, among others
+t103 | Which format suits you?
+t104 | Call or write and we will find the best solution for your employees and your awareness plan.
+t105 | <a class="btn btn-primary" href="tel:+4542909191">Call +45 4290 9191</a><a class="btn btn-outline" href="mailto:info@escape-cph.dk">Write to us</a><a class="btn btn-outline" href="faq.html">See FAQ</a>

@@ -355,12 +355,12 @@
     },
     {
       "source": "/en/rooms/the-rogue-general",
-      "destination": "/rogue-general.html",
+      "destination": "/en/rogue-general.html",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-rogue-general/",
-      "destination": "/rogue-general.html",
+      "destination": "/en/rogue-general.html",
       "permanent": true
     },
     {
@@ -375,12 +375,12 @@
     },
     {
       "source": "/en/rooms/dr-evils-plan",
-      "destination": "/dr-evils-plan.html",
+      "destination": "/en/dr-evils-plan.html",
       "permanent": true
     },
     {
       "source": "/en/rooms/dr-evils-plan/",
-      "destination": "/dr-evils-plan.html",
+      "destination": "/en/dr-evils-plan.html",
       "permanent": true
     },
     {
@@ -395,12 +395,12 @@
     },
     {
       "source": "/en/rooms/hacked",
-      "destination": "/hacked.html",
+      "destination": "/en/hacked.html",
       "permanent": true
     },
     {
       "source": "/en/rooms/hacked/",
-      "destination": "/hacked.html",
+      "destination": "/en/hacked.html",
       "permanent": true
     },
     {
@@ -415,12 +415,12 @@
     },
     {
       "source": "/en/rooms/vikings",
-      "destination": "/vikings.html",
+      "destination": "/en/vikings.html",
       "permanent": true
     },
     {
       "source": "/en/rooms/vikings/",
-      "destination": "/vikings.html",
+      "destination": "/en/vikings.html",
       "permanent": true
     },
     {
@@ -435,12 +435,12 @@
     },
     {
       "source": "/en/rooms/the-terrorist-cell",
-      "destination": "/terrorist-cell.html",
+      "destination": "/en/terrorist-cell.html",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-terrorist-cell/",
-      "destination": "/terrorist-cell.html",
+      "destination": "/en/terrorist-cell.html",
       "permanent": true
     },
     {
@@ -455,32 +455,32 @@
     },
     {
       "source": "/en/rooms/the-psychotic-janitor",
-      "destination": "/psychotic-janitor.html",
+      "destination": "/en/psychotic-janitor.html",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-psychotic-janitor/",
-      "destination": "/psychotic-janitor.html",
+      "destination": "/en/psychotic-janitor.html",
       "permanent": true
     },
     {
       "source": "/en/rooms",
-      "destination": "/index.html#rooms",
+      "destination": "/en/#rooms",
       "permanent": true
     },
     {
       "source": "/en/rooms/",
-      "destination": "/index.html#rooms",
+      "destination": "/en/#rooms",
       "permanent": true
     },
     {
       "source": "/en/rooms/enter-the-mind",
-      "destination": "/index.html#rooms",
+      "destination": "/en/#rooms",
       "permanent": true
     },
     {
       "source": "/en/rooms/enter-the-mind/",
-      "destination": "/index.html#rooms",
+      "destination": "/en/#rooms",
       "permanent": true
     },
     {
@@ -495,12 +495,12 @@
     },
     {
       "source": "/en/virtual-reality/save-notre-dame-on-fire",
-      "destination": "/vr-save-notre-dame-on-fire.html",
+      "destination": "/en/vr-save-notre-dame-on-fire.html",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/save-notre-dame-on-fire/",
-      "destination": "/vr-save-notre-dame-on-fire.html",
+      "destination": "/en/vr-save-notre-dame-on-fire.html",
       "permanent": true
     },
     {
@@ -515,12 +515,12 @@
     },
     {
       "source": "/en/virtual-reality/the-dagger-of-time",
-      "destination": "/vr-the-dagger-of-time.html",
+      "destination": "/en/vr-the-dagger-of-time.html",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/the-dagger-of-time/",
-      "destination": "/vr-the-dagger-of-time.html",
+      "destination": "/en/vr-the-dagger-of-time.html",
       "permanent": true
     },
     {
@@ -535,12 +535,12 @@
     },
     {
       "source": "/en/virtual-reality/escape-the-lost-pyramid",
-      "destination": "/vr-escape-the-lost-pyramid.html",
+      "destination": "/en/vr-escape-the-lost-pyramid.html",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/escape-the-lost-pyramid/",
-      "destination": "/vr-escape-the-lost-pyramid.html",
+      "destination": "/en/vr-escape-the-lost-pyramid.html",
       "permanent": true
     },
     {
@@ -555,12 +555,12 @@
     },
     {
       "source": "/en/virtual-reality/star-force",
-      "destination": "/vr-star-force.html",
+      "destination": "/en/vr-star-force.html",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/star-force/",
-      "destination": "/vr-star-force.html",
+      "destination": "/en/vr-star-force.html",
       "permanent": true
     },
     {
@@ -575,12 +575,12 @@
     },
     {
       "source": "/en/virtual-reality/beyond-medusas-gate",
-      "destination": "/vr-beyond-medusas-gate.html",
+      "destination": "/en/vr-beyond-medusas-gate.html",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/beyond-medusas-gate/",
-      "destination": "/vr-beyond-medusas-gate.html",
+      "destination": "/en/vr-beyond-medusas-gate.html",
       "permanent": true
     },
     {
@@ -595,102 +595,102 @@
     },
     {
       "source": "/en/virtual-reality/stop-the-bomb",
-      "destination": "/virtual-reality.html",
+      "destination": "/en/virtual-reality.html",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/stop-the-bomb/",
-      "destination": "/virtual-reality.html",
+      "destination": "/en/virtual-reality.html",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality",
-      "destination": "/virtual-reality.html",
+      "destination": "/en/virtual-reality.html",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/",
-      "destination": "/virtual-reality.html",
+      "destination": "/en/virtual-reality.html",
       "permanent": true
     },
     {
       "source": "/en/bachelor-party-in-copenhagen",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/en/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/en/bachelor-party-in-copenhagen/",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/en/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/en/family-activities-in-copenhagen",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/en/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/en/family-activities-in-copenhagen/",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/en/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/en/team-building-for-companies",
-      "destination": "/index.html#erhverv",
+      "destination": "/en/#erhverv",
       "permanent": true
     },
     {
       "source": "/en/team-building-for-companies/",
-      "destination": "/index.html#erhverv",
+      "destination": "/en/#erhverv",
       "permanent": true
     },
     {
       "source": "/en/team-building-in-copenhagen",
-      "destination": "/index.html#teambuilding",
+      "destination": "/en/#teambuilding",
       "permanent": true
     },
     {
       "source": "/en/team-building-in-copenhagen/",
-      "destination": "/index.html#teambuilding",
+      "destination": "/en/#teambuilding",
       "permanent": true
     },
     {
       "source": "/en/about-us",
-      "destination": "/om-os.html",
+      "destination": "/en/om-os.html",
       "permanent": true
     },
     {
       "source": "/en/about-us/",
-      "destination": "/om-os.html",
+      "destination": "/en/om-os.html",
       "permanent": true
     },
     {
       "source": "/en/faq",
-      "destination": "/faq.html",
+      "destination": "/en/faq.html",
       "permanent": true
     },
     {
       "source": "/en/faq/",
-      "destination": "/faq.html",
+      "destination": "/en/faq.html",
       "permanent": true
     },
     {
       "source": "/en/book",
-      "destination": "/index.html",
+      "destination": "/en/",
       "permanent": true
     },
     {
       "source": "/en/book/",
-      "destination": "/index.html",
+      "destination": "/en/",
       "permanent": true
     },
     {
       "source": "/en/forside",
-      "destination": "/index.html",
+      "destination": "/en/",
       "permanent": true
     },
     {
       "source": "/en/forside/",
-      "destination": "/index.html",
+      "destination": "/en/",
       "permanent": true
     },
     {
@@ -1246,7 +1246,7 @@
   ],
   "functions": {
     "api/sitemap.js": {
-      "includeFiles": "*.html"
+      "includeFiles": "{*.html,en/*.html}"
     }
   }
 }

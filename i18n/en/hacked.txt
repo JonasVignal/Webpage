@@ -1,0 +1,14 @@
+_title | HACKED! | Cyber security escape room in Copenhagen | Play from 240 kr.
+_desc | HACKED! – a cyber security escape room in Copenhagen: Help Defence Robotics defend their valuable data. 3-12 players, 60 min. Tornebuskegade 1.
+t1 | HACKED! Escape Room
+t2 | You are a group of agents from ESC's elite cyber security unit.<br>Your mission: stop the cyber criminals before they gain access to valuable data.
+t3 | 3-12 players
+t5 | Tornebuskegade 1 / mobile unit
+t8 | <strong>You are a group of agents from ESC's elite cyber security unit.<br>Your mission: stop the cyber criminals before they gain access to valuable data.</strong>
+t9 | Alarm bells are ringing at the Defence Robotics CEO's office. Defence Robotics has just signed a deal with the armed forces for their latest product, ShieldBotXtreme.
+t10 | Now mysterious emails have started arriving for the company's employees, and the CEO fears that hackers are preparing a large-scale attack. If the design and technology of the new product are leaked, it will be a disaster!<br>It is now up to you agents to step into Defence Robotics and avert the attack. Do you have what it takes?
+t11 | The HACKED! game was developed based on recommendations from the Danish Centre for Cyber Security and is used by many companies to create a relevant and positive dialogue about cyber security.
+t12 | <strong>Battle Room - HACKED!</strong>
+t13 | If you are between 6-12 players you can be split into two teams and compete against each other in two separate but identical escape rooms. Competition between two teams always adds an extra layer of time pressure.
+t14 | When booking, check that both rooms (A &amp; B) are available.
+t15 | Mobile Solution

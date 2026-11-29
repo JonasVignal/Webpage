@@ -1,0 +1,7 @@
+_title | Dr. Evil’s Plan | Escape room in Copenhagen | Play from 240 kr.
+_desc | Dr. Evil’s Plan – escape room in Copenhagen: Stop Dr. Evil's Fake News server and his evil plan for world domination in 60 minutes. 4-8 players. Nørre Voldgade 18.
+t1 | Dr. Evil's Plan Escape Room
+t2 | Dr. Evil's Fake News server is ready to attack the world. You have just 60 minutes to stop him from carrying out his evil plan for world domination.
+t3 | 4-8 players
+t8 | <strong>Dr. Evil's Fake News server is ready to attack the whole world. You have just 60 minutes to stop him from carrying out his evil plan for world domination.</strong>
+t9 | Your mission: stop Dr. Evil from carrying out his evil plan to spread fear, lies and chaos in the world. From mission control you have been given a micro SD card with a virus, which you must insert into Dr. Evil's Fake News server to destroy it. You only have 60 minutes before it is too late...

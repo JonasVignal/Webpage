@@ -1,0 +1,50 @@
+Ring op || Call
+Book || Book
+Menu || Menu
+Handlingen er udført! || Done!
+Sprog || Language
+Øvrige spil || Other games
+Fra <span class="min-price">240</span> kr p.p. || From <span class="min-price">240</span> DKK p.p.
+Har du spørgsmål? Besøg vores <a href="faq.html">FAQ</a> eller ring på <a href="tel:+4542909191">+45 4290 9191</a> || Have a question? Visit our <a href="faq.html">FAQ</a> or call <a href="tel:+4542909191">+45 4290 9191</a>
+<strong>Hacked!</strong><span>60 min | 3-12 deltagere</span> || <strong>Hacked!</strong><span>60 min | 3-12 players</span>
+<strong>The Rogue General</strong><span>60 min | 3-8 deltagere</span> || <strong>The Rogue General</strong><span>60 min | 3-8 players</span>
+<strong>The Psychotic Janitor</strong><span>60 min | 4-16 deltagere</span> || <strong>The Psychotic Janitor</strong><span>60 min | 4-16 players</span>
+<strong>The Terrorist Cell</strong><span>60 min | 4-16 deltagere</span> || <strong>The Terrorist Cell</strong><span>60 min | 4-16 players</span>
+<strong>Dr. Evil’s Plan</strong><span>60 min | 4-8 deltagere</span> || <strong>Dr. Evil’s Plan</strong><span>60 min | 4-8 players</span>
+<strong>Vikings</strong><span>60 min | 4-16 deltagere</span> || <strong>Vikings</strong><span>60 min | 4-16 players</span>
+<strong>Stop The Bomb</strong><span>60 min | 12-60 deltagere</span> || <strong>Stop The Bomb</strong><span>60 min | 12-60 players</span>
+<strong>Herredsfogden Morderjagt</strong><span>120 min | 3-6 deltagere</span> || <strong>The Bailiff's Murder Hunt</strong><span>120 min | 3-6 players</span>
+<strong>Virtual Reality</strong><span>60 min | 2 eller 4 deltagere</span> || <strong>Virtual Reality</strong><span>60 min | 2 or 4 players</span>
+60 min. || 60 min.
+Nørre Voldgade 18 || Nørre Voldgade 18
+45 min | 2 deltagere || 45 min | 2 players
+60 min | 2 deltagere || 60 min | 2 players
+Nørre Farimagsgade 7 || Nørre Farimagsgade 7
+2 deltagere || 2 players
+Deltagerantal? || Number of players?
+VR er til 2 deltagere. || VR is for 2 players.
+Sprog? || Language?
+Spillet foregår på engelsk, men vores gamemaster instruerer jer på dansk/engelsk og kan hjælpe/hinte jer på dansk/engelsk. || The game is in English, but our gamemaster briefs you in Danish/English and can help/hint you in Danish/English.
+Alder? || Age?
+Vi anbefaler at deltagere til VR er minimum 13 år. || We recommend that VR players are at least 13 years old.
+Briller? || Glasses?
+Hvis du bruger briller anbefaler vi kontaktlinser til VR spil. Nogle kan dog have egne briller på under VR-brillen, det kommer lidt an på størrelsen af brillen. || If you wear glasses we recommend contact lenses for VR games. Some can wear their own glasses under the VR headset, depending on the size of the glasses.
+Stå/sidde? || Standing/sitting?
+Er Virtual Reality for alle? || Is Virtual Reality for everyone?
+Du bør være minimum 13 år for at prøve Virtual Reality. VR anbefales ikke til epileptikere.<br><a href="http://static.oculus.com/documents/health-and-safety-warnings.pdf" target="_blank" rel="noopener">Se Oculus Rifts anbefalinger</a> || You should be at least 13 years old to try Virtual Reality. VR is not recommended for people with epilepsy.<br><a href="http://static.oculus.com/documents/health-and-safety-warnings.pdf" target="_blank" rel="noopener">See Oculus Rift's recommendations</a>
+Hvilken teknologi? || Which technology?
+Flere VR-spil || More VR games
+<a href="virtual-reality.html">Se alle VR spil &rarr;</a> || <a href="virtual-reality.html">See all VR games &rarr;</a>
+<strong>Save Notre-Dame on fire</strong><span>45 min | 2 deltagere</span> || <strong>Save Notre-Dame on fire</strong><span>45 min | 2 players</span>
+<strong>Star Force</strong><span>45 min | 2 deltagere</span> || <strong>Star Force</strong><span>45 min | 2 players</span>
+<strong>Escape The Lost Pyramid</strong><span>60 min | 2 deltagere</span> || <strong>Escape The Lost Pyramid</strong><span>60 min | 2 players</span>
+<strong>The Dagger Of Time</strong><span>60 min | 2 deltagere</span> || <strong>The Dagger Of Time</strong><span>60 min | 2 players</span>
+<strong>Beyond Medusa's Gate</strong><span>60 min | 2 deltagere</span> || <strong>Beyond Medusa's Gate</strong><span>60 min | 2 players</span>
+Er jeres VR spil et Escape Room? || Is your VR game an escape room?
+Alle grundprincipper i vores UBISOFT spil, er de samme som i vores fysiske Escape Rooms: I er fastlåst i en situation, og skal slippe ud via nysgerrighed, samarbejde og kreativ logisk tænkning. Dog foregår det hele i Virtual Reality. I kan se hinanden og skal samarbejde, som hvis det var et fysisk Escape Room. || All the basic principles in our UBISOFT games are the same as in our physical escape rooms: you are locked in a situation and must get out through curiosity, teamwork and creative, logical thinking. It all takes place in Virtual Reality, though. You can see each other and must cooperate as if it were a physical escape room.
+Spillet kan foregå på engelsk, tysk, spansk eller fransk, men vores gamemaster hjælper jer på dansk eller engelsk. || The game can be played in English, German, Spanish or French, but our gamemaster helps you in Danish or English.
+I står op gennem hele spillet. || You stand up throughout the game.
+I vores UBISOFT Escape Rooms/games bruger vi HTC Vive pro. || In our UBISOFT escape rooms/games we use the HTC Vive Pro.
+Spillet er programmeret til to deltagere. || The game is programmed for two players.
+Se mere <a href="virtual-reality.html">her</a> || See more <a href="virtual-reality.html">here</a>
+45 min. || 45 min.

@@ -1,0 +1,11 @@
+_title | Beyond Medusa's Gate | VR in Copenhagen | Book today
+_desc | In this virtual reality escape room you are sent back to ancient Greece to solve the mystery of the lost ship. Book here today.
+t1 | Beyond Medusa's Gate
+t6 | <strong>Greece, 445 B.C., in an age of eloquent philosophers, merciless gods and deterministic oracles.</strong>
+t7 | Somewhere on the Peloponnese peninsula, in a large cave by the Aegean Sea, an ancient artefact lies hidden. Could it be the legendary ship of the Argonauts? Using the Animus simulation program and our genetic memory database, we send you back to ancient Greece to solve the mystery!
+t8 | Find the ship! If it exists...
+t9 | FAQ Virtual Reality – Beyond Medusa's Gate
+t10 | Is Beyond Medusa's Gate an escape room?
+t11 | All the basic principles in Beyond Medusa's Gate are the same as in our physical escape rooms: you are locked in a situation and must get out through curiosity, teamwork and creative, logical thinking. It all takes place in VR, though. You can see each other and must cooperate as if it were a physical escape room.
+t21 | In Beyond Medusa's Gate you stand up throughout the game.
+t25 | In Beyond Medusa’s Gate we use the HTC Vive Pro.
