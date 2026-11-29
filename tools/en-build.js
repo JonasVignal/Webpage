@@ -40,6 +40,8 @@ for (const f of pages) {
     const re = new RegExp('>(\\s*)' + da.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(\\s*)<', 'g');
     src = src.replace(re, (m, a, b) => '>' + a + en + b + '<');
   }
+  // 2b) text directly before an inline <span> (e.g. FAQ topic chips with counters)
+  src = src.replace(/(class="faq-chip"[^>]*>)([^<]+)(<span>)/g, (m, a, t, c) => a + (chrome[t.trim()] || t) + c);
   // 3) head
   const title = tr._title, desc = tr._desc;
   src = src.replace('<html lang="da-DK">', '<html lang="en">');
