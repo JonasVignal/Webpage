@@ -116,7 +116,7 @@ t113 | "Exciting and suitably demanding. We tried the Terrorist Cell on Nørre F
 t114 | &mdash; Kasper T. & Friends &bull; 5/5 stars
 t115 | "Went to play virtual reality with some colleagues, and it was definitely a great experience! The staff were so nice and the game was of sky-high quality!"
 t116 | &mdash; Sarah B. & Team &bull; 5/5 stars
-t117 | Rated <strong>5 / 5</strong> on Google (1,000+ reviews)
+t117 | Rated <strong>4.7 / 5</strong> on Google (1,000+ reviews)
 t118 | Escape Rooms in Copenhagen
 t119 | <strong>– Escape through communication and creativity</strong>
 t120 | An escape room is an exciting and challenging live escape game where you and your group must complete a mission. Using communication, creativity and teamwork you solve puzzles and crack codes so you can complete your mission before the 60 minutes are up. At Escape Copenhagen you will find many different escape rooms, and the challenges – and the consequences – vary from game to game. What all the games have in common is that you only succeed if you put habitual thinking aside and work together as a team.
