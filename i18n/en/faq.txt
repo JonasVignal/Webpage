@@ -57,7 +57,7 @@ t54 | Yes, we have a variety of things in the fridge. If you pay by invoice, a c
 t55 | It can be enjoyed before or after the game :-)
 t56 | Is it safe, and what about claustrophobia?
 t57 | Escape rooms are completely harmless, and everyone can take part. Being "locked in" can feel a little daunting, but once the clock starts, 99.9% of participants put any claustrophobia aside and the team works intensely together to solve the tasks.
-t58 | <strong>Fire safety:</strong> We have plenty of space and good escape routes. We have a maximum of 24 participants spread over 200+ m². Our game master, who is on site, monitors all guests with audio and video through two independent systems. We have smoke alarms installed in all games as well as fire-fighting equipment on site and marked escape routes. We have no open flames or other particularly flammable elements in our games. All our rooms are unlocked or can easily be escaped via EXIT buttons for magnetic locks.
+t58 | <strong>Fire safety:</strong> We have plenty of space and good escape routes. We have a maximum of 32 participants spread over 200+ m². Our game master, who is on site, monitors all guests with audio and video through two independent systems. We have smoke alarms installed in all games as well as fire-fighting equipment on site and marked escape routes. We have no open flames or other particularly flammable elements in our games. All our rooms are unlocked or can easily be escaped via EXIT buttons for magnetic locks.
 t59 | If you have questions, feel free to write to us at <a href="mailto:info@escape-cph.dk">info@escape-cph.dk</a>.
 t60 | Children, young people and accessibility
 t61 | Can children take part?

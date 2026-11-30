@@ -8,7 +8,7 @@ t5 | BOOK ONLINE
 t6 | <span class="price-from">From <span class="min-price">240</span> DKK</span> <a href="#rooms" class="banner-priser-link">SEE ALL OUR PRICES &rarr;</a>
 t7 | <span class="stat-number">1100m²</span> <span class="stat-label">Escape rooms in Copenhagen</span>
 t8 | <span class="stat-number">Since 2014</span> <span class="stat-label">Our first room on Refshaleøen</span>
-t9 | <span class="stat-number">10 Rooms</span> <span class="stat-label">Up to 80 participants at once</span>
+t9 | <span class="stat-number">10 Rooms</span> <span class="stat-label">Up to 76 participants at once</span>
 t10 | <span class="stat-number">+175,000</span> <span class="stat-label">Happy customers and events</span>
 t11 | Welcome to mission control. You have <strong>60 minutes</strong> to solve a series of puzzles together. Can you keep the overview and complete the tasks before it's too late? Take on the challenge in one of our many escape rooms. <span class="pulse-text">The clock is ticking...</span>
 t12 | FEATURED EXPERIENCES
@@ -47,7 +47,7 @@ t44 | Hacked!
 t45 | A sophisticated cyber attack threatens the infrastructure. Crack the encryption and save the system.
 t46 | Read more
 t47 | Book Room
-t48 | Planning a larger company event or bachelor party for up to 80 participants?
+t48 | Planning a larger company event or bachelor party for up to 76 participants?
 t49 | BOOK THE WHOLE HOUSE OR MULTIPLE ROOMS &rarr;
 t50 | What is an escape room?
 t51 | An escape room is a team building activity for companies, friends and families looking for a challenging experience.
@@ -55,7 +55,7 @@ t52 | In a <a href="#rooms" class="inline-link">classic escape room</a> you are 
 t53 | WATCH A VIDEO ABOUT THE EXPERIENCE
 t54 | Who can take part?
 t55 | <span>Companies & Team Building</span> <span class="acc-icon">&minus;</span>
-t56 | Escape rooms have become incredibly popular for corporate events and team building, because the game challenges habitual thinking and requires good communication. Escape Copenhagen is one of Denmark's largest providers, with capacity for <strong>80 participants at once</strong>, located right by Nørreport St. with plenty of restaurants nearby.
+t56 | Escape rooms have become incredibly popular for corporate events and team building, because the game challenges habitual thinking and requires good communication. Escape Copenhagen is one of Denmark's largest providers, with capacity for <strong>76 participants at once</strong>, located right by Nørreport St. with plenty of restaurants nearby.
 t57 | <span>Friends & Bachelor Parties</span> <span class="acc-icon">+</span>
 t58 | Tired of passive entertainment? Here you take an active part, work together and communicate under time pressure. Perfect for bachelor parties, birthdays or groups of friends who want an adrenaline rush and plenty to talk about afterwards over a drink.
 t59 | <span>Family & Children</span> <span class="acc-icon">+</span>
@@ -134,7 +134,7 @@ t131 | Frequently asked questions
 t132 | How old do you have to be to take part?
 t133 | Children aged 12 and over are welcome together with their families or adult participants, and children under 12 are free. All our games are designed for adults, and the regular escape rooms can be played by groups of mature 12-year-olds (except HACKED!, where the average age must be at least 18). Virtual Reality is recommended from age 13.
 t134 | How many people can take part in an escape room?
-t135 | Most escape rooms are for 4-8 players. The Rogue General and HACKED! can be booked from 3 people, Virtual Reality is for 2 people, and four of our themes also exist as battle rooms with room for up to 16 players at a time. In total we can have up to about 80 participants playing at the same time.
+t135 | Most escape rooms are for 4-8 players. The Rogue General and HACKED! can be booked from 3 people, Virtual Reality is for 2 people, and four of our themes also exist as battle rooms with room for up to 16 players at a time. In total we can have up to about 76 participants playing at the same time.
 t136 | Can I cancel or change my booking?
 t137 | Yes. Private groups can change the number of participants free of charge within the game's minimum and maximum, and cancel via the link in the booking email or by contacting us. If you cancel with less than 7 days' notice, or do not show up, we charge a no-show fee of DKK 500 (DKK 700 for Virtual Reality). For companies paying by invoice the booking is binding.
 t138 | Are the games in Danish or English?
