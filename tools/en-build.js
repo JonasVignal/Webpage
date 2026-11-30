@@ -110,6 +110,7 @@ for (const f of pages) {
     if (attr === 'href' && v === '/virtual-reality/stop-the-bomb/' && !have.has('stop-the-bomb.html')) return attr + '="/en/#room-stopbomb"';
     if (attr === 'href' && v === '/familieaktiviteter-i-koebenhavn/' && !have.has('familieaktiviteter-i-koebenhavn.html')) return attr + '="/en/#aktiviteter"';
     if (attr === 'href' && v === '/polterabend-i-koebenhavn/' && !have.has('polterabend-i-koebenhavn.html')) return attr + '="/en/#aktiviteter"';
+    if (attr === 'href' && v === '/julefrokost/' && !have.has('julefrokost.html')) return attr + '="/en/#erhverv"';
     if (attr === 'href' && v === '/teambuilding-i-koebenhavn/' && !have.has('teambuilding-i-koebenhavn.html')) return attr + '="/en/#teambuilding"';
     if (attr === 'href') { const c = v.match(/^\/([\w-]*)\/?(#.*)?$/); if (c) { const n = c[1] === '' ? 'index' : c[1]; if (have.has(n + '.html')) return attr + '="/en/' + (n === 'index' ? '' : n + '/') + (c[2] || '') + '"'; } }
     if (!v || /^(https?:|\/\/|#|mailto:|tel:|javascript:|data:|\/)/.test(v)) return m;
@@ -127,4 +128,5 @@ for (const f of pages) {
   fs.writeFileSync(path.join(ROOT, 'en', f), src);
 }
 console.log('built', pages.length, 'pages; untranslated blocks:', missingTotal);
+require('./breadcrumbs.js');
 require('./lastmod.js');

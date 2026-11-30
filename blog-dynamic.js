@@ -49,6 +49,14 @@
       var line = document.createElement('div'); line.className = 'container';
       line.innerHTML = '<p class="last-updated">Sidst opdateret: <time datetime="' + updIso + '">' + dk(updIso) + '</time></p>';
       var mainEl = document.querySelector('main'); if (mainEl) mainEl.appendChild(line);
+      var bc = document.createElement('script'); bc.type = 'application/ld+json';
+      var O = 'https://escape-cph.dk';
+      bc.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Forside', item: O + '/' },
+        { '@type': 'ListItem', position: 2, name: 'Om os', item: O + '/om-os/' },
+        { '@type': 'ListItem', position: 3, name: 'Blog', item: O + '/blog/' },
+        { '@type': 'ListItem', position: 4, name: p.title, item: O + '/blog/' + encodeURIComponent(p.slug) + '/' }
+      ] }).replace(/</g, '\\u003c'); document.head.appendChild(bc);
       var ld = document.createElement('script'); ld.type = 'application/ld+json';
       var ldObj = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, datePublished: new Date(p.date).toISOString().slice(0, 10), dateModified: updIso, author: { '@type': 'Person', name: p.author }, publisher: { '@type': 'Organization', name: 'Escape Copenhagen', url: 'https://escape-cph.dk/' }, mainEntityOfPage: 'https://escape-cph.dk/blog/' + encodeURIComponent(p.slug) + '/', inLanguage: 'da-DK' };
       if (p.cover) ldObj.image = p.cover;

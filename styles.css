@@ -2062,3 +2062,24 @@ a.nav-book-btn { display: none; white-space: nowrap; }
 .er-body p { margin: 0; }
 .er-meta { font-size: .9rem; color: var(--color-primary); font-weight: 600; }
 .er-actions { margin-top: auto; padding-top: 8px; display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* Julefrokost */
+.jf-lead { margin-bottom: 32px; }
+.jf-kicker { font-family: var(--font-heading, "Cardo", serif); font-size: 1.5rem; font-style: italic; color: var(--color-primary); margin: 0 0 8px; }
+.jf-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 28px 0; }
+.jf-stats-4 { grid-template-columns: repeat(4, 1fr); }
+.jf-stats > div { padding: 16px; border-radius: 12px; background: rgba(255,255,255,0.05); text-align: center; }
+.jf-stats strong { display: block; font-size: 1.3rem; color: var(--color-primary); }
+.jf-stats span { font-size: .9rem; opacity: .8; }
+.jf-quote { font-family: var(--font-heading, "Cardo", serif); font-size: 1.6rem; font-style: italic; text-align: center; padding: 18px 0; }
+.jf-steps { list-style: none; counter-reset: s; padding: 0; margin: 20px 0 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.jf-steps li { counter-increment: s; padding: 20px; border-radius: 12px; background: rgba(255,255,255,0.05); }
+.jf-steps li::before { content: counter(s); display: block; font-size: 2rem; font-weight: 700; color: var(--color-primary); }
+.jf-steps strong { display: block; margin: 4px 0 8px; }
+.jf-people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 20px 0 36px; }
+.jf-people > div { padding: 20px; border-radius: 12px; background: rgba(255,255,255,0.05); }
+.jf-people strong { font-size: 1.2rem; }
+.jf-people em { margin-left: 8px; opacity: .7; }
+.jf-people p { margin: 8px 0 0; }
+.jf-faq { margin: 16px 0 36px; }
+@media (max-width: 760px) { .jf-stats, .jf-stats-4, .jf-steps, .jf-people { grid-template-columns: 1fr; } }
