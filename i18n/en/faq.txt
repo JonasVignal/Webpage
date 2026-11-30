@@ -15,7 +15,7 @@ t12 | English or other languages?
 t13 | In escape rooms at least one participant must be able to understand messages in English or Danish. Our VR games are in English.
 t14 | Booking and prices
 t15 | What does it cost?
-t16 | See the prices under BOOK ONLINE at the top right of the page – the price per participant is shown when you choose a day and time.
+t16 | From DKK 240 per person depending on group size and date, see more prices under Book.
 t17 | Book online
 t18 | How do you book several games at the same time?
 t19 | In our online booking you can choose several rooms at the same time – then we split your group across the rooms. If you need help, call <a href="tel:+4542909191">42 90 91 91</a> or write to <a href="mailto:info@escape-cph.dk">info@escape-cph.dk</a>.
