@@ -24,7 +24,7 @@ t21 | If you want to book for today or tomorrow, you must call us directly on <a
 t22 | How many people can you accommodate?
 t23 | Most escape rooms are for between 4 and 8 players. We have four themes that are duplicated as battle rooms, so there are two identical games for 8 people (16 in total).
 t24 | Our smallest game is VR for two people. Otherwise it is the escape rooms "The Rogue General" and "HACKED!", which can be booked for teams of as few as 3 people.
-t25 | When we are at full capacity in all our many escape rooms, we can host almost 78 people at the same time near Nørreport st.
+t25 | When we are at full capacity in all our many escape rooms, we can host 76 people at the same time near Nørreport st.
 t26 | With our VR team building, Stop the Bomb, we have capacity for about 60 participants – at your premises. If you are between 8 and 24 people, Stop the Bomb can also be experienced with us at Nørre Voldgade 18.
 t27 | Our mobile cyber awareness training container for businesses, "HACKED!", takes up to 48 people per day or around 225 per week.
 t28 | Can we play with just 2-3 players?

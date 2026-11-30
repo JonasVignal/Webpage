@@ -5,3 +5,15 @@ t2 | Dr. Evil's Fake News server is ready to attack the world. You have just 60 
 t3 | 4-8 players
 t8 | <strong>Dr. Evil's Fake News server is ready to attack the whole world. You have just 60 minutes to stop him from carrying out his evil plan for world domination.</strong>
 t9 | Your mission: stop Dr. Evil from carrying out his evil plan to spread fear, lies and chaos in the world. From mission control you have been given a micro SD card with a virus, which you must insert into Dr. Evil's Fake News server to destroy it. You only have 60 minutes before it is too late...
+fbl1 | Players
+fbv1 | 4-8 players
+fbl2 | Duration
+fbv2 | 60 minutes
+fbl3 | Age
+fbv3 | From age 12 (children under 12 are free when accompanied by adults)
+fbl4 | Language
+fbv4 | Danish and English
+fbl5 | Address
+fbv5 | Nørre Voldgade 18, 1358 Copenhagen K
+fbl6 | Price
+fbv6 | From <span class="min-price">240</span> DKK per person

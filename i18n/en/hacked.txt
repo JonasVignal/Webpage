@@ -12,3 +12,15 @@ t12 | <strong>Battle Room - HACKED!</strong>
 t13 | If you are between 6-12 players you can be split into two teams and compete against each other in two separate but identical escape rooms. Competition between two teams always adds an extra layer of time pressure.
 t14 | When booking, check that both rooms (A &amp; B) are available.
 t15 | Mobile Solution
+fbl1 | Players
+fbv1 | 3-12 players
+fbl2 | Duration
+fbv2 | 60 minutes
+fbl3 | Age
+fbv3 | Average age of at least 18
+fbl4 | Language
+fbv4 | Danish and English
+fbl5 | Address
+fbv5 | Tornebuskegade 1, 1131 Copenhagen K (also as a mobile escape room)
+fbl6 | Price
+fbv6 | From <span class="min-price">240</span> DKK per person

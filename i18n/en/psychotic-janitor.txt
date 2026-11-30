@@ -12,3 +12,15 @@ t13 | If you are between 8-16 players you can be split into two teams and compet
 t14 | Which team solves the puzzles first?!
 t15 | When booking, check that both rooms (A &amp; B) are available.
 t16 | The Psychotic Janitor is closed every Sunday.
+fbl1 | Players
+fbv1 | 4-16 players
+fbl2 | Duration
+fbv2 | 60 minutes
+fbl3 | Age
+fbv3 | From age 12 (children under 12 are free when accompanied by adults)
+fbl4 | Language
+fbv4 | Danish and English
+fbl5 | Address
+fbv5 | Nørre Farimagsgade 7, 1364 Copenhagen K
+fbl6 | Price
+fbv6 | From <span class="min-price">240</span> DKK per person
