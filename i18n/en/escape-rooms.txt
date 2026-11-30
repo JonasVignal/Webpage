@@ -1,0 +1,29 @@
+m1 | 4-16 players &bull; 60 min. &bull; Nørre Voldgade 18
+d1 | Time travellers stranded in the Viking Age! Find energy crystals for the time machine before the Vikings return home.
+r1 | Read more
+b1 | Book
+m2 | 3-8 players &bull; 60 min. &bull; Nørre Voldgade 18
+d2 | Find the secret military documents and stop the general’s plans before time runs out.
+r2 | Read more
+b2 | Book
+m3 | 4-8 players &bull; 60 min. &bull; Nørre Voldgade 18
+d3 | Dr. Evil wants to destroy world peace. Infiltrate the laboratory and stop the doomsday weapon.
+r3 | Read more
+b3 | Book
+m4 | 4-16 players &bull; 60 min. &bull; Nørre Farimagsgade 7
+d4 | A creepy basement caretaker lurks in the shadows. Your nerves will be on edge!
+r4 | Read more
+b4 | Book
+m5 | 4-16 players &bull; 60 min. &bull; Nørre Farimagsgade 7
+d5 | You have been captured by a terrorist cell. Can you break out of the cells and stop the bomb?
+r5 | Read more
+b5 | Book
+m6 | 3-12 players &bull; 60 min. &bull; Tornebuskegade 1
+d6 | A sophisticated cyber attack threatens the infrastructure. Crack the encryption and save the system.
+r6 | Read more
+b6 | Book
+_title | Escape Rooms in Copenhagen | Book an escape room from DKK 240 | Escape Copenhagen
+_desc | See all our escape rooms in Copenhagen: Vikings, The Rogue General, Dr. Evil’s Plan, The Psychotic Janitor, The Terrorist Cell and HACKED!. Book online from DKK 240 per person.
+e1 | Escape Rooms in Copenhagen
+e2 | Choose between six escape rooms at three addresses close to Nørreport St. Every game lasts 60 minutes, and you solve tasks, puzzles and codes together under time pressure. Prices from DKK 240 per person.
+e3 | Looking for something else? Also see <a href="/virtual-reality/">Virtual Reality</a>, <a href="/virtual-reality/stop-the-bomb/">Stop The Bomb VR</a> and <a href="/herredsfogden/">The Bailiff at the Open-Air Museum</a>.
