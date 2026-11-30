@@ -1,5 +1,5 @@
 _title | Escape Room in Copenhagen | Book escape rooms from 240 kr. | Escape CPH
-_desc | Denmark's top-rated escape room | Located by Nørreport St. | Seven themes – companies, friends, family | Book online
+_desc | Copenhagen's top-rated escape room | Located by Nørreport St. | Six themes – companies, friends, family | Book online
 t1 | CENTRAL COPENHAGEN &bull; NEAR NØRREPORT ST.
 t2 | Copenhagen's Best Escape Rooms
 t3 | Our central escape rooms are located between Nørreport and City Hall Square. Book escape rooms with your colleagues, friends, for birthdays or bachelor parties.
