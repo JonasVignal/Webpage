@@ -86,7 +86,7 @@
       genericErr: 'Booking mislykkedes. Prøv igen, eller ring til os.', partialErr: 'Noget gik galt, og vi kunne ikke rydde helt op. Ring til os, så hjælper vi.',
       confirmTitle: 'Bekræft med kort', doneTitle: 'Tak for jeres booking!',
       confirmIntro: 'Jeres tider er reserveret. Bekræft bookingen med ét kort for at gennemføre den – der trækkes kun et gebyr ved udeblivelse.',
-      doneIntro: 'En bekræftelse er sendt til jeres e-mail.', guarantee: 'Kortgaranti', confirmBtn: 'Bekræft med kort', back: 'Tilbage', newBooking: 'Ny booking',
+      doneIntro: 'En bekræftelse er sendt til jeres e-mail.', guarantee: 'Kortgaranti', confirmBtn: 'Bekræft med kort', payAlt: 'Virker kortsiden ikke?', payAltLink: 'Åbn den i et nyt vindue', back: 'Tilbage', newBooking: 'Ny booking',
       dow: ['søn', 'man', 'tir', 'ons', 'tor', 'fre', 'lør'], dowL: ['søndag', 'mandag', 'tirsdag', 'onsdag', 'torsdag', 'fredag', 'lørdag'],
       mon: ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'],
       monL: ['januar', 'februar', 'marts', 'april', 'maj', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'december'],
@@ -130,7 +130,7 @@
       genericErr: 'Booking failed. Please try again or call us.', partialErr: 'Something went wrong and we could not fully clean up. Please call us and we will help.',
       confirmTitle: 'Confirm with a card', doneTitle: 'Thanks for your booking!',
       confirmIntro: 'Your times are reserved. Confirm the booking with one card to complete it – a fee is only charged for no-shows.',
-      doneIntro: 'A confirmation has been sent to your email.', guarantee: 'Card guarantee', confirmBtn: 'Confirm with card', back: 'Back', newBooking: 'New booking',
+      doneIntro: 'A confirmation has been sent to your email.', guarantee: 'Card guarantee', confirmBtn: 'Confirm with card', payAlt: 'Card page not loading?', payAltLink: 'Open it in a new window', back: 'Back', newBooking: 'New booking',
       dow: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], dowL: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
       mon: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
       monL: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
@@ -503,8 +503,15 @@
       var g = (S.avail[b.date] && S.avail[b.date].rooms[b.room] && S.avail[b.date].rooms[b.room].guarantee) || null;
       return '<div class="bk-done-card"><div><b>' + esc(room ? room.name : b.room) + '</b><span class="bk-muted">' + esc(dayLabelLong(b.date) + ' · ' + b.time + ' · ' + t.countLabel(b.persons)) + '</span>' +
         (b.paymentUrl && g ? '<span class="bk-muted sm">' + esc(t.guarantee + ': ' + fmt(g.amount)) + '</span>' : '') + '</div>' +
-        (b.paymentUrl ? '<a class="bk-cta sm" href="' + esc(b.paymentUrl) + '">' + esc(t.confirmBtn) + ICON.arrow + '</a>' : '<span class="bk-okpill">' + ICON.check + '</span>') + '</div>';
+        (b.paymentUrl ? '<button type="button" class="bk-cta sm" data-act="pay" data-url="' + esc(b.paymentUrl) + '">' + esc(t.confirmBtn) + ICON.arrow + '</button>' : '<span class="bk-okpill">' + ICON.check + '</span>') + '</div>';
     }).join('');
+    if (S.payUrl) {
+      return '<main class="bk-main narrow"><h1>' + esc(t.confirmTitle) + '</h1>' +
+        '<div class="bk-payframe"><iframe src="' + esc(S.payUrl) + '" title="' + esc(t.confirmTitle) + '" allow="payment" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' +
+        '<p class="bk-muted sm bk-payalt">' + esc(t.payAlt) + ' <a href="' + esc(S.payUrl) + '" target="_blank" rel="noopener">' + esc(t.payAltLink) + '</a></p>' +
+        (r.bookings.filter(function (b) { return b.paymentUrl; }).length > 1 ? '<button type="button" class="bk-cta ghost" data-act="closePay">' + esc(t.back) + '</button>' : '') +
+        '<button type="button" class="bk-cta ghost" data-act="finish">' + esc(t.newBooking) + '</button></main>';
+    }
     return '<main class="bk-main narrow"><h1>' + esc(needPay ? t.confirmTitle : t.doneTitle) + '</h1><p class="bk-muted">' + esc(needPay ? t.confirmIntro : t.doneIntro) + '</p>' +
       '<div class="bk-done-list">' + list + '</div>' +
       '<button type="button" class="bk-cta ghost" data-act="finish">' + esc(t.newBooking) + '</button></main>';
@@ -546,7 +553,7 @@
         S.submitting = false;
         if (res.ok && res.j.ok) {
           var pays = res.j.bookings.filter(function (b) { return b.paymentUrl; });
-          if (pays.length === 1) { window.location.href = pays[0].paymentUrl; return; }
+          S.payUrl = pays.length === 1 ? pays[0].paymentUrl : '';
           S.result = res.j; S.step = 3; S.sel = []; S.sess = {}; S.draft = {}; render(); scrollTop();
           return;
         }
@@ -599,7 +606,9 @@
       case 'submit': submit(); return;
       case 'applyPromo': applyPromo(); return;
       case 'removePromo': S.promo = null; S.promoState = ''; S.customer.promo = ''; break;
-      case 'finish': S.promo = null; S.promoState = ''; S.customer.promo = ''; S.step = 1; S.result = null; S.error = ''; S.notice = ''; S.avail = {}; S.availState = {}; scrollTop(); break;
+      case 'pay': S.payUrl = d.url; scrollTop(); break;
+      case 'closePay': S.payUrl = ''; scrollTop(); break;
+      case 'finish': S.payUrl = ''; S.promo = null; S.promoState = ''; S.customer.promo = ''; S.step = 1; S.result = null; S.error = ''; S.notice = ''; S.avail = {}; S.availState = {}; scrollTop(); break;
       default: return;
     }
     render();

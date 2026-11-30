@@ -225,6 +225,11 @@
 .bk-sum > div:first-child span:last-child { color: #fff; }
 
 /* Confirmation */
+.bk-payframe { background: #fff; border-radius: 12px; overflow: hidden; margin: 8px 0 12px; }
+.bk-payframe iframe { display: block; width: 100%; height: 1100px; max-height: 80vh; min-height: 620px; border: 0; background: #fff; }
+.bk-payalt a { color: var(--bk-orange); }
+.bk-payalt { margin: 0 0 16px; }
+.bk-main.narrow .bk-cta.ghost + .bk-cta.ghost { margin-top: 10px; }
 .bk-done-list { display: flex; flex-direction: column; gap: 10px; margin: 8px 0 16px; }
 .bk-done-card { background: var(--bk-surface); border: 1px solid var(--bk-border-soft); border-radius: 12px; padding: 16px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .bk-done-card > div { display: flex; flex-direction: column; gap: 3px; }
