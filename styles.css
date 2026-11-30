@@ -2047,3 +2047,4 @@ a.nav-book-btn { display: none; white-space: nowrap; }
 /* Sidst opdateret */
 .last-updated { text-align: center; font-size: .85rem; opacity: .6; margin: 32px 0 24px; }
 .tb-block p { margin: 0 0 14px; } .tb-block p:last-child { margin-bottom: 0; } .tb-block { align-items: start; }
+.fa-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 28px 0; } .fa-gallery img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; margin: 0; } @media (max-width: 600px) { .fa-gallery { grid-template-columns: repeat(2, 1fr); } }
