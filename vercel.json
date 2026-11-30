@@ -240,16 +240,6 @@
       "permanent": true
     },
     {
-      "source": "/institutioner-og-skoler",
-      "destination": "/laeringsspil/",
-      "permanent": true
-    },
-    {
-      "source": "/institutioner-og-skoler/",
-      "destination": "/laeringsspil/",
-      "permanent": true
-    },
-    {
       "source": "/teambuilding-for-virksomheder/cyber-awareness-training",
       "destination": "/cyber-sikkerhed/",
       "permanent": true
