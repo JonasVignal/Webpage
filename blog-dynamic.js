@@ -44,6 +44,15 @@
       document.getElementById('crumbTitle').textContent = p.title;
       document.getElementById('postMeta').innerHTML = meta(p);
       body.innerHTML = p.html; // already sanitized on the server
+      var upd = new Date(p.updatedAt || p.date); if (isNaN(upd) || upd < new Date(p.date)) upd = new Date(p.date);
+      var updIso = upd.toISOString().slice(0, 10);
+      var line = document.createElement('div'); line.className = 'container';
+      line.innerHTML = '<p class="last-updated">Sidst opdateret: <time datetime="' + updIso + '">' + dk(updIso) + '</time></p>';
+      var mainEl = document.querySelector('main'); if (mainEl) mainEl.appendChild(line);
+      var ld = document.createElement('script'); ld.type = 'application/ld+json';
+      var ldObj = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, datePublished: new Date(p.date).toISOString().slice(0, 10), dateModified: updIso, author: { '@type': 'Person', name: p.author }, publisher: { '@type': 'Organization', name: 'Escape Copenhagen', url: 'https://escape-cph.dk/' }, mainEntityOfPage: 'https://escape-cph.dk/blog/' + encodeURIComponent(p.slug) + '/', inLanguage: 'da-DK' };
+      if (p.cover) ldObj.image = p.cover;
+      ld.textContent = JSON.stringify(ldObj).replace(/</g, '\\u003c'); document.head.appendChild(ld);
     }).catch(fail);
   }
 })();

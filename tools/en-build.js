@@ -123,3 +123,4 @@ for (const f of pages) {
   fs.writeFileSync(path.join(ROOT, 'en', f), src);
 }
 console.log('built', pages.length, 'pages; untranslated blocks:', missingTotal);
+require('./lastmod.js');

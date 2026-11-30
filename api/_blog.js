@@ -161,7 +161,7 @@ function firstImage(html) {
 /** What the public site is allowed to see about a post. */
 function publicPost(p, withHtml) {
   const out = {
-    slug: p.slug, title: p.title, author: p.author, date: p.date,
+    slug: p.slug, title: p.title, author: p.author, date: p.date, updatedAt: p.updatedAt || p.date,
     excerpt: p.excerpt || excerptFrom(p.html), cover: p.cover || firstImage(p.html)
   };
   if (withHtml) out.html = p.html;
