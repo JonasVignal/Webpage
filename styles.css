@@ -280,6 +280,7 @@ a.nav-book-btn { display: none; white-space: nowrap; }
 .nav-dropdown-mega {
   min-width: 460px;
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
   padding: 20px;
 }
@@ -2013,3 +2014,5 @@ a.nav-book-btn { display: none; white-space: nowrap; }
 .home-faq-more { margin-top: 18px; }
 .home-faq-more a { color: var(--color-primary); font-weight: 600; }
 .home-faq .rp-faq-item summary h3 { font: inherit; margin: 0; padding: 0; color: inherit; letter-spacing: inherit; text-transform: none; }
+
+.nav-dropdown-mega .dropdown-all { flex: 1 0 100%; margin-top: 4px; padding-top: 12px; border-top: 1px solid var(--color-card-border); color: var(--color-primary); font-weight: 700; }
