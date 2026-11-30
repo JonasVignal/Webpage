@@ -13,16 +13,16 @@ module.exports = async function handler(req, res) {
     const root = path.join(__dirname, '..');
     for (const f of fs.readdirSync(root)) {
       if (!f.endsWith('.html') || SKIP.has(f)) continue;
-      urls.push({ loc: f === 'index.html' ? ORIGIN + '/' : ORIGIN + '/' + f });
+      urls.push({ loc: f === 'index.html' ? ORIGIN + '/' : ORIGIN + '/' + f.replace(/\.html$/, '') + '/' });
     }
     const enDir = path.join(root, 'en');
-    if (fs.existsSync(enDir)) for (const f of fs.readdirSync(enDir)) if (f.endsWith('.html')) urls.push({ loc: f === 'index.html' ? ORIGIN + '/en/' : ORIGIN + '/en/' + f });
+    if (fs.existsSync(enDir)) for (const f of fs.readdirSync(enDir)) if (f.endsWith('.html')) urls.push({ loc: f === 'index.html' ? ORIGIN + '/en/' : ORIGIN + '/en/' + f.replace(/\.html$/, '') + '/' });
   } catch (e) { urls.push({ loc: ORIGIN + '/' }); }
   try {
     const { state } = await readState();
     state.posts
       .filter((p) => p.status === 'published' && new Date(p.date) <= new Date())
-      .forEach((p) => urls.push({ loc: ORIGIN + '/blog/' + encodeURIComponent(p.slug), lastmod: new Date(p.date).toISOString().slice(0, 10) }));
+      .forEach((p) => urls.push({ loc: ORIGIN + '/blog/' + encodeURIComponent(p.slug) + '/', lastmod: new Date(p.date).toISOString().slice(0, 10) }));
   } catch (e) { /* blob unavailable: static pages only */ }
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map((u) => '  <url><loc>' + esc(u.loc) + '</loc>' + (u.lastmod ? '<lastmod>' + u.lastmod + '</lastmod>' : '') + '</url>').join('\n') + '\n</urlset>\n';

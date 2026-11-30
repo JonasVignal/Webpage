@@ -44,8 +44,8 @@ for (const f of pages) {
         const dk = norm(src.slice(open, close));
         let t = tr[id] !== undefined ? tr[id] : (common[dk] !== undefined ? common[dk] : metaLine(plain(dk)));
         if (t === undefined && /^blog(-\d)?\.html$/.test(f)) { // blog listing cards derived from the translated posts
-          const a = dk.match(/^<a href="(blog-[^"]+\.html)">/);
-          if (a && postTr(a[1]).t1) t = '<a href="' + a[1] + '">' + postTr(a[1]).t1 + '</a>';
+          const a0 = dk.match(/^<a href="\/(blog-[^"\/]+)\/">/), a = a0 && [a0[0], a0[1] + '.html', a0[1]];
+          if (a && postTr(a[1]).t1) t = '<a href="/' + a[2] + '/">' + postTr(a[1]).t1 + '</a>';
           else if (/^[^<]/.test(dk) && lastCard && postTr(lastCard).t1) { t = cut(firstBody(postTr(lastCard)), 215); lastCard = null; }
           if (a) lastCard = a[1];
         }
@@ -76,7 +76,7 @@ for (const f of pages) {
     if (h1) { const dk = plain(h1); src = src.replace(/\balt="([^"]*?) – ([^"]*)"/g, (m, a, b) => (b.replace(/&amp;/g, '&') === dk ? 'alt="' + a + ' – ' + enTitle.replace(/"/g, '&quot;') + '"' : m)); }
   }
   // 2c) previous/next post links: titles come from the translated posts
-  src = src.replace(/(<a class="(?:prev|next)" href="(blog-[^"]+\.html)"><span>[^<]*<\/span><strong>)([^<]*)(<\/strong>)/g, (m, a, h, t, z) => (postTr(h).t1 ? a + postTr(h).t1 + z : m));
+  src = src.replace(/(<a class="(?:prev|next)" href="\/(blog-[^"\/]+)\/"><span>[^<]*<\/span><strong>)([^<]*)(<\/strong>)/g, (m, a, h, t, z) => (postTr(h + '.html').t1 ? a + postTr(h + '.html').t1 + z : m));
   // 3) head
   let title = tr._title, desc = tr._desc;
   if (!title && tr.t1 && /^blog-/.test(f)) title = plain(tr.t1) + ' | Blog | Escape CPH';
@@ -84,12 +84,14 @@ for (const f of pages) {
   src = src.replace('<html lang="da-DK">', '<html lang="en">');
   if (title) src = src.replace(/<title>.*?<\/title>/s, '<title>' + esc(title) + '</title>').replace(/(og:title" content=")[^"]*"/, '$1' + esc(title) + '"').replace(/(twitter:title" content=")[^"]*"/, '$1' + esc(title) + '"');
   if (desc) src = src.replace(/(<meta name="description" content=")[^"]*"/, '$1' + esc(desc) + '"').replace(/(og:description" content=")[^"]*"/, '$1' + esc(desc) + '"');
-  const daUrl = f === 'index.html' ? ORIGIN + '/' : ORIGIN + '/' + f;
-  const enUrl = f === 'index.html' ? ORIGIN + '/en/' : ORIGIN + '/en/' + f;
+  const slug = f.replace(/\.html$/, '');
+  const daUrl = f === 'index.html' ? ORIGIN + '/' : ORIGIN + '/' + slug + '/';
+  const enUrl = f === 'index.html' ? ORIGIN + '/en/' : ORIGIN + '/en/' + slug + '/';
+  src = src.replace(/\n?[ ]*<link rel="alternate" hreflang="[^"]*" href="[^"]*">/g, '');
   src = src.replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="' + enUrl + '">\n  <link rel="alternate" hreflang="da" href="' + daUrl + '">\n  <link rel="alternate" hreflang="en" href="' + enUrl + '">\n  <link rel="alternate" hreflang="x-default" href="' + daUrl + '">')
     .replace(/(og:url" content=")[^"]*"/, '$1' + enUrl + '"').replace('og:locale" content="da_DK"', 'og:locale" content="en_GB"');
   // 4) language switch
-  src = src.replace(/<button class="lang-btn active" title="Dansk">/, '<button class="lang-btn" title="Dansk" onclick="location.href=\'/' + (f === 'index.html' ? '' : f) + '\'">')
+  src = src.replace(/<button class="lang-btn active" title="Dansk">/, '<button class="lang-btn" title="Dansk" onclick="location.href=\'/' + (f === 'index.html' ? '' : slug + '/') + '\'">')
     .replace(/<button class="lang-btn" title="English" onclick="toggleLanguageAlert\(\)">/, '<button class="lang-btn active" title="English">');
   src = src.replace(/\b(alt|title|aria-label|placeholder|data-alt)="([^"]*)"/g, (m, a, v) => {
     const k = v.replace(/&#x27;/g, "'");
@@ -99,11 +101,13 @@ for (const f of pages) {
   });
   // 5) links & assets
   src = src.replace(/\b(href|src|data-full|poster|data-src)="([^"]*)"/g, (m, attr, v) => {
+    if (attr === 'href') { const c = v.match(/^\/([\w-]*)\/?(#.*)?$/); if (c) { const n = c[1] === '' ? 'index' : c[1]; if (have.has(n + '.html')) return attr + '="/en/' + (n === 'index' ? '' : n + '/') + (c[2] || '') + '"'; } }
     if (!v || /^(https?:|\/\/|#|mailto:|tel:|javascript:|data:|\/)/.test(v)) return m;
     const [p, h] = v.split('#');
     if (/\.html$/.test(p)) {
-      if (attr === 'href' && have.has(p)) return attr + '="/en/' + (p === 'index.html' ? '' : p) + (h ? '#' + h : '') + '"';
-      return attr + '="/' + (p === 'index.html' ? '' : p) + (h ? '#' + h : '') + '"';
+      const n = p.replace(/\.html$/, '');
+      if (attr === 'href' && have.has(p)) return attr + '="/en/' + (n === 'index' ? '' : n + '/') + (h ? '#' + h : '') + '"';
+      return attr + '="/' + (n === 'index' ? '' : n + '/') + (h ? '#' + h : '') + '"';
     }
     return attr + '="/' + v + '"';
   });

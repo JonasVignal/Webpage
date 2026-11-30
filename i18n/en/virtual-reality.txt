@@ -9,7 +9,7 @@ t6 | 60 min | 2 players
 t7 | 60 min | 2 players
 t8 | Virtual Reality for two
 t9 | Bring your friend, brother, sister or colleague and enjoy a fun experience in an incredible VR universe. Our VR games are designed for teamwork and can only be completed when you cooperate effectively.
-t10 | Each VR game takes about an hour, during which you will be put through a lot. Our VR co-op games are designed for adults, but children over 13 can take part if they play with adults. The mission is the same as in regular <a href="index.html#rooms">escape rooms</a>; the VR universe makes it a unique experience.
+t10 | Each VR game takes about an hour, during which you will be put through a lot. Our VR co-op games are designed for adults, but children over 13 can take part if they play with adults. The mission is the same as in regular <a href="/#rooms">escape rooms</a>; the VR universe makes it a unique experience.
 t11 | We have several games from <a href="https://www.ubisoft.com/da-dk/" target="_blank" rel="noopener">UBISOFT</a> (known for hits like Assassin's Creed) for 2 players. In these games you stand up and use Vive Pro headsets while you experience fantastic worlds in VR. You can read much more about the genre of each game and which universe you can expect to step into.
 t12 | Book a time for VR in Copenhagen
 t13 | Book VR online or call if you have questions or enquiries. We look forward to seeing you for a fun, exciting and challenging Virtual Reality experience.

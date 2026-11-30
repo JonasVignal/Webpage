@@ -125,4 +125,4 @@ t166 | It depends on the format. In Copenhagen 3–6 people play per team, and i
 t167 | Let's talk about your message
 t168 | Briefly tell us what you want to achieve. Then we will get back to you with an idea for how it can become a game – completely without obligation.
 t169 | <strong>Martin T. Harss</strong><span>Partner, Escape Copenhagen</span><a href="tel:+4540489731">+45 4048 9731</a>
-t170 | <a class="btn btn-primary" href="tel:+4542909191">Call +45 4290 9191</a> <a class="btn btn-outline" href="mailto:info@escape-cph.dk">Write to us</a> <a class="btn btn-outline" href="cyber-sikkerhed.html">See Cyber Security</a>
+t170 | <a class="btn btn-primary" href="tel:+4542909191">Call +45 4290 9191</a> <a class="btn btn-outline" href="mailto:info@escape-cph.dk">Write to us</a> <a class="btn btn-outline" href="/cyber-sikkerhed/">See Cyber Security</a>

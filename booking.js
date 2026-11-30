@@ -36,7 +36,7 @@
   // 0 = Sunday … 6 = Saturday.
   var PRICE_BY_WEEKDAY = { 0: 240, 1: 240, 2: 299, 3: 299, 4: 299, 5: 329, 6: 329 };
   // Live prices from the admin (falls back to the numbers above if the request fails).
-  fetch('/api/prices').then(function (r) { return r.json(); }).then(function (j) {
+  fetch('/api/prices/').then(function (r) { return r.json(); }).then(function (j) {
     var ok = j && j.pps; if (!ok) return;
     for (var d = 0; d < 7; d++) { var v = Number(j.pps[d]); if (v > 0) PRICE_BY_WEEKDAY[d] = v; }
     if (typeof render === 'function' && S && S.open) render();
@@ -198,7 +198,7 @@
   function loadDay(date) {
     if (S.avail[date] || S.availState[date] === 'loading') return;
     S.availState[date] = 'loading';
-    fetch('/api/day?date=' + encodeURIComponent(date))
+    fetch('/api/day/?date=' + encodeURIComponent(date))
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'err'); return j; }); })
       .then(function (data) { S.avail[date] = data; delete S.availState[date]; render(); })
       .catch(function () { S.availState[date] = 'error'; render(); });
@@ -206,7 +206,7 @@
   function loadMonth(month) {
     if (S.days[month]) return;
     S.days[month] = 'loading';
-    fetch('/api/days?month=' + month)
+    fetch('/api/days/?month=' + month)
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error('err'); return j; }); })
       .then(function (data) { S.days[month] = data.days; render(); })
       .catch(function () { S.days[month] = {}; }); // unknown: leave days selectable
@@ -488,7 +488,7 @@
     var code = String(S.customer.promo || '').trim();
     if (!code) return;
     S.promoState = 'busy'; render();
-    fetch('/api/promo?code=' + encodeURIComponent(code)).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+    fetch('/api/promo/?code=' + encodeURIComponent(code)).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
       if (j && (j.percent || j.amount)) { S.promo = { code: j.code, percent: j.percent || 0, amount: j.amount || 0 }; S.promoState = ''; S.customer.promo = j.code; }
       else S.promoState = 'bad';
       render();
@@ -535,7 +535,7 @@
     S.submitting = true; S.error = ''; render();
     var items = [];
     cart.sessions.forEach(function (s) { s.its.forEach(function (it) { items.push({ room: it.room.id, date: it.date, time: it.time, persons: it.assigned, pps: it.pps }); }); });
-    fetch('/api/book', {
+    fetch('/api/book/', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         items: items, lang: S.lang, promo: S.promo ? S.promo.code : '',

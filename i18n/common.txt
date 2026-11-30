@@ -5,7 +5,7 @@ Handlingen er udført! || Done!
 Sprog || Language
 Øvrige spil || Other games
 Fra <span class="min-price">240</span> kr p.p. || From <span class="min-price">240</span> DKK p.p.
-Har du spørgsmål? Besøg vores <a href="faq.html">FAQ</a> eller ring på <a href="tel:+4542909191">+45 4290 9191</a> || Have a question? Visit our <a href="faq.html">FAQ</a> or call <a href="tel:+4542909191">+45 4290 9191</a>
+Har du spørgsmål? Besøg vores <a href="/faq/">FAQ</a> eller ring på <a href="tel:+4542909191">+45 4290 9191</a> || Have a question? Visit our <a href="/faq/">FAQ</a> or call <a href="tel:+4542909191">+45 4290 9191</a>
 <strong>Hacked!</strong><span>60 min | 3-12 deltagere</span> || <strong>Hacked!</strong><span>60 min | 3-12 players</span>
 <strong>The Rogue General</strong><span>60 min | 3-8 deltagere</span> || <strong>The Rogue General</strong><span>60 min | 3-8 players</span>
 <strong>The Psychotic Janitor</strong><span>60 min | 4-16 deltagere</span> || <strong>The Psychotic Janitor</strong><span>60 min | 4-16 players</span>
@@ -34,7 +34,7 @@ Er Virtual Reality for alle? || Is Virtual Reality for everyone?
 Du bør være minimum 13 år for at prøve Virtual Reality. VR anbefales ikke til epileptikere.<br><a href="http://static.oculus.com/documents/health-and-safety-warnings.pdf" target="_blank" rel="noopener">Se Oculus Rifts anbefalinger</a> || You should be at least 13 years old to try Virtual Reality. VR is not recommended for people with epilepsy.<br><a href="http://static.oculus.com/documents/health-and-safety-warnings.pdf" target="_blank" rel="noopener">See Oculus Rift's recommendations</a>
 Hvilken teknologi? || Which technology?
 Flere VR-spil || More VR games
-<a href="virtual-reality.html">Se alle VR spil &rarr;</a> || <a href="virtual-reality.html">See all VR games &rarr;</a>
+<a href="/virtual-reality/">Se alle VR spil &rarr;</a> || <a href="/virtual-reality/">See all VR games &rarr;</a>
 <strong>Save Notre-Dame on fire</strong><span>45 min | 2 deltagere</span> || <strong>Save Notre-Dame on fire</strong><span>45 min | 2 players</span>
 <strong>Star Force</strong><span>45 min | 2 deltagere</span> || <strong>Star Force</strong><span>45 min | 2 players</span>
 <strong>Escape The Lost Pyramid</strong><span>60 min | 2 deltagere</span> || <strong>Escape The Lost Pyramid</strong><span>60 min | 2 players</span>
@@ -46,7 +46,7 @@ Spillet kan foregå på engelsk, tysk, spansk eller fransk, men vores gamemaster
 I står op gennem hele spillet. || You stand up throughout the game.
 I vores UBISOFT Escape Rooms/games bruger vi HTC Vive pro. || In our UBISOFT escape rooms/games we use the HTC Vive Pro.
 Spillet er programmeret til to deltagere. || The game is programmed for two players.
-Se mere <a href="virtual-reality.html">her</a> || See more <a href="virtual-reality.html">here</a>
+Se mere <a href="/virtual-reality/">her</a> || See more <a href="/virtual-reality/">here</a>
 45 min. || 45 min.
-<a href="blog.html">&larr; Tilbage til bloggen</a> || <a href="blog.html">&larr; Back to the blog</a>
+<a href="/blog/">&larr; Tilbage til bloggen</a> || <a href="/blog/">&larr; Back to the blog</a>
 Læs videre &rarr; || Read more &rarr;

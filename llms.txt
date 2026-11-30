@@ -27,17 +27,17 @@ Escape Copenhagen drives af CPH Active ApS (CVR 36404280). Vi åbnede vores før
 
 ## Escape rooms
 
-- [Vikings](https://escape-cph.dk/vikings.html): klassisk escape room, 60 min, 4-16 deltagere
-- [The Rogue General](https://escape-cph.dk/rogue-general.html): klassisk escape room, 60 min, 3-8 deltagere
-- [Dr. Evil's Plan](https://escape-cph.dk/dr-evils-plan.html): klassisk escape room, 60 min, 4-8 deltagere
-- [The Psychotic Janitor](https://escape-cph.dk/psychotic-janitor.html): klassisk escape room, 60 min, 4-16 deltagere
-- [The Terrorist Cell](https://escape-cph.dk/terrorist-cell.html): klassisk escape room, 60 min, 4-16 deltagere
-- [HACKED!](https://escape-cph.dk/hacked.html): klassisk escape room, 60 min, 3-12 deltagere
+- [Vikings](https://escape-cph.dk/vikings/): klassisk escape room, 60 min, 4-16 deltagere
+- [The Rogue General](https://escape-cph.dk/rogue-general/): klassisk escape room, 60 min, 3-8 deltagere
+- [Dr. Evil's Plan](https://escape-cph.dk/dr-evils-plan/): klassisk escape room, 60 min, 4-8 deltagere
+- [The Psychotic Janitor](https://escape-cph.dk/psychotic-janitor/): klassisk escape room, 60 min, 4-16 deltagere
+- [The Terrorist Cell](https://escape-cph.dk/terrorist-cell/): klassisk escape room, 60 min, 4-16 deltagere
+- [HACKED!](https://escape-cph.dk/hacked/): klassisk escape room, 60 min, 3-12 deltagere
 
 ## Virtual Reality og store grupper
 
-- [Virtual Reality](https://escape-cph.dk/virtual-reality.html): VR-escape-spil, bl.a. Escape The Lost Pyramid og Beyond Medusa's Gate, 2 deltagere
-- [Stop The Bomb](https://escape-cph.dk/virtual-reality.html): holdaktivitet for 12-60 deltagere
+- [Virtual Reality](https://escape-cph.dk/virtual-reality/): VR-escape-spil, bl.a. Escape The Lost Pyramid og Beyond Medusa's Gate, 2 deltagere
+- [Stop The Bomb](https://escape-cph.dk/virtual-reality/): holdaktivitet for 12-60 deltagere
 
 ## Virksomheder og events
 
@@ -45,14 +45,14 @@ Escape Copenhagen drives af CPH Active ApS (CVR 36404280). Vi åbnede vores før
 - [Teambuilding i København](https://escape-cph.dk/#teambuilding)
 - [Julefrokost](https://escape-cph.dk/#erhverv)
 - [Polterabend i København](https://escape-cph.dk/#aktiviteter)
-- [Institutioner og skoler](https://escape-cph.dk/laeringsspil.html)
+- [Institutioner og skoler](https://escape-cph.dk/laeringsspil/)
 
 ## Praktisk
 
 - [Book](https://escape-cph.dk/): online booking og priser
-- [Gavekort](https://escape-cph.dk/gavekort.html)
-- [FAQ](https://escape-cph.dk/faq.html): svar på spørgsmål om booking, alder og gruppestørrelser
-- [Om os](https://escape-cph.dk/om-os.html)
+- [Gavekort](https://escape-cph.dk/gavekort/)
+- [FAQ](https://escape-cph.dk/faq/): svar på spørgsmål om booking, alder og gruppestørrelser
+- [Om os](https://escape-cph.dk/om-os/)
 
 ## English
 
@@ -60,6 +60,6 @@ Escape Copenhagen drives af CPH Active ApS (CVR 36404280). Vi åbnede vores før
 
 ## Optional
 
-- [Blog](https://escape-cph.dk/blog.html)
-- [Job](https://escape-cph.dk/job.html)
+- [Blog](https://escape-cph.dk/blog/)
+- [Job](https://escape-cph.dk/job/)
 - [Sitemap](https://escape-cph.dk/sitemap.xml)

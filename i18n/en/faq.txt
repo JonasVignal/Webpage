@@ -4,7 +4,7 @@ t1 | Frequently asked questions about escape rooms in Copenhagen
 t2 | Here you will find answers to the most frequently asked questions about our escape rooms – sorted by topic.
 t3 | About escape rooms
 t4 | What is an escape room?
-t5 | <a href="index.html#rooms">Escape rooms</a> are a kind of breakout game. You and your team have 60 minutes to complete your mission. Escape rooms are inspired by adventure computer games, where participants complete the game through teamwork and puzzle solving.
+t5 | <a href="/#rooms">Escape rooms</a> are a kind of breakout game. You and your team have 60 minutes to complete your mission. Escape rooms are inspired by adventure computer games, where participants complete the game through teamwork and puzzle solving.
 t6 | How long does an escape room take?
 t7 | With welcome, intro, game and wrap-up, you should expect the experience to take about 1½ hours from arrival to departure.
 t8 | How do we choose difficulty and theme?

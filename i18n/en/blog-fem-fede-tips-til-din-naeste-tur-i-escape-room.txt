@@ -14,5 +14,5 @@ t14 | In the end a trip to an escape room is meant to be a fun experience with y
 t15 | Yes, it is very annoying if you don't get out in time. It is just twice as annoying if you leave the game in a bad mood. Try to keep a good mood and be good to each other. It is hard to work under pressure, but it can also be a fun and valuable exercise in teamwork.
 t16 | <strong>Ready for a challenge?</strong>
 t17 | Then you are well equipped for your next trip to an escape room. Now you just need to take a couple of friends or colleagues under your arm and try out your new skills.
-t18 | You can start with a time trip in <a href="vikings.html">Vikings</a>, but if you need a challenge, we can definitely recommend going to war with <a href="dr-evils-plan.html">Dr. Evil</a>, who plans to spread chaos and fake news all over the world. As one of our hardest games it will certainly challenge both your detective and teamwork skills!
+t18 | You can start with a time trip in <a href="/vikings/">Vikings</a>, but if you need a challenge, we can definitely recommend going to war with <a href="/dr-evils-plan/">Dr. Evil</a>, who plans to spread chaos and fake news all over the world. As one of our hardest games it will certainly challenge both your detective and teamwork skills!
 t19 | Play on!<br> <strong>Marco</strong><br> Escape Copenhagen

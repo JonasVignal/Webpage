@@ -2,8 +2,8 @@
 (function () {
   if (/[?&]edit=1/.test(location.search)) return; // the admin editor applies them itself
   var isEn = /^\/en(\/|$)/.test(location.pathname);
-  var file = (location.pathname.split('/').pop() || 'index.html');
-  if (!/\.html$/.test(file)) file += '.html';
+  var file = location.pathname.replace(/^\/+|\/+$/g, '').replace(/^en\/?/, '').split('/').pop().replace(/\.html$/, '') || 'index';
+  file += '.html';
   function apply(changes) {
     Object.keys(changes || {}).forEach(function (id) {
       var el = document.querySelector('[data-et="' + id + '"]');
@@ -22,10 +22,10 @@
     });
   }
   function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
-  if (!isEn) fetch('/api/content?page=' + encodeURIComponent(file)).then(function (r) { return r.json(); }).then(function (j) {
+  if (!isEn) fetch('/api/content/?page=' + encodeURIComponent(file)).then(function (r) { return r.json(); }).then(function (j) {
     ready(function () { apply(j.changes); applyPrice(); });
   }).catch(function () {});
-  fetch('/api/prices').then(function (r) { return r.json(); }).then(function (j) {
+  fetch('/api/prices/').then(function (r) { return r.json(); }).then(function (j) {
     var v = Object.keys(j.pps || {}).map(function (k) { return Number(j.pps[k]); }).filter(function (n) { return n > 0; });
     if (v.length) { minPrice = Math.min.apply(null, v); ready(applyPrice); }
   }).catch(function () {});

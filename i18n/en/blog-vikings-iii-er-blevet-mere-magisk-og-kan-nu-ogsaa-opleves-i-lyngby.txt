@@ -5,4 +5,4 @@ t5 | Vikings can be played at Nørre Voldgade 18, but has also just opened at <a
 t6 | <strong>How many can play Vikings?</strong>
 t7 | Vikings is a battle room in Copenhagen, and can therefore be played by 4 &#8211; 16 players at once.
 t8 | At Countdown in Lyngby the game Vikings can be played by 3 &#8211; 6 players.
-t9 | Read more about Vikings <a href="vikings.html">here</a>
+t9 | Read more about Vikings <a href="/vikings/">here</a>

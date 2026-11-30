@@ -139,4 +139,4 @@ t136 | Can I cancel or change my booking?
 t137 | Yes. Private groups can change the number of participants free of charge within the game's minimum and maximum, and cancel via the link in the booking email or by contacting us. If you cancel with less than 7 days' notice, or do not show up, we charge a no-show fee of DKK 500 (DKK 700 for Virtual Reality). For companies paying by invoice the booking is binding.
 t138 | Are the games in Danish or English?
 t139 | In our escape rooms at least one participant must be able to understand messages in Danish or English, and our game masters can help in both languages. The Virtual Reality games are in English, while the outdoor games The Bailiff and The Storm are only available in Danish.
-t140 | <a href="faq.html">See all questions and answers in our FAQ &rarr;</a>
+t140 | <a href="/faq/">See all questions and answers in our FAQ &rarr;</a>

@@ -1,4 +1,7 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": true,
   "framework": null,
   "rewrites": [
     {
@@ -7,7 +10,11 @@
     },
     {
       "source": "/blog/:slug",
-      "destination": "/blog-post.html"
+      "destination": "/blog-post"
+    },
+    {
+      "source": "/blog/:slug/",
+      "destination": "/blog-post"
     },
     {
       "source": "/media/:name",
@@ -53,247 +60,211 @@
           "value": "public, max-age=0, must-revalidate"
         }
       ]
+    },
+    {
+      "source": "/admin",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/admin/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
     }
   ],
   "redirects": [
     {
       "source": "/mysteries",
-      "destination": "/herredsfogden.html",
+      "destination": "/herredsfogden/",
       "permanent": true
     },
     {
       "source": "/mysteries/",
-      "destination": "/herredsfogden.html",
+      "destination": "/herredsfogden/",
       "permanent": true
     },
     {
       "source": "/awareness",
-      "destination": "/cyber-sikkerhed.html",
+      "destination": "/cyber-sikkerhed/",
       "permanent": true
     },
     {
       "source": "/awareness/",
-      "destination": "/cyber-sikkerhed.html",
+      "destination": "/cyber-sikkerhed/",
       "permanent": true
     },
     {
       "source": "/familieaktiviteter-i-koebenhavn",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/familieaktiviteter-i-koebenhavn/",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/polterabend-i-koebenhavn",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/polterabend-i-koebenhavn/",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/braetspilscafe",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/braetspilscafe/",
-      "destination": "/index.html#aktiviteter",
+      "destination": "/#aktiviteter",
       "permanent": true
     },
     {
       "source": "/story-hunts",
-      "destination": "/herredsfogden.html",
+      "destination": "/herredsfogden/",
       "permanent": true
     },
     {
       "source": "/story-hunts/",
-      "destination": "/herredsfogden.html",
+      "destination": "/herredsfogden/",
       "permanent": true
     },
     {
       "source": "/history-hunts",
-      "destination": "/herredsfogden.html",
+      "destination": "/herredsfogden/",
       "permanent": true
     },
     {
       "source": "/history-hunts/",
-      "destination": "/herredsfogden.html",
+      "destination": "/herredsfogden/",
       "permanent": true
     },
     {
       "source": "/frilandsmuseet",
-      "destination": "/herredsfogden.html",
+      "destination": "/herredsfogden/",
       "permanent": true
     },
     {
       "source": "/frilandsmuseet/",
-      "destination": "/herredsfogden.html",
-      "permanent": true
-    },
-    {
-      "source": "/stormen",
-      "destination": "/stormen.html",
-      "permanent": true
-    },
-    {
-      "source": "/stormen/",
-      "destination": "/stormen.html",
+      "destination": "/herredsfogden/",
       "permanent": true
     },
     {
       "source": "/teambuilding-i-koebenhavn",
-      "destination": "/index.html#teambuilding",
+      "destination": "/#teambuilding",
       "permanent": true
     },
     {
       "source": "/teambuilding-i-koebenhavn/",
-      "destination": "/index.html#teambuilding",
+      "destination": "/#teambuilding",
       "permanent": true
     },
     {
       "source": "/teambuilding-for-virksomheder",
-      "destination": "/index.html#erhverv",
+      "destination": "/#erhverv",
       "permanent": true
     },
     {
       "source": "/teambuilding-for-virksomheder/",
-      "destination": "/index.html#erhverv",
+      "destination": "/#erhverv",
       "permanent": true
     },
     {
       "source": "/teambuilding-for-virksomheder/teambuilding-hos-jer",
-      "destination": "/index.html#erhverv",
+      "destination": "/#erhverv",
       "permanent": true
     },
     {
       "source": "/teambuilding-for-virksomheder/teambuilding-hos-jer/",
-      "destination": "/index.html#erhverv",
+      "destination": "/#erhverv",
       "permanent": true
     },
     {
       "source": "/institutioner-og-skoler",
-      "destination": "/laeringsspil.html",
+      "destination": "/laeringsspil/",
       "permanent": true
     },
     {
       "source": "/institutioner-og-skoler/",
-      "destination": "/laeringsspil.html",
+      "destination": "/laeringsspil/",
       "permanent": true
     },
     {
       "source": "/teambuilding-for-virksomheder/cyber-awareness-training",
-      "destination": "/cyber-sikkerhed.html",
+      "destination": "/cyber-sikkerhed/",
       "permanent": true
     },
     {
       "source": "/teambuilding-for-virksomheder/cyber-awareness-training/",
-      "destination": "/cyber-sikkerhed.html",
+      "destination": "/cyber-sikkerhed/",
       "permanent": true
     },
     {
       "source": "/print-klip-escape",
-      "destination": "/blog-sjov-ny-escape-aktivitet-print-klip-hjemme.html",
+      "destination": "/blog-sjov-ny-escape-aktivitet-print-klip-hjemme/",
       "permanent": true
     },
     {
       "source": "/print-klip-escape/",
-      "destination": "/blog-sjov-ny-escape-aktivitet-print-klip-hjemme.html",
-      "permanent": true
-    },
-    {
-      "source": "/faq",
-      "destination": "/faq.html",
-      "permanent": true
-    },
-    {
-      "source": "/faq/",
-      "destination": "/faq.html",
-      "permanent": true
-    },
-    {
-      "source": "/om-os",
-      "destination": "/om-os.html",
-      "permanent": true
-    },
-    {
-      "source": "/om-os/",
-      "destination": "/om-os.html",
-      "permanent": true
-    },
-    {
-      "source": "/job",
-      "destination": "/job.html",
-      "permanent": true
-    },
-    {
-      "source": "/job/",
-      "destination": "/job.html",
-      "permanent": true
-    },
-    {
-      "source": "/cookie-og-privatlivspolitik",
-      "destination": "/cookie-og-privatlivspolitik.html",
-      "permanent": true
-    },
-    {
-      "source": "/cookie-og-privatlivspolitik/",
-      "destination": "/cookie-og-privatlivspolitik.html",
-      "permanent": true
-    },
-    {
-      "source": "/gavekort",
-      "destination": "/gavekort.html",
-      "permanent": true
-    },
-    {
-      "source": "/gavekort/",
-      "destination": "/gavekort.html",
-      "permanent": true
-    },
-    {
-      "source": "/virtual-reality",
-      "destination": "/virtual-reality.html",
-      "permanent": true
-    },
-    {
-      "source": "/virtual-reality/",
-      "destination": "/virtual-reality.html",
+      "destination": "/blog-sjov-ny-escape-aktivitet-print-klip-hjemme/",
       "permanent": true
     },
     {
       "source": "/book",
-      "destination": "/index.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/book/",
-      "destination": "/index.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/escape-rooms",
-      "destination": "/index.html#rooms",
+      "destination": "/#rooms",
       "permanent": true
     },
     {
       "source": "/escape-rooms/",
-      "destination": "/index.html#rooms",
+      "destination": "/#rooms",
       "permanent": true
     },
     {
       "source": "/escape-rooms/enter-the-mind",
-      "destination": "/index.html#rooms",
+      "destination": "/#rooms",
       "permanent": true
     },
     {
       "source": "/escape-rooms/enter-the-mind/",
-      "destination": "/index.html#rooms",
+      "destination": "/#rooms",
       "permanent": true
     },
     {
@@ -308,172 +279,162 @@
     },
     {
       "source": "/tak1033",
-      "destination": "/index.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/tak1033/",
-      "destination": "/index.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/tak2057",
-      "destination": "/index.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/tak2057/",
-      "destination": "/index.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/forside-tester",
-      "destination": "/index.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/forside-tester/",
-      "destination": "/index.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/konkurrence-vind-gavekort-paa-500-kroner",
-      "destination": "/gavekort.html",
+      "destination": "/gavekort/",
       "permanent": true
     },
     {
       "source": "/konkurrence-vind-gavekort-paa-500-kroner/",
-      "destination": "/gavekort.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog",
-      "destination": "/blog.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/",
-      "destination": "/blog.html",
+      "destination": "/gavekort/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/the-rogue-general",
-      "destination": "/rogue-general.html",
+      "destination": "/rogue-general/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/the-rogue-general/",
-      "destination": "/rogue-general.html",
+      "destination": "/rogue-general/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-rogue-general",
-      "destination": "/en/rogue-general.html",
+      "destination": "/en/rogue-general/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-rogue-general/",
-      "destination": "/en/rogue-general.html",
+      "destination": "/en/rogue-general/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/dr-evils-plan",
-      "destination": "/dr-evils-plan.html",
+      "destination": "/dr-evils-plan/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/dr-evils-plan/",
-      "destination": "/dr-evils-plan.html",
+      "destination": "/dr-evils-plan/",
       "permanent": true
     },
     {
       "source": "/en/rooms/dr-evils-plan",
-      "destination": "/en/dr-evils-plan.html",
+      "destination": "/en/dr-evils-plan/",
       "permanent": true
     },
     {
       "source": "/en/rooms/dr-evils-plan/",
-      "destination": "/en/dr-evils-plan.html",
+      "destination": "/en/dr-evils-plan/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/hacked",
-      "destination": "/hacked.html",
+      "destination": "/hacked/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/hacked/",
-      "destination": "/hacked.html",
+      "destination": "/hacked/",
       "permanent": true
     },
     {
       "source": "/en/rooms/hacked",
-      "destination": "/en/hacked.html",
+      "destination": "/en/hacked/",
       "permanent": true
     },
     {
       "source": "/en/rooms/hacked/",
-      "destination": "/en/hacked.html",
+      "destination": "/en/hacked/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/vikings",
-      "destination": "/vikings.html",
+      "destination": "/vikings/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/vikings/",
-      "destination": "/vikings.html",
+      "destination": "/vikings/",
       "permanent": true
     },
     {
       "source": "/en/rooms/vikings",
-      "destination": "/en/vikings.html",
+      "destination": "/en/vikings/",
       "permanent": true
     },
     {
       "source": "/en/rooms/vikings/",
-      "destination": "/en/vikings.html",
+      "destination": "/en/vikings/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/the-terrorist-cell",
-      "destination": "/terrorist-cell.html",
+      "destination": "/terrorist-cell/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/the-terrorist-cell/",
-      "destination": "/terrorist-cell.html",
+      "destination": "/terrorist-cell/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-terrorist-cell",
-      "destination": "/en/terrorist-cell.html",
+      "destination": "/en/terrorist-cell/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-terrorist-cell/",
-      "destination": "/en/terrorist-cell.html",
+      "destination": "/en/terrorist-cell/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/the-psychotic-janitor",
-      "destination": "/psychotic-janitor.html",
+      "destination": "/psychotic-janitor/",
       "permanent": true
     },
     {
       "source": "/escape-rooms/the-psychotic-janitor/",
-      "destination": "/psychotic-janitor.html",
+      "destination": "/psychotic-janitor/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-psychotic-janitor",
-      "destination": "/en/psychotic-janitor.html",
+      "destination": "/en/psychotic-janitor/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-psychotic-janitor/",
-      "destination": "/en/psychotic-janitor.html",
+      "destination": "/en/psychotic-janitor/",
       "permanent": true
     },
     {
@@ -498,132 +459,122 @@
     },
     {
       "source": "/virtual-reality/save-notre-dame-on-fire",
-      "destination": "/vr-save-notre-dame-on-fire.html",
+      "destination": "/vr-save-notre-dame-on-fire/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/save-notre-dame-on-fire/",
-      "destination": "/vr-save-notre-dame-on-fire.html",
+      "destination": "/vr-save-notre-dame-on-fire/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/save-notre-dame-on-fire",
-      "destination": "/en/vr-save-notre-dame-on-fire.html",
+      "destination": "/en/vr-save-notre-dame-on-fire/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/save-notre-dame-on-fire/",
-      "destination": "/en/vr-save-notre-dame-on-fire.html",
+      "destination": "/en/vr-save-notre-dame-on-fire/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/the-dagger-of-time",
-      "destination": "/vr-the-dagger-of-time.html",
+      "destination": "/vr-the-dagger-of-time/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/the-dagger-of-time/",
-      "destination": "/vr-the-dagger-of-time.html",
+      "destination": "/vr-the-dagger-of-time/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/the-dagger-of-time",
-      "destination": "/en/vr-the-dagger-of-time.html",
+      "destination": "/en/vr-the-dagger-of-time/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/the-dagger-of-time/",
-      "destination": "/en/vr-the-dagger-of-time.html",
+      "destination": "/en/vr-the-dagger-of-time/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/escape-the-lost-pyramid",
-      "destination": "/vr-escape-the-lost-pyramid.html",
+      "destination": "/vr-escape-the-lost-pyramid/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/escape-the-lost-pyramid/",
-      "destination": "/vr-escape-the-lost-pyramid.html",
+      "destination": "/vr-escape-the-lost-pyramid/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/escape-the-lost-pyramid",
-      "destination": "/en/vr-escape-the-lost-pyramid.html",
+      "destination": "/en/vr-escape-the-lost-pyramid/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/escape-the-lost-pyramid/",
-      "destination": "/en/vr-escape-the-lost-pyramid.html",
+      "destination": "/en/vr-escape-the-lost-pyramid/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/star-force",
-      "destination": "/vr-star-force.html",
+      "destination": "/vr-star-force/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/star-force/",
-      "destination": "/vr-star-force.html",
+      "destination": "/vr-star-force/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/star-force",
-      "destination": "/en/vr-star-force.html",
+      "destination": "/en/vr-star-force/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/star-force/",
-      "destination": "/en/vr-star-force.html",
+      "destination": "/en/vr-star-force/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/beyond-medusas-gate",
-      "destination": "/vr-beyond-medusas-gate.html",
+      "destination": "/vr-beyond-medusas-gate/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/beyond-medusas-gate/",
-      "destination": "/vr-beyond-medusas-gate.html",
+      "destination": "/vr-beyond-medusas-gate/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/beyond-medusas-gate",
-      "destination": "/en/vr-beyond-medusas-gate.html",
+      "destination": "/en/vr-beyond-medusas-gate/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/beyond-medusas-gate/",
-      "destination": "/en/vr-beyond-medusas-gate.html",
+      "destination": "/en/vr-beyond-medusas-gate/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/stop-the-bomb",
-      "destination": "/virtual-reality.html",
+      "destination": "/virtual-reality/",
       "permanent": true
     },
     {
       "source": "/virtual-reality/stop-the-bomb/",
-      "destination": "/virtual-reality.html",
+      "destination": "/virtual-reality/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/stop-the-bomb",
-      "destination": "/en/virtual-reality.html",
+      "destination": "/en/virtual-reality/",
       "permanent": true
     },
     {
       "source": "/en/virtual-reality/stop-the-bomb/",
-      "destination": "/en/virtual-reality.html",
-      "permanent": true
-    },
-    {
-      "source": "/en/virtual-reality",
-      "destination": "/en/virtual-reality.html",
-      "permanent": true
-    },
-    {
-      "source": "/en/virtual-reality/",
-      "destination": "/en/virtual-reality.html",
+      "destination": "/en/virtual-reality/",
       "permanent": true
     },
     {
@@ -668,22 +619,12 @@
     },
     {
       "source": "/en/about-us",
-      "destination": "/en/om-os.html",
+      "destination": "/en/om-os/",
       "permanent": true
     },
     {
       "source": "/en/about-us/",
-      "destination": "/en/om-os.html",
-      "permanent": true
-    },
-    {
-      "source": "/en/faq",
-      "destination": "/en/faq.html",
-      "permanent": true
-    },
-    {
-      "source": "/en/faq/",
-      "destination": "/en/faq.html",
+      "destination": "/en/om-os/",
       "permanent": true
     },
     {
@@ -708,552 +649,552 @@
     },
     {
       "source": "/en/cookie-and-privacy-policy",
-      "destination": "/cookie-og-privatlivspolitik.html",
+      "destination": "/cookie-og-privatlivspolitik/",
       "permanent": true
     },
     {
       "source": "/en/cookie-and-privacy-policy/",
-      "destination": "/cookie-og-privatlivspolitik.html",
+      "destination": "/cookie-og-privatlivspolitik/",
       "permanent": true
     },
     {
       "source": "/blog/aktiviteter-paa-en-regnvejrsdag-i-koebenhavn",
-      "destination": "/blog-aktiviteter-paa-en-regnvejrsdag-i-koebenhavn.html",
+      "destination": "/blog-aktiviteter-paa-en-regnvejrsdag-i-koebenhavn/",
       "permanent": true
     },
     {
       "source": "/blog/aktiviteter-paa-en-regnvejrsdag-i-koebenhavn/",
-      "destination": "/blog-aktiviteter-paa-en-regnvejrsdag-i-koebenhavn.html",
+      "destination": "/blog-aktiviteter-paa-en-regnvejrsdag-i-koebenhavn/",
       "permanent": true
     },
     {
       "source": "/blog/the-psychotic-janitor-halloween-edition-live-actors",
-      "destination": "/blog-the-psychotic-janitor-halloween-edition-live-actors.html",
+      "destination": "/blog-the-psychotic-janitor-halloween-edition-live-actors/",
       "permanent": true
     },
     {
       "source": "/blog/the-psychotic-janitor-halloween-edition-live-actors/",
-      "destination": "/blog-the-psychotic-janitor-halloween-edition-live-actors.html",
+      "destination": "/blog-the-psychotic-janitor-halloween-edition-live-actors/",
       "permanent": true
     },
     {
       "source": "/blog/cybersikkerhed-er-paa-alles-laeber-vi-kan-goere-undervisningen-underholdende",
-      "destination": "/blog-cybersikkerhed-er-paa-alles-laeber-vi-kan-goere-undervisningen-underholdende.html",
+      "destination": "/blog-cybersikkerhed-er-paa-alles-laeber-vi-kan-goere-undervisningen-underholdende/",
       "permanent": true
     },
     {
       "source": "/blog/cybersikkerhed-er-paa-alles-laeber-vi-kan-goere-undervisningen-underholdende/",
-      "destination": "/blog-cybersikkerhed-er-paa-alles-laeber-vi-kan-goere-undervisningen-underholdende.html",
+      "destination": "/blog-cybersikkerhed-er-paa-alles-laeber-vi-kan-goere-undervisningen-underholdende/",
       "permanent": true
     },
     {
       "source": "/blog/regnfuld-sommerferie-vi-har-loesningen",
-      "destination": "/blog-regnfuld-sommerferie-vi-har-loesningen.html",
+      "destination": "/blog-regnfuld-sommerferie-vi-har-loesningen/",
       "permanent": true
     },
     {
       "source": "/blog/regnfuld-sommerferie-vi-har-loesningen/",
-      "destination": "/blog-regnfuld-sommerferie-vi-har-loesningen.html",
+      "destination": "/blog-regnfuld-sommerferie-vi-har-loesningen/",
       "permanent": true
     },
     {
       "source": "/blog/julefrokost-aktivitet",
-      "destination": "/blog-julefrokost-aktivitet.html",
+      "destination": "/blog-julefrokost-aktivitet/",
       "permanent": true
     },
     {
       "source": "/blog/julefrokost-aktivitet/",
-      "destination": "/blog-julefrokost-aktivitet.html",
+      "destination": "/blog-julefrokost-aktivitet/",
       "permanent": true
     },
     {
       "source": "/blog/gratis-skattejagt-i-koebenhavn-k",
-      "destination": "/blog-gratis-skattejagt-i-koebenhavn-k.html",
+      "destination": "/blog-gratis-skattejagt-i-koebenhavn-k/",
       "permanent": true
     },
     {
       "source": "/blog/gratis-skattejagt-i-koebenhavn-k/",
-      "destination": "/blog-gratis-skattejagt-i-koebenhavn-k.html",
+      "destination": "/blog-gratis-skattejagt-i-koebenhavn-k/",
       "permanent": true
     },
     {
       "source": "/blog/besoeg-af-eksperter-fra-supertrends",
-      "destination": "/blog-besoeg-af-eksperter-fra-supertrends.html",
+      "destination": "/blog-besoeg-af-eksperter-fra-supertrends/",
       "permanent": true
     },
     {
       "source": "/blog/besoeg-af-eksperter-fra-supertrends/",
-      "destination": "/blog-besoeg-af-eksperter-fra-supertrends.html",
+      "destination": "/blog-besoeg-af-eksperter-fra-supertrends/",
       "permanent": true
     },
     {
       "source": "/blog/4-unikke-ting-at-lave-i-sommerferien",
-      "destination": "/blog-4-unikke-ting-at-lave-i-sommerferien.html",
+      "destination": "/blog-4-unikke-ting-at-lave-i-sommerferien/",
       "permanent": true
     },
     {
       "source": "/blog/4-unikke-ting-at-lave-i-sommerferien/",
-      "destination": "/blog-4-unikke-ting-at-lave-i-sommerferien.html",
+      "destination": "/blog-4-unikke-ting-at-lave-i-sommerferien/",
       "permanent": true
     },
     {
       "source": "/blog/stormen-paa-koebenhavn-nu-364-aar-siden",
-      "destination": "/blog-stormen-paa-koebenhavn-nu-364-aar-siden.html",
+      "destination": "/blog-stormen-paa-koebenhavn-nu-364-aar-siden/",
       "permanent": true
     },
     {
       "source": "/blog/stormen-paa-koebenhavn-nu-364-aar-siden/",
-      "destination": "/blog-stormen-paa-koebenhavn-nu-364-aar-siden.html",
+      "destination": "/blog-stormen-paa-koebenhavn-nu-364-aar-siden/",
       "permanent": true
     },
     {
       "source": "/blog/kan-cybersikkerhed-vaere-sjovt",
-      "destination": "/blog-kan-cybersikkerhed-vaere-sjovt.html",
+      "destination": "/blog-kan-cybersikkerhed-vaere-sjovt/",
       "permanent": true
     },
     {
       "source": "/blog/kan-cybersikkerhed-vaere-sjovt/",
-      "destination": "/blog-kan-cybersikkerhed-vaere-sjovt.html",
+      "destination": "/blog-kan-cybersikkerhed-vaere-sjovt/",
       "permanent": true
     },
     {
       "source": "/blog/hvad-er-hacked",
-      "destination": "/blog-hvad-er-hacked.html",
+      "destination": "/blog-hvad-er-hacked/",
       "permanent": true
     },
     {
       "source": "/blog/hvad-er-hacked/",
-      "destination": "/blog-hvad-er-hacked.html",
+      "destination": "/blog-hvad-er-hacked/",
       "permanent": true
     },
     {
       "source": "/blog/brandsikkerhed",
-      "destination": "/blog-brandsikkerhed.html",
+      "destination": "/blog-brandsikkerhed/",
       "permanent": true
     },
     {
       "source": "/blog/brandsikkerhed/",
-      "destination": "/blog-brandsikkerhed.html",
+      "destination": "/blog-brandsikkerhed/",
       "permanent": true
     },
     {
       "source": "/blog/ideer-til-teambuilding",
-      "destination": "/blog-ideer-til-teambuilding.html",
+      "destination": "/blog-ideer-til-teambuilding/",
       "permanent": true
     },
     {
       "source": "/blog/ideer-til-teambuilding/",
-      "destination": "/blog-ideer-til-teambuilding.html",
+      "destination": "/blog-ideer-til-teambuilding/",
       "permanent": true
     },
     {
       "source": "/blog/hvad-er-et-escape-room",
-      "destination": "/blog-hvad-er-et-escape-room.html",
+      "destination": "/blog-hvad-er-et-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/hvad-er-et-escape-room/",
-      "destination": "/blog-hvad-er-et-escape-room.html",
+      "destination": "/blog-hvad-er-et-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/hvad-er-teambuilding",
-      "destination": "/blog-hvad-er-teambuilding.html",
+      "destination": "/blog-hvad-er-teambuilding/",
       "permanent": true
     },
     {
       "source": "/blog/hvad-er-teambuilding/",
-      "destination": "/blog-hvad-er-teambuilding.html",
+      "destination": "/blog-hvad-er-teambuilding/",
       "permanent": true
     },
     {
       "source": "/blog/gode-ideer-til-polterabend",
-      "destination": "/blog-gode-ideer-til-polterabend.html",
+      "destination": "/blog-gode-ideer-til-polterabend/",
       "permanent": true
     },
     {
       "source": "/blog/gode-ideer-til-polterabend/",
-      "destination": "/blog-gode-ideer-til-polterabend.html",
+      "destination": "/blog-gode-ideer-til-polterabend/",
       "permanent": true
     },
     {
       "source": "/blog/cyber-security-escape-room",
-      "destination": "/blog-cyber-security-escape-room.html",
+      "destination": "/blog-cyber-security-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/cyber-security-escape-room/",
-      "destination": "/blog-cyber-security-escape-room.html",
+      "destination": "/blog-cyber-security-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/esc-mission-control",
-      "destination": "/blog-esc-mission-control.html",
+      "destination": "/blog-esc-mission-control/",
       "permanent": true
     },
     {
       "source": "/blog/esc-mission-control/",
-      "destination": "/blog-esc-mission-control.html",
+      "destination": "/blog-esc-mission-control/",
       "permanent": true
     },
     {
       "source": "/blog/escape-game-lommen",
-      "destination": "/blog-escape-game-lommen.html",
+      "destination": "/blog-escape-game-lommen/",
       "permanent": true
     },
     {
       "source": "/blog/escape-game-lommen/",
-      "destination": "/blog-escape-game-lommen.html",
+      "destination": "/blog-escape-game-lommen/",
       "permanent": true
     },
     {
       "source": "/blog/what-to-do-foer-eller-efter-et-escape-room",
-      "destination": "/blog-what-to-do-foer-eller-efter-et-escape-room.html",
+      "destination": "/blog-what-to-do-foer-eller-efter-et-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/what-to-do-foer-eller-efter-et-escape-room/",
-      "destination": "/blog-what-to-do-foer-eller-efter-et-escape-room.html",
+      "destination": "/blog-what-to-do-foer-eller-efter-et-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/ny-historisk-skattejagt-i-koebenhavn",
-      "destination": "/blog-ny-historisk-skattejagt-i-koebenhavn.html",
+      "destination": "/blog-ny-historisk-skattejagt-i-koebenhavn/",
       "permanent": true
     },
     {
       "source": "/blog/ny-historisk-skattejagt-i-koebenhavn/",
-      "destination": "/blog-ny-historisk-skattejagt-i-koebenhavn.html",
+      "destination": "/blog-ny-historisk-skattejagt-i-koebenhavn/",
       "permanent": true
     },
     {
       "source": "/blog/glem-alt-om-hunden-gamemasteren-er-din-bedste-ven",
-      "destination": "/blog-glem-alt-om-hunden-gamemasteren-er-din-bedste-ven.html",
+      "destination": "/blog-glem-alt-om-hunden-gamemasteren-er-din-bedste-ven/",
       "permanent": true
     },
     {
       "source": "/blog/glem-alt-om-hunden-gamemasteren-er-din-bedste-ven/",
-      "destination": "/blog-glem-alt-om-hunden-gamemasteren-er-din-bedste-ven.html",
+      "destination": "/blog-glem-alt-om-hunden-gamemasteren-er-din-bedste-ven/",
       "permanent": true
     },
     {
       "source": "/blog/live-escape-games-top-3-mest-stillede-spoergsmaal",
-      "destination": "/blog-live-escape-games-top-3-mest-stillede-spoergsmaal.html",
+      "destination": "/blog-live-escape-games-top-3-mest-stillede-spoergsmaal/",
       "permanent": true
     },
     {
       "source": "/blog/live-escape-games-top-3-mest-stillede-spoergsmaal/",
-      "destination": "/blog-live-escape-games-top-3-mest-stillede-spoergsmaal.html",
+      "destination": "/blog-live-escape-games-top-3-mest-stillede-spoergsmaal/",
       "permanent": true
     },
     {
       "source": "/blog/escape-copenhagen-holder-forsat-aabent",
-      "destination": "/blog-escape-copenhagen-holder-forsat-aabent.html",
+      "destination": "/blog-escape-copenhagen-holder-forsat-aabent/",
       "permanent": true
     },
     {
       "source": "/blog/escape-copenhagen-holder-forsat-aabent/",
-      "destination": "/blog-escape-copenhagen-holder-forsat-aabent.html",
+      "destination": "/blog-escape-copenhagen-holder-forsat-aabent/",
       "permanent": true
     },
     {
       "source": "/blog/ny-hjemmeside",
-      "destination": "/blog-ny-hjemmeside.html",
+      "destination": "/blog-ny-hjemmeside/",
       "permanent": true
     },
     {
       "source": "/blog/ny-hjemmeside/",
-      "destination": "/blog-ny-hjemmeside.html",
+      "destination": "/blog-ny-hjemmeside/",
       "permanent": true
     },
     {
       "source": "/blog/fem-fede-tips-til-din-naeste-tur-i-escape-room",
-      "destination": "/blog-fem-fede-tips-til-din-naeste-tur-i-escape-room.html",
+      "destination": "/blog-fem-fede-tips-til-din-naeste-tur-i-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/fem-fede-tips-til-din-naeste-tur-i-escape-room/",
-      "destination": "/blog-fem-fede-tips-til-din-naeste-tur-i-escape-room.html",
+      "destination": "/blog-fem-fede-tips-til-din-naeste-tur-i-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/seneste-nyt-40-rabat-og-nyt-virtual-reality",
-      "destination": "/blog-seneste-nyt-40-rabat-og-nyt-virtual-reality.html",
+      "destination": "/blog-seneste-nyt-40-rabat-og-nyt-virtual-reality/",
       "permanent": true
     },
     {
       "source": "/blog/seneste-nyt-40-rabat-og-nyt-virtual-reality/",
-      "destination": "/blog-seneste-nyt-40-rabat-og-nyt-virtual-reality.html",
+      "destination": "/blog-seneste-nyt-40-rabat-og-nyt-virtual-reality/",
       "permanent": true
     },
     {
       "source": "/blog/nyt-escape-room-paa-vej-the-rogue-general",
-      "destination": "/blog-nyt-escape-room-paa-vej-the-rogue-general.html",
+      "destination": "/blog-nyt-escape-room-paa-vej-the-rogue-general/",
       "permanent": true
     },
     {
       "source": "/blog/nyt-escape-room-paa-vej-the-rogue-general/",
-      "destination": "/blog-nyt-escape-room-paa-vej-the-rogue-general.html",
+      "destination": "/blog-nyt-escape-room-paa-vej-the-rogue-general/",
       "permanent": true
     },
     {
       "source": "/blog/battle-room-the-psychotic-janitor",
-      "destination": "/blog-battle-room-the-psychotic-janitor.html",
+      "destination": "/blog-battle-room-the-psychotic-janitor/",
       "permanent": true
     },
     {
       "source": "/blog/battle-room-the-psychotic-janitor/",
-      "destination": "/blog-battle-room-the-psychotic-janitor.html",
+      "destination": "/blog-battle-room-the-psychotic-janitor/",
       "permanent": true
     },
     {
       "source": "/blog/sjov-ny-escape-aktivitet-print-klip-hjemme",
-      "destination": "/blog-sjov-ny-escape-aktivitet-print-klip-hjemme.html",
+      "destination": "/blog-sjov-ny-escape-aktivitet-print-klip-hjemme/",
       "permanent": true
     },
     {
       "source": "/blog/sjov-ny-escape-aktivitet-print-klip-hjemme/",
-      "destination": "/blog-sjov-ny-escape-aktivitet-print-klip-hjemme.html",
+      "destination": "/blog-sjov-ny-escape-aktivitet-print-klip-hjemme/",
       "permanent": true
     },
     {
       "source": "/blog/the-terrorist-cell-v-2-0-battle-rooms",
-      "destination": "/blog-the-terrorist-cell-v-2-0-battle-rooms.html",
+      "destination": "/blog-the-terrorist-cell-v-2-0-battle-rooms/",
       "permanent": true
     },
     {
       "source": "/blog/the-terrorist-cell-v-2-0-battle-rooms/",
-      "destination": "/blog-the-terrorist-cell-v-2-0-battle-rooms.html",
+      "destination": "/blog-the-terrorist-cell-v-2-0-battle-rooms/",
       "permanent": true
     },
     {
       "source": "/blog/nyt-escape-room-the-rogue-general-er-ankommet",
-      "destination": "/blog-nyt-escape-room-the-rogue-general-er-ankommet.html",
+      "destination": "/blog-nyt-escape-room-the-rogue-general-er-ankommet/",
       "permanent": true
     },
     {
       "source": "/blog/nyt-escape-room-the-rogue-general-er-ankommet/",
-      "destination": "/blog-nyt-escape-room-the-rogue-general-er-ankommet.html",
+      "destination": "/blog-nyt-escape-room-the-rogue-general-er-ankommet/",
       "permanent": true
     },
     {
       "source": "/blog/vi-er-stolte-over-at-praesentere-vores-nye-spil-i-samarbejde-med-frilandsmuseet",
-      "destination": "/blog-vi-er-stolte-over-at-praesentere-vores-nye-spil-i-samarbejde-med-frilandsmuseet.html",
+      "destination": "/blog-vi-er-stolte-over-at-praesentere-vores-nye-spil-i-samarbejde-med-frilandsmuseet/",
       "permanent": true
     },
     {
       "source": "/blog/vi-er-stolte-over-at-praesentere-vores-nye-spil-i-samarbejde-med-frilandsmuseet/",
-      "destination": "/blog-vi-er-stolte-over-at-praesentere-vores-nye-spil-i-samarbejde-med-frilandsmuseet.html",
+      "destination": "/blog-vi-er-stolte-over-at-praesentere-vores-nye-spil-i-samarbejde-med-frilandsmuseet/",
       "permanent": true
     },
     {
       "source": "/blog/sommerferie-aktiviteter-for-store-og-smaa",
-      "destination": "/blog-sommerferie-aktiviteter-for-store-og-smaa.html",
+      "destination": "/blog-sommerferie-aktiviteter-for-store-og-smaa/",
       "permanent": true
     },
     {
       "source": "/blog/sommerferie-aktiviteter-for-store-og-smaa/",
-      "destination": "/blog-sommerferie-aktiviteter-for-store-og-smaa.html",
+      "destination": "/blog-sommerferie-aktiviteter-for-store-og-smaa/",
       "permanent": true
     },
     {
       "source": "/blog/efteraarsferie-aktivitet-halloween",
-      "destination": "/blog-efteraarsferie-aktivitet-halloween.html",
+      "destination": "/blog-efteraarsferie-aktivitet-halloween/",
       "permanent": true
     },
     {
       "source": "/blog/efteraarsferie-aktivitet-halloween/",
-      "destination": "/blog-efteraarsferie-aktivitet-halloween.html",
+      "destination": "/blog-efteraarsferie-aktivitet-halloween/",
       "permanent": true
     },
     {
       "source": "/blog/julefrokost-hos-escape-copenhagen",
-      "destination": "/blog-julefrokost-hos-escape-copenhagen.html",
+      "destination": "/blog-julefrokost-hos-escape-copenhagen/",
       "permanent": true
     },
     {
       "source": "/blog/julefrokost-hos-escape-copenhagen/",
-      "destination": "/blog-julefrokost-hos-escape-copenhagen.html",
+      "destination": "/blog-julefrokost-hos-escape-copenhagen/",
       "permanent": true
     },
     {
       "source": "/blog/escape-copenhagen-lukker-midlertidigt-covid-19",
-      "destination": "/blog-escape-copenhagen-lukker-midlertidigt-covid-19.html",
+      "destination": "/blog-escape-copenhagen-lukker-midlertidigt-covid-19/",
       "permanent": true
     },
     {
       "source": "/blog/escape-copenhagen-lukker-midlertidigt-covid-19/",
-      "destination": "/blog-escape-copenhagen-lukker-midlertidigt-covid-19.html",
+      "destination": "/blog-escape-copenhagen-lukker-midlertidigt-covid-19/",
       "permanent": true
     },
     {
       "source": "/blog/escape-copenhagen-lukker-igen-fra-onsdag-den-9-dec-til-og-med-den-3-jan-2021",
-      "destination": "/blog-escape-copenhagen-lukker-igen-fra-onsdag-den-9-dec-til-og-med-den-3-jan-2021.html",
+      "destination": "/blog-escape-copenhagen-lukker-igen-fra-onsdag-den-9-dec-til-og-med-den-3-jan-2021/",
       "permanent": true
     },
     {
       "source": "/blog/escape-copenhagen-lukker-igen-fra-onsdag-den-9-dec-til-og-med-den-3-jan-2021/",
-      "destination": "/blog-escape-copenhagen-lukker-igen-fra-onsdag-den-9-dec-til-og-med-den-3-jan-2021.html",
+      "destination": "/blog-escape-copenhagen-lukker-igen-fra-onsdag-den-9-dec-til-og-med-den-3-jan-2021/",
       "permanent": true
     },
     {
       "source": "/blog/nyt-vr-spil-dagger-of-time-introtilbud-25-rabat",
-      "destination": "/blog-nyt-vr-spil-dagger-of-time-introtilbud-25-rabat.html",
+      "destination": "/blog-nyt-vr-spil-dagger-of-time-introtilbud-25-rabat/",
       "permanent": true
     },
     {
       "source": "/blog/nyt-vr-spil-dagger-of-time-introtilbud-25-rabat/",
-      "destination": "/blog-nyt-vr-spil-dagger-of-time-introtilbud-25-rabat.html",
+      "destination": "/blog-nyt-vr-spil-dagger-of-time-introtilbud-25-rabat/",
       "permanent": true
     },
     {
       "source": "/blog/corona-update-escape-copenhagen-holder-aabent",
-      "destination": "/blog-corona-update-escape-copenhagen-holder-aabent.html",
+      "destination": "/blog-corona-update-escape-copenhagen-holder-aabent/",
       "permanent": true
     },
     {
       "source": "/blog/corona-update-escape-copenhagen-holder-aabent/",
-      "destination": "/blog-corona-update-escape-copenhagen-holder-aabent.html",
+      "destination": "/blog-corona-update-escape-copenhagen-holder-aabent/",
       "permanent": true
     },
     {
       "source": "/blog/aktiviteter-til-valentinsdag",
-      "destination": "/blog-aktiviteter-til-valentinsdag.html",
+      "destination": "/blog-aktiviteter-til-valentinsdag/",
       "permanent": true
     },
     {
       "source": "/blog/aktiviteter-til-valentinsdag/",
-      "destination": "/blog-aktiviteter-til-valentinsdag.html",
+      "destination": "/blog-aktiviteter-til-valentinsdag/",
       "permanent": true
     },
     {
       "source": "/blog/cyber-security-escape-room-2",
-      "destination": "/blog-cyber-security-escape-room-2.html",
+      "destination": "/blog-cyber-security-escape-room-2/",
       "permanent": true
     },
     {
       "source": "/blog/cyber-security-escape-room-2/",
-      "destination": "/blog-cyber-security-escape-room-2.html",
+      "destination": "/blog-cyber-security-escape-room-2/",
       "permanent": true
     },
     {
       "source": "/blog/awareness-training-done-fun",
-      "destination": "/blog-awareness-training-done-fun.html",
+      "destination": "/blog-awareness-training-done-fun/",
       "permanent": true
     },
     {
       "source": "/blog/awareness-training-done-fun/",
-      "destination": "/blog-awareness-training-done-fun.html",
+      "destination": "/blog-awareness-training-done-fun/",
       "permanent": true
     },
     {
       "source": "/blog/vi-aabner-i-lyngby",
-      "destination": "/blog-vi-aabner-i-lyngby.html",
+      "destination": "/blog-vi-aabner-i-lyngby/",
       "permanent": true
     },
     {
       "source": "/blog/vi-aabner-i-lyngby/",
-      "destination": "/blog-vi-aabner-i-lyngby.html",
+      "destination": "/blog-vi-aabner-i-lyngby/",
       "permanent": true
     },
     {
       "source": "/blog/vikings-iii-er-blevet-mere-magisk-og-kan-nu-ogsaa-opleves-i-lyngby",
-      "destination": "/blog-vikings-iii-er-blevet-mere-magisk-og-kan-nu-ogsaa-opleves-i-lyngby.html",
+      "destination": "/blog-vikings-iii-er-blevet-mere-magisk-og-kan-nu-ogsaa-opleves-i-lyngby/",
       "permanent": true
     },
     {
       "source": "/blog/vikings-iii-er-blevet-mere-magisk-og-kan-nu-ogsaa-opleves-i-lyngby/",
-      "destination": "/blog-vikings-iii-er-blevet-mere-magisk-og-kan-nu-ogsaa-opleves-i-lyngby.html",
+      "destination": "/blog-vikings-iii-er-blevet-mere-magisk-og-kan-nu-ogsaa-opleves-i-lyngby/",
       "permanent": true
     },
     {
       "source": "/blog/our-neighborhood",
-      "destination": "/blog-our-neighborhood.html",
+      "destination": "/blog-our-neighborhood/",
       "permanent": true
     },
     {
       "source": "/blog/our-neighborhood/",
-      "destination": "/blog-our-neighborhood.html",
+      "destination": "/blog-our-neighborhood/",
       "permanent": true
     },
     {
       "source": "/blog/uhyggelige-efteraarsoplevelser",
-      "destination": "/blog-uhyggelige-efteraarsoplevelser.html",
+      "destination": "/blog-uhyggelige-efteraarsoplevelser/",
       "permanent": true
     },
     {
       "source": "/blog/uhyggelige-efteraarsoplevelser/",
-      "destination": "/blog-uhyggelige-efteraarsoplevelser.html",
+      "destination": "/blog-uhyggelige-efteraarsoplevelser/",
       "permanent": true
     },
     {
       "source": "/blog/spillet-hacked-paa-cyber-security-festival-i-kbh",
-      "destination": "/blog-spillet-hacked-paa-cyber-security-festival-i-kbh.html",
+      "destination": "/blog-spillet-hacked-paa-cyber-security-festival-i-kbh/",
       "permanent": true
     },
     {
       "source": "/blog/spillet-hacked-paa-cyber-security-festival-i-kbh/",
-      "destination": "/blog-spillet-hacked-paa-cyber-security-festival-i-kbh.html",
+      "destination": "/blog-spillet-hacked-paa-cyber-security-festival-i-kbh/",
       "permanent": true
     },
     {
       "source": "/blog/tv2s-en-vej-ud-er-det-et-escape-room",
-      "destination": "/blog-tv2s-en-vej-ud-er-det-et-escape-room.html",
+      "destination": "/blog-tv2s-en-vej-ud-er-det-et-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/tv2s-en-vej-ud-er-det-et-escape-room/",
-      "destination": "/blog-tv2s-en-vej-ud-er-det-et-escape-room.html",
+      "destination": "/blog-tv2s-en-vej-ud-er-det-et-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/escape-room-men-hvad-saa-bagefter",
-      "destination": "/blog-escape-room-men-hvad-saa-bagefter.html",
+      "destination": "/blog-escape-room-men-hvad-saa-bagefter/",
       "permanent": true
     },
     {
       "source": "/blog/escape-room-men-hvad-saa-bagefter/",
-      "destination": "/blog-escape-room-men-hvad-saa-bagefter.html",
+      "destination": "/blog-escape-room-men-hvad-saa-bagefter/",
       "permanent": true
     },
     {
       "source": "/blog/messeudstyr-underholdning-og-gaader-til-messer",
-      "destination": "/blog-messeudstyr-underholdning-og-gaader-til-messer.html",
+      "destination": "/blog-messeudstyr-underholdning-og-gaader-til-messer/",
       "permanent": true
     },
     {
       "source": "/blog/messeudstyr-underholdning-og-gaader-til-messer/",
-      "destination": "/blog-messeudstyr-underholdning-og-gaader-til-messer.html",
+      "destination": "/blog-messeudstyr-underholdning-og-gaader-til-messer/",
       "permanent": true
     },
     {
       "source": "/blog/tips-til-sommeren-diy-escape-room-%e2%9c%82%ef%b8%8f",
-      "destination": "/blog-tips-til-sommeren-diy-escape-room.html",
+      "destination": "/blog-tips-til-sommeren-diy-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/tips-til-sommeren-diy-escape-room-%e2%9c%82%ef%b8%8f/",
-      "destination": "/blog-tips-til-sommeren-diy-escape-room.html",
+      "destination": "/blog-tips-til-sommeren-diy-escape-room/",
       "permanent": true
     },
     {
       "source": "/blog/gaader-og-mystik-i-det-lune-sommervejr%e2%98%80%ef%b8%8f",
-      "destination": "/blog-gaader-og-mystik-i-det-lune-sommervejr.html",
+      "destination": "/blog-gaader-og-mystik-i-det-lune-sommervejr/",
       "permanent": true
     },
     {
       "source": "/blog/gaader-og-mystik-i-det-lune-sommervejr%e2%98%80%ef%b8%8f/",
-      "destination": "/blog-gaader-og-mystik-i-det-lune-sommervejr.html",
+      "destination": "/blog-gaader-og-mystik-i-det-lune-sommervejr/",
       "permanent": true
     },
     {
       "source": "/blog/6042",
-      "destination": "/blog-indlaeg-6042.html",
+      "destination": "/blog-indlaeg-6042/",
       "permanent": true
     },
     {
       "source": "/blog/6042/",
-      "destination": "/blog-indlaeg-6042.html",
+      "destination": "/blog-indlaeg-6042/",
       "permanent": true
     }
   ],

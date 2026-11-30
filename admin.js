@@ -12,7 +12,7 @@
   /* ---------- helpers ---------- */
   function api(action, data) {
     var body = Object.assign({ action: action }, data || {});
-    return fetch('/api/admin', {
+    return fetch('/api/admin/', {
       method: 'POST', credentials: 'same-origin',
       headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'ecph-admin' },
       body: JSON.stringify(body)
@@ -355,7 +355,7 @@
   function openTexts() {
     if (!leave()) return; dirty = false; show('Text');
     if (tx.pages) return;
-    fetch('admin-pages.json').then(function (r) { return r.json(); }).then(function (j) {
+    fetch('/admin-pages.json').then(function (r) { return r.json(); }).then(function (j) {
       tx.pages = j.pages;
       var groups = { 'Sider': [], 'Blogindlæg (gamle)': [] };
       j.pages.forEach(function (p) { (/^blog-/.test(p.file) && p.file !== 'blog.html' ? groups['Blogindlæg (gamle)'] : groups['Sider']).push(p); });
