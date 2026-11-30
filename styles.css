@@ -2012,3 +2012,4 @@ a.nav-book-btn { display: none; white-space: nowrap; }
 .home-faq .rp-faq-body { padding: 0 20px 20px; color: var(--color-text-muted); line-height: 1.7; }
 .home-faq-more { margin-top: 18px; }
 .home-faq-more a { color: var(--color-primary); font-weight: 600; }
+.home-faq .rp-faq-item summary h3 { font: inherit; margin: 0; padding: 0; color: inherit; letter-spacing: inherit; text-transform: none; }

@@ -1,6 +1,6 @@
 _title | FAQ | Find answers to your questions about escape rooms
 _desc | Frequently asked questions about escape rooms: booking and prices, payment and cancellation, children and accessibility, corporate events and more.
-t1 | FAQ
+t1 | Frequently asked questions about escape rooms in Copenhagen
 t2 | Here you will find answers to the most frequently asked questions about our escape rooms – sorted by topic.
 t3 | About escape rooms
 t4 | What is an escape room?
