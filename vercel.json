@@ -226,16 +226,6 @@
       "permanent": true
     },
     {
-      "source": "/teambuilding-i-koebenhavn",
-      "destination": "/#teambuilding",
-      "permanent": true
-    },
-    {
-      "source": "/teambuilding-i-koebenhavn/",
-      "destination": "/#teambuilding",
-      "permanent": true
-    },
-    {
       "source": "/teambuilding-for-virksomheder",
       "destination": "/#erhverv",
       "permanent": true
