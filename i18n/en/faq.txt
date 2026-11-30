@@ -61,10 +61,10 @@ t58 | <strong>Fire safety:</strong> We have plenty of space and good escape rout
 t59 | If you have questions, feel free to write to us at <a href="mailto:info@escape-cph.dk">info@escape-cph.dk</a>.
 t60 | Children, young people and accessibility
 t61 | Can children take part?
-t62 | Children under 15 are very welcome together with their families or adult participants. Children under 12 are free (and therefore do not count as paying participants). Remember that a minimum number of participants must still always be paid for in our games.
+t62 | Children aged 12 and over are very welcome together with their families or adult participants. Children under 12 are free (and therefore do not count as paying participants). Remember that a minimum number of participants must still always be paid for in our games.
 t63 | Can schools and youth groups play?
-t64 | All our games are designed for adults. Our regular escape rooms can be played by groups of mature 15-year-olds (except HACKED!, where the average age of the group must be at least 18).
-t65 | Experience shows that children and young people are good at many things, but they cooperate significantly less well than adults. Children keep their focus for shorter periods, communicate more sparsely than adults and share their ideas and thoughts about puzzle solving less with each other. That is why we have set the age limit at 15, so that we make sure everyone has a good experience with us :-)
+t64 | All our games are designed for adults. Our regular escape rooms can be played by groups of mature 12-year-olds (except HACKED!, where the average age of the group must be at least 18).
+t65 | Experience shows that children and young people are good at many things, but they cooperate significantly less well than adults. Children keep their focus for shorter periods, communicate more sparsely than adults and share their ideas and thoughts about puzzle solving less with each other. That is why we have set the age limit at 12, so that we make sure everyone has a good experience with us :-)
 t66 | Can you take part with a disability?
 t67 | Our escape rooms are built in more or less spooky basements with poor access for wheelchair users. There are stairs on the way to all games and relatively narrow doors in the old buildings. Vikings A is our least impossible game to take part in: here there are only 4 steps down + 4 steps up to the game.
 t68 | Companion cards are accepted, but you must always pay for the minimum number in the game. Call for more info. Alternatively you can visit our sister company <a href="https://countdown-escaperooms.dk/" target="_blank" rel="noopener">Countdown</a> near Lyngby St., which has better access.
