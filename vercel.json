@@ -174,16 +174,6 @@
       "permanent": true
     },
     {
-      "source": "/polterabend-i-koebenhavn",
-      "destination": "/#aktiviteter",
-      "permanent": true
-    },
-    {
-      "source": "/polterabend-i-koebenhavn/",
-      "destination": "/#aktiviteter",
-      "permanent": true
-    },
-    {
       "source": "/braetspilscafe",
       "destination": "/#aktiviteter",
       "permanent": true
