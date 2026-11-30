@@ -76,3 +76,5 @@ Escape room oplevelse || Escape room experience
 Escape vikingerne || Escape the Vikings
 Gådejagt på Frilandsmuseet || Puzzle hunt at the Open-Air Museum
 Emner || Topics
+Sider || Pages
+Indlæg || Posts

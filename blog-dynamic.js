@@ -7,7 +7,7 @@
   function meta(p) { return 'Skrevet af ' + esc(p.author) + ' d. ' + dk(p.date); }
 
   var list = document.getElementById('blogDynamic');
-  if (list) {
+  if (list && !/^\/en(\/|$)/.test(location.pathname)) { // the English blog shows the translated static posts only
     get('/api/blog').then(function (r) {
       var posts = (r.body && r.body.posts) || [];
       list.innerHTML = posts.map(function (p) {

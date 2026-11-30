@@ -1,0 +1,7 @@
+t1 | New historic treasure hunt in Copenhagen
+t3 | Copenhagen is a fantastic city to walk around in, and the old winding streets hold countless stories. The streets, walls and tall towers are more than just stone. They were the setting for thousands of lived lives, containing both joys and sorrows, everyday life and drama. Wouldn't it be wonderful if you could experience just a brief moment of the fates that played out in our old city?
+t4 | We have dug deep into Copenhagen's dramatic past, and we are looking forward to presenting our new History Hunt: <em>The Storm &#8211; 1659</em>.
+t5 | Escape Copenhagen invites you on a unique time trip to 1659. Copenhagen is besieged by the Swedes, and Denmark is in danger of disappearing from the world map. It is now only a matter of time before the enemy storms the last free Danish city. But hope is not lost yet! A mysterious coded message falls into the hands of the city's Commandant, Hans Schack, and he decides to track down the spy who wrote it. Perhaps the solution can lead him closer to saving the city?
+t6 | <em>The Storm &#8211; 1659</em> is a puzzle hunt that takes you on a journey through the city centre. Think of a delicious mix of treasure hunt, city walk and escape game. Unlike our classic escape rooms you can wander around at your own pace while you solve puzzles and experience Copenhagen from a new and exciting angle.
+t7 | You can read more about the game and book <a href="stormen.html">here.</a>
+t8 | Play on!<br> <strong>Marco<br> </strong>Escape Copenhagen

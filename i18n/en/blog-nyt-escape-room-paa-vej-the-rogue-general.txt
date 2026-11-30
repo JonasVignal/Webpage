@@ -1,0 +1,4 @@
+t1 | New escape room on the way: The Rogue General
+t3 | Throughout the winter we have worked hard to create yet another unique escape room for you. We are therefore proud to soon be able to present our newest addition, The Rogue General, which is ready at the end of May.
+t4 | In The Rogue General you step into a world where power, war and strategy play out in their raw form. An unstable general puts the peace of Europe to the test. Through threats of attacks with weapons of mass destruction, he tries to blackmail the states into paying fortunes that would knock the bottom out of the economy.
+t5 | Can you and your team stop him before a new war breaks out in Europe?

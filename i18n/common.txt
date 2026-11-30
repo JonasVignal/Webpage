@@ -48,3 +48,5 @@ I vores UBISOFT Escape Rooms/games bruger vi HTC Vive pro. || In our UBISOFT esc
 Spillet er programmeret til to deltagere. || The game is programmed for two players.
 Se mere <a href="virtual-reality.html">her</a> || See more <a href="virtual-reality.html">here</a>
 45 min. || 45 min.
+<a href="blog.html">&larr; Tilbage til bloggen</a> || <a href="blog.html">&larr; Back to the blog</a>
+Læs videre &rarr; || Read more &rarr;

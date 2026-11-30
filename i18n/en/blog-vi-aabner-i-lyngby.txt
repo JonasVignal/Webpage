@@ -1,0 +1,4 @@
+t1 | We are opening at Lyngby station!
+t3 | On 1 October 2024 Countdown opens Lyngby's first escape room. It is a collaboration between us and three cool guys from North Zealand.
+t4 | In Kongens Lyngby the brand name is Countdown and the premises are at Lyngby station. Countdown opens with its first theme, "Curse of the Mummy".
+t5 | The guys are in full swing with game development, and already on 1 November there will be three games running in Lyngby. See much more <a href="https://countdown-escaperooms.dk/" target="_blank" rel="noopener">here</a>

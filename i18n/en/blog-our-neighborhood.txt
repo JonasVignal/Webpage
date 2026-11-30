@@ -1,0 +1,6 @@
+t1 | Our neighborhood
+t3 | A trip to an escape room is both exciting and often a little stressful
+t4 | So you may well need a little nourishment for body and soul after a breathless hour spent cracking puzzles and foiling villainous plans.
+t5 | At Escape Copenhagen we always have a wide selection of cold beer and water, but when hunger strikes, we are lucky to be in the heart of Copenhagen, a short walk from the cosy cafés down in &#8220;pisserenden&#8221; (the Latin Quarter).
+t6 | There is ice cream and iced coffee to keep the summer heat at bay, or delicious sandwiches you can take to Ørstedsparken and enjoy in green surroundings.
+t7 | Visit the new café Ærligt, or drop by the historic Sct. Pedersstræde, which among other things is home to Denmark's oldest bakery. All three are within 200 metres.

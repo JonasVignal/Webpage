@@ -1,0 +1,11 @@
+t1 | Christmas party at Escape Copenhagen?
+t3 | Are you and your team holding a Christmas party in December, and would you like to try a live <a href="index.html">escape game</a>? Then read on!<br> <br> Already in August the bookings came in for Christmas parties in December, specifically on the popular days 7 &amp; 14 December. We are so grateful that again this year so many people want to kick off their Christmas party in our escape rooms. We are almost fully booked, but with the opening of our brand new branch on Nørre Voldgade, we can now offer more Christmas party activities on the popular dates!
+t4 | We have opened up a brand new <a href="index.html#teambuilding" target="_blank" rel="noopener">team building event</a>:
+t5 | <strong>Stop the Bomb</strong>
+t6 | The game is built on the same basic principle as our escape rooms, where communication and cooperation are the key to success. As something special the game is portable, so we can play it at your location (within 1 hour's drive of Copenhagen).<br> The game <strong>Stop the Bomb</strong> is, in all its simplicity, about stopping a bomb! You act as the <strong>Bomb Squad</strong> &amp; <strong>Bomb Experts</strong> while the clock ticks and the bomb is about to go off! We can guarantee the adrenaline will pump when the bombs become more complex as you solve more and more. The experience can entertain between 12 and 24 people at once.
+t7 | You are divided into smaller groups of 3-6 people per team. Each team is given a VR headset in which a bomb can be seen, as well as a bomb manual, which the rest of the team must follow.<br> You switch positions along the way, so everyone is in contact with both the bomb and the manual.
+t8 | Our new Stop the Bomb experience has just been released on our website under the book tab, so you need to be quick if you want to get some of the times on the popular dates!<br> You can book via <a href="index.html#rooms">our booking module here</a> if you want to play with us, otherwise send us an email at <a href="mailto:info@escape-cph.dk">info@escape-cph.dk</a>
+t9 | We look forward to seeing you.
+t10 | Christmas greetings
+t11 | <strong>Laura</strong>
+t12 | First mate &amp; Game Master<br> Escape Copenhagen

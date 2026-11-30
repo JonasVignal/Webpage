@@ -1,0 +1,11 @@
+t1 | Fire safety
+t3 | A fire broke out in an escape room in Poland on 4 January 2019. A tragedy that took the lives of five young girls. Without knowing the exact circumstances, we will briefly outline what we do in<br> <br> terms of fire safety:
+t4 | We have plenty of space and good escape routes. We have a maximum of 24 game participants spread over three games in rooms of more than 200 m2.
+t5 | Our game master, who is on site, monitors all guests with audio and video through two independent systems.
+t6 | We have smoke alarms and fire-fighting equipment on site as well as marked escape routes.
+t7 | We have no open flames or other particularly flammable elements in our games.
+t8 | All our rooms can easily be escaped via EXIT buttons (for magnetic locks) or EXIT keys are fitted at the game's exit doors. We also have games where the doors to the game simply open (depending on the theme of the game).
+t9 | If you have questions, feel free to write to us at info@escape-cph.dk
+t10 | Regards
+t11 | Andreas Hagerup Linnet
+t12 | Managing director and co-owner

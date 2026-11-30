@@ -1,0 +1,12 @@
+t1 | Corona update: Escape Copenhagen stays open
+t3 | Corona update: Escape Copenhagen stays open, but introduces special precautions.
+t4 | We are following developments closely and doing everything we can to follow the authorities' recommendations. After careful consideration and calling the authorities' hotline we have decided to stay open.<br> <br> The authorities' recommendation online is here:<a href="https://politi.dk/coronavirus-i-danmark/til-dig-der-driver-restauration-eller-arrangementer" target="_blank" rel="noopener"> https://politi.dk/coronavirus-i-danmark/til-dig-der-driver-restauration-eller-arrangementer</a>
+t5 | We typically have groups of between 4-8, at most 14. For that reason the authorities' hotline considered it OK to stay open.
+t6 | We want to do everything we can to support the authorities' measures. For that reason we are taking special precautions:
+t7 | You will be turned away if you have Covid-19/cold symptoms
+t8 | You must wash your hands before the game and we recommend doing so again after the game
+t9 | If you cancel, we do not charge any fee or the like.
+t10 | And remember, if you are sitting at home and need entertainment, we sell excellent escape room board games.
+t11 | Regards
+t12 | Andreas Hagerup Linnet
+t13 | Managing director

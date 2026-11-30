@@ -1,0 +1,18 @@
+t1 | Five great tips for your next trip to an escape room
+t3 | <strong>Listen to the story</strong>
+t4 | All escape games are built around a story. It tells you the final goal and can give you clues about the game's logic. That is why it is a really good idea to pay attention to what is said in the introduction. Maybe it is just a good tale, but maybe there is also some valuable info. Better listen carefully to be on the safe side!
+t5 | <strong>Examine everything</strong>
+t6 | Can it be opened? Open it! Can't it be opened? Then try again later &#8211; maybe you need to solve a task first before it is possible.
+t7 | In an escape room a drawer is rarely just a drawer. It is never certain that the key is hidden exactly there, but wouldn't it be a shame if it was? Always make sure to go through the room and examine everything on your way. And don't be afraid to explore again later. You never know, right?
+t8 | <strong>See it and say it</strong>
+t9 | Now you have trawled the room like a true Sherlock Holmes. Have you found a mysterious hole in the chest? Seen a symbol on the wall? Heard a strange sound when you press the button? Say it out loud and make sure all your teammates are in on it. Otherwise you risk losing valuable time if you all circle around the same tasks without getting anywhere. Teamwork is the key to a good escape game, and maybe your friend has already discovered something that can be used to decipher the mysterious symbol.
+t10 | <strong>Divide and conquer</strong>
+t11 | As mentioned, teamwork is the key to a good game, but that doesn't mean you all need to flock around the same task. Are your teammates deeply absorbed in a puzzle you can't help with? Then maybe there is something else you can investigate in the meantime.
+t12 | The clock is ticking, time is passing, and perhaps you help your team best by throwing yourself at one of the puzzles you haven't reached yet.
+t13 | <strong>Have fun</strong>
+t14 | In the end a trip to an escape room is meant to be a fun experience with your team, your friends or your family.
+t15 | Yes, it is very annoying if you don't get out in time. It is just twice as annoying if you leave the game in a bad mood. Try to keep a good mood and be good to each other. It is hard to work under pressure, but it can also be a fun and valuable exercise in teamwork.
+t16 | <strong>Ready for a challenge?</strong>
+t17 | Then you are well equipped for your next trip to an escape room. Now you just need to take a couple of friends or colleagues under your arm and try out your new skills.
+t18 | You can start with a time trip in <a href="vikings.html">Vikings</a>, but if you need a challenge, we can definitely recommend going to war with <a href="dr-evils-plan.html">Dr. Evil</a>, who plans to spread chaos and fake news all over the world. As one of our hardest games it will certainly challenge both your detective and teamwork skills!
+t19 | Play on!<br> <strong>Marco</strong><br> Escape Copenhagen

@@ -1,0 +1,4 @@
+t1 | Blog
+t2 | Our blog is updated regularly with exciting news as well as tips and tricks from Escape Copenhagen.
+_title | Blog | Follow our news and read more about our games – page 6
+_desc | Our blog is updated regularly with exciting news, plus tips and tricks from Escape Copenhagen. Try our escape rooms in Copenhagen today – page 6.
