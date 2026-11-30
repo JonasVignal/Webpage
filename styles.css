@@ -2024,3 +2024,6 @@ a.nav-book-btn { display: none; white-space: nowrap; }
 .gift-card h3 { margin-top: 0; }
 .gift-card p:last-child { margin-top: auto; }
 @media (max-width: 700px) { .gift-split { grid-template-columns: 1fr; } }
+.gift-img-link { display: block; }
+.gift-img-link img { transition: transform .25s, filter .25s; }
+.gift-img-link:hover img { filter: brightness(1.08); transform: translateY(-2px); }
