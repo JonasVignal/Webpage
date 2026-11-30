@@ -30,3 +30,4 @@ t27 | How long does the game take?
 t28 | The game takes about 2 hours and the walk is a little under 2 km.
 t29 | What does it cost?
 t30 | The price is DKK 150 per participant.
+lang1 | Danish only

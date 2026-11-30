@@ -304,3 +304,5 @@ a.blog-pg:hover { border-color: var(--color-primary); color: #fff; }
 @media (max-width: 480px) { .rp-factbox > div { grid-template-columns: 90px 1fr; gap: 12px; } }
 .rp-aside { display: flex; flex-direction: column; gap: 24px; }
 .rp-aside .rp-factbox { margin: 0; }
+.rp-facts-5 { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 991px) { .rp-facts-5 { grid-template-columns: repeat(2, 1fr); } }

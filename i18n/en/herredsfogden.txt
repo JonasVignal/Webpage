@@ -44,3 +44,4 @@ t41 | The game takes place outdoors, so remember to check the <a href="https://w
 t42 | Errors
 t43 | The Open-Air Museum is an independent entity where we simply use their museum objects and buildings to fit our game.<br>We therefore cannot guarantee that an object has not been moved or similar on the day you visit the Open-Air Museum.
 t44 | If you cannot get to a place or object described in the material, you are welcome to call us so we can guide you through the problem.
+lang1 | Danish only
