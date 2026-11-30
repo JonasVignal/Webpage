@@ -3,6 +3,7 @@
   if (/[?&]edit=1/.test(location.search)) return; // the admin editor applies them itself
   var isEn = /^\/en(\/|$)/.test(location.pathname);
   var file = location.pathname.replace(/^\/+|\/+$/g, '').replace(/^en\/?/, '').split('/').pop().replace(/\.html$/, '') || 'index';
+  file = ({ 'the-rogue-general': 'rogue-general', 'the-psychotic-janitor': 'psychotic-janitor', 'the-terrorist-cell': 'terrorist-cell' })[file] || file;
   file += '.html';
   function apply(changes) {
     Object.keys(changes || {}).forEach(function (id) {

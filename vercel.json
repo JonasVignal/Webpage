@@ -19,6 +19,54 @@
     {
       "source": "/media/:name",
       "destination": "/api/img?n=:name"
+    },
+    {
+      "source": "/escape-rooms/vikings/",
+      "destination": "/vikings"
+    },
+    {
+      "source": "/en/escape-rooms/vikings/",
+      "destination": "/en/vikings"
+    },
+    {
+      "source": "/escape-rooms/the-rogue-general/",
+      "destination": "/rogue-general"
+    },
+    {
+      "source": "/en/escape-rooms/the-rogue-general/",
+      "destination": "/en/rogue-general"
+    },
+    {
+      "source": "/escape-rooms/dr-evils-plan/",
+      "destination": "/dr-evils-plan"
+    },
+    {
+      "source": "/en/escape-rooms/dr-evils-plan/",
+      "destination": "/en/dr-evils-plan"
+    },
+    {
+      "source": "/escape-rooms/the-psychotic-janitor/",
+      "destination": "/psychotic-janitor"
+    },
+    {
+      "source": "/en/escape-rooms/the-psychotic-janitor/",
+      "destination": "/en/psychotic-janitor"
+    },
+    {
+      "source": "/escape-rooms/the-terrorist-cell/",
+      "destination": "/terrorist-cell"
+    },
+    {
+      "source": "/en/escape-rooms/the-terrorist-cell/",
+      "destination": "/en/terrorist-cell"
+    },
+    {
+      "source": "/escape-rooms/hacked/",
+      "destination": "/hacked"
+    },
+    {
+      "source": "/en/escape-rooms/hacked/",
+      "destination": "/en/hacked"
     }
   ],
   "headers": [
@@ -318,123 +366,63 @@
       "permanent": true
     },
     {
-      "source": "/escape-rooms/the-rogue-general",
-      "destination": "/rogue-general/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/the-rogue-general/",
-      "destination": "/rogue-general/",
-      "permanent": true
-    },
-    {
       "source": "/en/rooms/the-rogue-general",
-      "destination": "/en/rogue-general/",
+      "destination": "/en/escape-rooms/the-rogue-general/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-rogue-general/",
-      "destination": "/en/rogue-general/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/dr-evils-plan",
-      "destination": "/dr-evils-plan/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/dr-evils-plan/",
-      "destination": "/dr-evils-plan/",
+      "destination": "/en/escape-rooms/the-rogue-general/",
       "permanent": true
     },
     {
       "source": "/en/rooms/dr-evils-plan",
-      "destination": "/en/dr-evils-plan/",
+      "destination": "/en/escape-rooms/dr-evils-plan/",
       "permanent": true
     },
     {
       "source": "/en/rooms/dr-evils-plan/",
-      "destination": "/en/dr-evils-plan/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/hacked",
-      "destination": "/hacked/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/hacked/",
-      "destination": "/hacked/",
+      "destination": "/en/escape-rooms/dr-evils-plan/",
       "permanent": true
     },
     {
       "source": "/en/rooms/hacked",
-      "destination": "/en/hacked/",
+      "destination": "/en/escape-rooms/hacked/",
       "permanent": true
     },
     {
       "source": "/en/rooms/hacked/",
-      "destination": "/en/hacked/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/vikings",
-      "destination": "/vikings/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/vikings/",
-      "destination": "/vikings/",
+      "destination": "/en/escape-rooms/hacked/",
       "permanent": true
     },
     {
       "source": "/en/rooms/vikings",
-      "destination": "/en/vikings/",
+      "destination": "/en/escape-rooms/vikings/",
       "permanent": true
     },
     {
       "source": "/en/rooms/vikings/",
-      "destination": "/en/vikings/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/the-terrorist-cell",
-      "destination": "/terrorist-cell/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/the-terrorist-cell/",
-      "destination": "/terrorist-cell/",
+      "destination": "/en/escape-rooms/vikings/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-terrorist-cell",
-      "destination": "/en/terrorist-cell/",
+      "destination": "/en/escape-rooms/the-terrorist-cell/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-terrorist-cell/",
-      "destination": "/en/terrorist-cell/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/the-psychotic-janitor",
-      "destination": "/psychotic-janitor/",
-      "permanent": true
-    },
-    {
-      "source": "/escape-rooms/the-psychotic-janitor/",
-      "destination": "/psychotic-janitor/",
+      "destination": "/en/escape-rooms/the-terrorist-cell/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-psychotic-janitor",
-      "destination": "/en/psychotic-janitor/",
+      "destination": "/en/escape-rooms/the-psychotic-janitor/",
       "permanent": true
     },
     {
       "source": "/en/rooms/the-psychotic-janitor/",
-      "destination": "/en/psychotic-janitor/",
+      "destination": "/en/escape-rooms/the-psychotic-janitor/",
       "permanent": true
     },
     {
@@ -1195,6 +1183,186 @@
     {
       "source": "/blog/6042/",
       "destination": "/blog-indlaeg-6042/",
+      "permanent": true
+    },
+    {
+      "source": "/vikings",
+      "destination": "/escape-rooms/vikings/",
+      "permanent": true
+    },
+    {
+      "source": "/vikings/",
+      "destination": "/escape-rooms/vikings/",
+      "permanent": true
+    },
+    {
+      "source": "/vikings.html",
+      "destination": "/escape-rooms/vikings/",
+      "permanent": true
+    },
+    {
+      "source": "/en/vikings",
+      "destination": "/en/escape-rooms/vikings/",
+      "permanent": true
+    },
+    {
+      "source": "/en/vikings/",
+      "destination": "/en/escape-rooms/vikings/",
+      "permanent": true
+    },
+    {
+      "source": "/en/vikings.html",
+      "destination": "/en/escape-rooms/vikings/",
+      "permanent": true
+    },
+    {
+      "source": "/rogue-general",
+      "destination": "/escape-rooms/the-rogue-general/",
+      "permanent": true
+    },
+    {
+      "source": "/rogue-general/",
+      "destination": "/escape-rooms/the-rogue-general/",
+      "permanent": true
+    },
+    {
+      "source": "/rogue-general.html",
+      "destination": "/escape-rooms/the-rogue-general/",
+      "permanent": true
+    },
+    {
+      "source": "/en/rogue-general",
+      "destination": "/en/escape-rooms/the-rogue-general/",
+      "permanent": true
+    },
+    {
+      "source": "/en/rogue-general/",
+      "destination": "/en/escape-rooms/the-rogue-general/",
+      "permanent": true
+    },
+    {
+      "source": "/en/rogue-general.html",
+      "destination": "/en/escape-rooms/the-rogue-general/",
+      "permanent": true
+    },
+    {
+      "source": "/dr-evils-plan",
+      "destination": "/escape-rooms/dr-evils-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/dr-evils-plan/",
+      "destination": "/escape-rooms/dr-evils-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/dr-evils-plan.html",
+      "destination": "/escape-rooms/dr-evils-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/en/dr-evils-plan",
+      "destination": "/en/escape-rooms/dr-evils-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/en/dr-evils-plan/",
+      "destination": "/en/escape-rooms/dr-evils-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/en/dr-evils-plan.html",
+      "destination": "/en/escape-rooms/dr-evils-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/psychotic-janitor",
+      "destination": "/escape-rooms/the-psychotic-janitor/",
+      "permanent": true
+    },
+    {
+      "source": "/psychotic-janitor/",
+      "destination": "/escape-rooms/the-psychotic-janitor/",
+      "permanent": true
+    },
+    {
+      "source": "/psychotic-janitor.html",
+      "destination": "/escape-rooms/the-psychotic-janitor/",
+      "permanent": true
+    },
+    {
+      "source": "/en/psychotic-janitor",
+      "destination": "/en/escape-rooms/the-psychotic-janitor/",
+      "permanent": true
+    },
+    {
+      "source": "/en/psychotic-janitor/",
+      "destination": "/en/escape-rooms/the-psychotic-janitor/",
+      "permanent": true
+    },
+    {
+      "source": "/en/psychotic-janitor.html",
+      "destination": "/en/escape-rooms/the-psychotic-janitor/",
+      "permanent": true
+    },
+    {
+      "source": "/terrorist-cell",
+      "destination": "/escape-rooms/the-terrorist-cell/",
+      "permanent": true
+    },
+    {
+      "source": "/terrorist-cell/",
+      "destination": "/escape-rooms/the-terrorist-cell/",
+      "permanent": true
+    },
+    {
+      "source": "/terrorist-cell.html",
+      "destination": "/escape-rooms/the-terrorist-cell/",
+      "permanent": true
+    },
+    {
+      "source": "/en/terrorist-cell",
+      "destination": "/en/escape-rooms/the-terrorist-cell/",
+      "permanent": true
+    },
+    {
+      "source": "/en/terrorist-cell/",
+      "destination": "/en/escape-rooms/the-terrorist-cell/",
+      "permanent": true
+    },
+    {
+      "source": "/en/terrorist-cell.html",
+      "destination": "/en/escape-rooms/the-terrorist-cell/",
+      "permanent": true
+    },
+    {
+      "source": "/hacked",
+      "destination": "/escape-rooms/hacked/",
+      "permanent": true
+    },
+    {
+      "source": "/hacked/",
+      "destination": "/escape-rooms/hacked/",
+      "permanent": true
+    },
+    {
+      "source": "/hacked.html",
+      "destination": "/escape-rooms/hacked/",
+      "permanent": true
+    },
+    {
+      "source": "/en/hacked",
+      "destination": "/en/escape-rooms/hacked/",
+      "permanent": true
+    },
+    {
+      "source": "/en/hacked/",
+      "destination": "/en/escape-rooms/hacked/",
+      "permanent": true
+    },
+    {
+      "source": "/en/hacked.html",
+      "destination": "/en/escape-rooms/hacked/",
       "permanent": true
     }
   ],

@@ -7,6 +7,9 @@ const ROOT = path.join(__dirname, '..');
 const TR = path.join(ROOT, 'i18n', 'en');
 const chrome = JSON.parse(fs.readFileSync(path.join(ROOT, 'i18n', 'chrome.json'), 'utf8'));
 const ORIGIN = 'https://escape-cph.dk';
+const ROUTES = JSON.parse(fs.readFileSync(path.join(ROOT, 'api', '_routes.json'), 'utf8'));
+const BYPATH = Object.fromEntries(Object.entries(ROUTES).map(([k, v]) => [v, k]));
+const routeOf = (name) => ROUTES[name] || name;
 const pages = fs.readdirSync(TR).filter((f) => f.endsWith('.txt')).map((f) => f.replace('.txt', '.html'));
 const have = new Set(pages);
 const common = {};
@@ -84,7 +87,7 @@ for (const f of pages) {
   src = src.replace('<html lang="da-DK">', '<html lang="en">');
   if (title) src = src.replace(/<title>.*?<\/title>/s, '<title>' + esc(title) + '</title>').replace(/(og:title" content=")[^"]*"/, '$1' + esc(title) + '"').replace(/(twitter:title" content=")[^"]*"/, '$1' + esc(title) + '"');
   if (desc) src = src.replace(/(<meta name="description" content=")[^"]*"/, '$1' + esc(desc) + '"').replace(/(og:description" content=")[^"]*"/, '$1' + esc(desc) + '"');
-  const slug = f.replace(/\.html$/, '');
+  const slug = routeOf(f.replace(/\.html$/, ''));
   const daUrl = f === 'index.html' ? ORIGIN + '/' : ORIGIN + '/' + slug + '/';
   const enUrl = f === 'index.html' ? ORIGIN + '/en/' : ORIGIN + '/en/' + slug + '/';
   src = src.replace(/\n?[ ]*<link rel="alternate" hreflang="[^"]*" href="[^"]*">/g, '');
@@ -101,6 +104,7 @@ for (const f of pages) {
   });
   // 5) links & assets
   src = src.replace(/\b(href|src|data-full|poster|data-src)="([^"]*)"/g, (m, attr, v) => {
+    if (attr === 'href') { const r = v.match(/^\/(escape-rooms\/[\w-]+)\/(#.*)?$/); if (r && BYPATH[r[1]] && have.has(BYPATH[r[1]] + '.html')) return attr + '="/en/' + r[1] + '/' + (r[2] || '') + '"'; }
     if (attr === 'href') { const c = v.match(/^\/([\w-]*)\/?(#.*)?$/); if (c) { const n = c[1] === '' ? 'index' : c[1]; if (have.has(n + '.html')) return attr + '="/en/' + (n === 'index' ? '' : n + '/') + (c[2] || '') + '"'; } }
     if (!v || /^(https?:|\/\/|#|mailto:|tel:|javascript:|data:|\/)/.test(v)) return m;
     const [p, h] = v.split('#');

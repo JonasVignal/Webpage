@@ -3,6 +3,8 @@ const { readState } = require('./_blog');
 
 // Public sitemap: GET /sitemap.xml -> static pages + published blog posts
 const ORIGIN = 'https://escape-cph.dk';
+const ROUTES = require('./_routes.json');
+const slugOf = (f) => { const n = f.replace(/\.html$/, ''); return ROUTES[n] || n; };
 const SKIP = new Set(['admin.html', 'blog-post.html', '404.html']);
 
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
@@ -13,10 +15,10 @@ module.exports = async function handler(req, res) {
     const root = path.join(__dirname, '..');
     for (const f of fs.readdirSync(root)) {
       if (!f.endsWith('.html') || SKIP.has(f)) continue;
-      urls.push({ loc: f === 'index.html' ? ORIGIN + '/' : ORIGIN + '/' + f.replace(/\.html$/, '') + '/' });
+      urls.push({ loc: f === 'index.html' ? ORIGIN + '/' : ORIGIN + '/' + slugOf(f) + '/' });
     }
     const enDir = path.join(root, 'en');
-    if (fs.existsSync(enDir)) for (const f of fs.readdirSync(enDir)) if (f.endsWith('.html')) urls.push({ loc: f === 'index.html' ? ORIGIN + '/en/' : ORIGIN + '/en/' + f.replace(/\.html$/, '') + '/' });
+    if (fs.existsSync(enDir)) for (const f of fs.readdirSync(enDir)) if (f.endsWith('.html')) urls.push({ loc: f === 'index.html' ? ORIGIN + '/en/' : ORIGIN + '/en/' + slugOf(f) + '/' });
   } catch (e) { urls.push({ loc: ORIGIN + '/' }); }
   try {
     const { state } = await readState();

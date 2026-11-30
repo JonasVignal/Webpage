@@ -35,7 +35,7 @@ t76 | We have two rooms, so you can split into two teams and compete against eac
 t77 | 3–6 people per team, up to 12 at a time
 t78 | 60 minutes
 t79 | Tornebuskegade 1, 2 minutes' walk from Nørreport. Parking under Israels Plads
-t80 | <a class="btn btn-primary" href="/hacked/">Book HACKED!</a><a class="btn btn-outline" href="https://cyberescaperoom.dk" target="_blank" rel="noopener">Read more ↗</a>
+t80 | <a class="btn btn-primary" href="/escape-rooms/hacked/">Book HACKED!</a><a class="btn btn-outline" href="https://cyberescaperoom.dk" target="_blank" rel="noopener">Read more ↗</a>
 t81 | HACKED! container
 t82 | The same escape room – built into a 12-metre container that we set up at your workplace. Employees play during the working day, without anyone having to leave the building.
 t83 | 48 employees per day
