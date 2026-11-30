@@ -130,3 +130,13 @@ t127 | Call
 t128 | Book
 t129 | Menu
 t130 | Done!
+t131 | Frequently asked questions
+t132 | How old do you have to be to take part?
+t133 | Children under 15 are welcome together with their families or adult participants, and children under 12 are free. All our games are designed for adults, and the regular escape rooms can be played by groups of mature 15-year-olds (except HACKED!, where the average age must be at least 18). Virtual Reality is recommended from age 13.
+t134 | How many people can take part in an escape room?
+t135 | Most escape rooms are for 4-8 players. The Rogue General and HACKED! can be booked from 3 people, Virtual Reality is for 2 people, and four of our themes also exist as battle rooms with room for up to 16 players at a time. In total we can have up to about 80 participants playing at the same time.
+t136 | Can I cancel or change my booking?
+t137 | Yes. Private groups can change the number of participants free of charge within the game's minimum and maximum, and cancel via the link in the booking email or by contacting us. If you cancel with less than 7 days' notice, or do not show up, we charge a no-show fee of DKK 500 (DKK 700 for Virtual Reality). For companies paying by invoice the booking is binding.
+t138 | Are the games in Danish or English?
+t139 | In our escape rooms at least one participant must be able to understand messages in Danish or English, and our game masters can help in both languages. The Virtual Reality games are in English, while the outdoor games The Bailiff and The Storm are only available in Danish.
+t140 | <a href="faq.html">See all questions and answers in our FAQ &rarr;</a>

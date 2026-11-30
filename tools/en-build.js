@@ -2,6 +2,7 @@
 // Usage: node tools/en-build.js
 const fs = require('fs'), path = require('path');
 const { parseDocument } = require('htmlparser2');
+const faqLd = require('./faq-jsonld');
 const ROOT = path.join(__dirname, '..');
 const TR = path.join(ROOT, 'i18n', 'en');
 const chrome = JSON.parse(fs.readFileSync(path.join(ROOT, 'i18n', 'chrome.json'), 'utf8'));
@@ -108,6 +109,7 @@ for (const f of pages) {
   });
   src = src.replace(/url\((['"]?)(?!https?:|\/|data:|#)([^)'"]+)\1\)/g, (m, q, v) => 'url(' + q + '/' + v + q + ')');
   src = src.replace(/\bsrcset="([^"]*)"/g, (m, v) => 'srcset="' + v.replace(/(^|,\s*)(?!https?:|\/)([^\s,]+)/g, '$1/$2') + '"');
+  src = faqLd.apply(src);
   fs.writeFileSync(path.join(ROOT, 'en', f), src);
 }
 console.log('built', pages.length, 'pages; untranslated blocks:', missingTotal);

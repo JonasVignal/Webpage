@@ -1997,3 +1997,18 @@ a.nav-book-btn { display: none; white-space: nowrap; }
 .d-flex { display: flex; }
 .flex-1 { flex: 1; }
 .gap-2 { gap: 10px; }
+
+/* Home FAQ (details/summary) */
+.home-faq { padding: 64px 0 24px; }
+.home-faq-in { max-width: 860px; }
+.home-faq h2 { font-family: var(--font-heading); font-size: 2rem; color: #fff; margin-bottom: 24px; }
+.home-faq .rp-faq-item { background: var(--color-surface); border: 1px solid var(--color-card-border); border-radius: var(--radius-md); margin-bottom: 10px; overflow: hidden; }
+.home-faq .rp-faq-item[open] { border-color: rgba(243, 156, 18, 0.4); }
+.home-faq .rp-faq-item summary { cursor: pointer; list-style: none; padding: 16px 20px; font-family: var(--font-heading); font-size: 1.2rem; font-weight: 700; color: #fff; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.home-faq .rp-faq-item summary::-webkit-details-marker { display: none; }
+.home-faq .rp-faq-item summary::after { content: '+'; color: var(--color-primary); font-size: 1.6rem; line-height: 1; font-family: var(--font-primary); font-weight: 400; }
+.home-faq .rp-faq-item[open] summary::after { content: '\2212'; }
+.home-faq .rp-faq-item summary:focus-visible { outline: 3px solid var(--color-primary); outline-offset: -3px; }
+.home-faq .rp-faq-body { padding: 0 20px 20px; color: var(--color-text-muted); line-height: 1.7; }
+.home-faq-more { margin-top: 18px; }
+.home-faq-more a { color: var(--color-primary); font-weight: 600; }
