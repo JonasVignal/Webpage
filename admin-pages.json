@@ -1,6 +1,11 @@
 {
  "pages": [
   {
+   "file": "404.html",
+   "title": "Siden findes ikke",
+   "blocks": 10
+  },
+  {
    "file": "blog-2.html",
    "title": "Blog | Følg med i vores nyheder og læs mere om vores spil – side 2",
    "blocks": 46

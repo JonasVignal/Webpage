@@ -27,22 +27,22 @@ t24 | Dr. Evil's Plan
 t25 | Dr. Evil wants to destroy world peace. Infiltrate the laboratory and stop the doomsday weapon.
 t26 | Read more
 t27 | Book Room
-t28 | Multiple rooms (up to 16)
+t28 | Battle Rooms (up to 16)
 t29 | The Terrorist Cell
 t30 | You have been captured by a terrorist cell. Can you break out of the cells and stop the bomb?
 t31 | Read more
 t32 | Book Room
-t33 | Multiple rooms (up to 16)
+t33 | Battle Rooms (up to 16)
 t34 | The Psychotic Janitor
 t35 | A creepy basement caretaker lurks in the shadows. Your nerves will be on edge!
 t36 | Read more
 t37 | Book Room
-t38 | Multiple rooms (up to 16)
+t38 | Battle Rooms (up to 16)
 t39 | Vikings
 t40 | Time travellers stranded in the Viking Age! Find energy crystals for the time machine before the Vikings return home.
 t41 | Read more
 t42 | Book Room
-t43 | Multiple rooms (up to 12)
+t43 | Battle Rooms (up to 12)
 t44 | Hacked!
 t45 | A sophisticated cyber attack threatens the infrastructure. Crack the encryption and save the system.
 t46 | Read more
@@ -116,7 +116,7 @@ t113 | "Exciting and suitably demanding. We tried the Terrorist Cell on Nørre F
 t114 | &mdash; Kasper T. & Friends &bull; 5/5 stars
 t115 | "Went to play virtual reality with some colleagues, and it was definitely a great experience! The staff were so nice and the game was of sky-high quality!"
 t116 | &mdash; Sarah B. & Team &bull; 5/5 stars
-t117 | Rated <strong>5 / 5</strong> on TripAdvisor & Facebook (over 1,500+ reviews)
+t117 | Rated <strong>5 / 5</strong> on Google (1,000+ reviews)
 t118 | Escape Rooms in Copenhagen
 t119 | <strong>– Escape through communication and creativity</strong>
 t120 | An escape room is an exciting and challenging live escape game where you and your group must complete a mission. Using communication, creativity and teamwork you solve puzzles and crack codes so you can complete your mission before the 60 minutes are up. At Escape Copenhagen you will find many different escape rooms, and the challenges – and the consequences – vary from game to game. What all the games have in common is that you only succeed if you put habitual thinking aside and work together as a team.

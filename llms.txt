@@ -16,7 +16,7 @@ Escape Copenhagen drives af CPH Active ApS (CVR 36404280). Vi åbnede vores før
 - Spilletid: 60 minutter per rum
 - Pris: fra 240 kr.
 - Sprog: dansk og engelsk
-- Vurdering: 1500+ Anmeldelser
+- Vurdering: 1000+ anmeldelser på Google
 - Parkering: P-kælderen under Israels Plads
 
 ## Lokationer
@@ -63,3 +63,4 @@ Escape Copenhagen drives af CPH Active ApS (CVR 36404280). Vi åbnede vores før
 - [Blog](https://escape-cph.dk/blog/)
 - [Job](https://escape-cph.dk/job/)
 - [Sitemap](https://escape-cph.dk/sitemap.xml)
+- [404](https://escape-cph.dk/404/): siden, der vises når en adresse ikke findes. Den linker videre til forsiden, escape rooms, FAQ og gavekort

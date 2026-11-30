@@ -3,7 +3,7 @@ const { readState } = require('./_blog');
 
 // Public sitemap: GET /sitemap.xml -> static pages + published blog posts
 const ORIGIN = 'https://escape-cph.dk';
-const SKIP = new Set(['admin.html', 'blog-post.html']);
+const SKIP = new Set(['admin.html', 'blog-post.html', '404.html']);
 
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
