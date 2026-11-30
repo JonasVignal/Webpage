@@ -5,6 +5,10 @@
   "framework": null,
   "rewrites": [
     {
+      "source": "/virtual-reality/stop-the-bomb/",
+      "destination": "/stop-the-bomb"
+    },
+    {
       "source": "/teambuilding-for-virksomheder/teambuilding-hos-jer/",
       "destination": "/teambuilding-hos-jer"
     },
@@ -517,16 +521,6 @@
     {
       "source": "/en/virtual-reality/beyond-medusas-gate/",
       "destination": "/en/vr-beyond-medusas-gate/",
-      "permanent": true
-    },
-    {
-      "source": "/virtual-reality/stop-the-bomb",
-      "destination": "/virtual-reality/",
-      "permanent": true
-    },
-    {
-      "source": "/virtual-reality/stop-the-bomb/",
-      "destination": "/virtual-reality/",
       "permanent": true
     },
     {
@@ -1347,6 +1341,16 @@
     {
       "source": "/teambuilding-hos-jer/",
       "destination": "/teambuilding-for-virksomheder/teambuilding-hos-jer/",
+      "permanent": true
+    },
+    {
+      "source": "/stop-the-bomb",
+      "destination": "/virtual-reality/stop-the-bomb/",
+      "permanent": true
+    },
+    {
+      "source": "/stop-the-bomb/",
+      "destination": "/virtual-reality/stop-the-bomb/",
       "permanent": true
     }
   ],
