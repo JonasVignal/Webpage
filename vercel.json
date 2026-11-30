@@ -5,6 +5,10 @@
   "framework": null,
   "rewrites": [
     {
+      "source": "/teambuilding-for-virksomheder/teambuilding-hos-jer/",
+      "destination": "/teambuilding-hos-jer"
+    },
+    {
       "source": "/sitemap.xml",
       "destination": "/api/sitemap"
     },
@@ -232,16 +236,6 @@
     },
     {
       "source": "/teambuilding-for-virksomheder/",
-      "destination": "/#erhverv",
-      "permanent": true
-    },
-    {
-      "source": "/teambuilding-for-virksomheder/teambuilding-hos-jer",
-      "destination": "/#erhverv",
-      "permanent": true
-    },
-    {
-      "source": "/teambuilding-for-virksomheder/teambuilding-hos-jer/",
       "destination": "/#erhverv",
       "permanent": true
     },
@@ -1353,6 +1347,16 @@
     {
       "source": "/en/hacked.html",
       "destination": "/en/escape-rooms/hacked/",
+      "permanent": true
+    },
+    {
+      "source": "/teambuilding-hos-jer",
+      "destination": "/teambuilding-for-virksomheder/teambuilding-hos-jer/",
+      "permanent": true
+    },
+    {
+      "source": "/teambuilding-hos-jer/",
+      "destination": "/teambuilding-for-virksomheder/teambuilding-hos-jer/",
       "permanent": true
     }
   ],

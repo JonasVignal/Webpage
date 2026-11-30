@@ -105,6 +105,7 @@ for (const f of pages) {
   // 5) links & assets
   src = src.replace(/\b(href|src|data-full|poster|data-src)="([^"]*)"/g, (m, attr, v) => {
     if (attr === 'href') { const r = v.match(/^\/(escape-rooms\/[\w-]+)\/(#.*)?$/); if (r && BYPATH[r[1]] && have.has(BYPATH[r[1]] + '.html')) return attr + '="/en/' + r[1] + '/' + (r[2] || '') + '"'; }
+    if (attr === 'href' && v === '/teambuilding-for-virksomheder/teambuilding-hos-jer/' && !have.has('teambuilding-hos-jer.html')) return attr + '="/en/#erhverv"';
     if (attr === 'href' && v === '/teambuilding-i-koebenhavn/' && !have.has('teambuilding-i-koebenhavn.html')) return attr + '="/en/#teambuilding"';
     if (attr === 'href') { const c = v.match(/^\/([\w-]*)\/?(#.*)?$/); if (c) { const n = c[1] === '' ? 'index' : c[1]; if (have.has(n + '.html')) return attr + '="/en/' + (n === 'index' ? '' : n + '/') + (c[2] || '') + '"'; } }
     if (!v || /^(https?:|\/\/|#|mailto:|tel:|javascript:|data:|\/)/.test(v)) return m;
