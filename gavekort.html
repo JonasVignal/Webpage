@@ -144,7 +144,7 @@
           </div>
         </li>
         <li class="nav-item"><a href="/faq/" class="nav-link">FAQ</a></li>
-        <li class="nav-item"><a href="/gavekort/" class="nav-link">GAVEKORT</a></li>
+        <li class="nav-item"><a href="/gavekort/" class="nav-link lp-sleekpeek-btn">GAVEKORT</a></li>
       </ul>
 
       <!-- Action Buttons -->
@@ -178,7 +178,7 @@
         <li><a href="/job/" onclick="toggleMobileMenu()">Job</a></li>
         <li><a href="/faq/" onclick="toggleMobileMenu()">FAQ</a></li>
         <li><a href="/#locations" onclick="toggleMobileMenu()">Lokationer & Find vej</a></li>
-        <li><a href="/gavekort/" onclick="toggleMobileMenu()">Gavekort</a></li>
+        <li><a href="/gavekort/" class="lp-sleekpeek-btn" onclick="toggleMobileMenu()">Gavekort</a></li>
       </ul>
       <div class="drawer-footer">
         <a href="tel:+4542909191" class="drawer-phone">Ring: +45 4290 9191</a>
@@ -362,5 +362,9 @@
   <!-- JavaScript -->
   <script src="/booking.js"></script>
   <script src="/app.js"></script>
+  <!-- Lifepeaks gavekort-knap -->
+  <script type="text/javascript">
+  var script = document.createElement('script');script.async=0;script.setAttribute('src', '//app.lifepeaks.dk/button/escape-copenhagen?'+(Math.random()*1*new Date()));document.getElementsByTagName('head')[0].appendChild(script);
+  </script>
   </body>
 </html>
