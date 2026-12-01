@@ -5,7 +5,7 @@
 const fs = require('fs'), path = require('path'), cp = require('child_process');
 const ROOT = path.join(__dirname, '..');
 const SITEWIDE = 25;
-const SKIP = new Set(['admin.html', 'blog-post.html', '404.html', 'tak1030.html']);
+const SKIP = new Set(['admin.html', 'blog-post.html', '404.html', 'tak1030.html', 'tak2057.html', 'tak1033.html']);
 const ORIGIN = 'https://escape-cph.dk';
 const DA = ['januar', 'februar', 'marts', 'april', 'maj', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'december'];
 const EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];

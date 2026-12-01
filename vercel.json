@@ -289,26 +289,6 @@
       "permanent": true
     },
     {
-      "source": "/tak1033",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/tak1033/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/tak2057",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/tak2057/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/forside-tester",
       "destination": "/",
       "permanent": true
@@ -1336,6 +1316,16 @@
     {
       "source": "/stop-the-bomb/",
       "destination": "/virtual-reality/stop-the-bomb/",
+      "permanent": true
+    },
+    {
+      "source": "/tak1033",
+      "destination": "/en/tak1033/",
+      "permanent": true
+    },
+    {
+      "source": "/tak1033/",
+      "destination": "/en/tak1033/",
       "permanent": true
     }
   ],

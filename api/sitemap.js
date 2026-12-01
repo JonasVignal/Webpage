@@ -5,7 +5,7 @@ const { readState } = require('./_blog');
 const ORIGIN = 'https://escape-cph.dk';
 const ROUTES = require('./_routes.json');
 const slugOf = (f) => { const n = f.replace(/\.html$/, ''); return ROUTES[n] || n; };
-const SKIP = new Set(['admin.html', 'blog-post.html', '404.html', 'tak1030.html', 'julefrokost.html']);
+const SKIP = new Set(['admin.html', 'blog-post.html', '404.html', 'tak1030.html', 'tak2057.html', 'julefrokost.html']);
 
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 

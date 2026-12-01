@@ -3,7 +3,7 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
 const ORIGIN = 'https://escape-cph.dk';
-const SKIP = new Set(['admin.html', 'index.html', '404.html', 'tak1030.html', 'blog-post.html']);
+const SKIP = new Set(['admin.html', 'index.html', '404.html', 'tak1030.html', 'tak2057.html', 'tak1033.html', 'blog-post.html']);
 const ROUTES = require('../api/_routes.json');
 const L = {
   da: { home: 'Forside', aria: 'Brødkrumme', about: 'Om os', blog: 'Blog', rooms: 'Escape Rooms', vr: 'Virtual Reality' },
